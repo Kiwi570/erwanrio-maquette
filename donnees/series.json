@@ -1,0 +1,152 @@
+[
+ {
+  "id": "gemmyo",
+  "nom": "Gemmyo",
+  "production": "ALFA & CO",
+  "photo": "Mathieu Fabiani",
+  "texte": "Un dîner aux chandelles : nappe verte, lustre, verres ciselés et bougies pour faire briller les bijoux.",
+  "mise": "a",
+  "images": [
+   "ph-gemmyo-1",
+   "ph-gemmyo-2",
+   "ph-gemmyo-3",
+   "ph-gemmyo-4",
+   "ph-gemmyo-5",
+   "ph-gemmyo-6"
+  ]
+ },
+ {
+  "id": "tara-jarmon",
+  "nom": "Tara Jarmon",
+  "production": "ALFA & CO",
+  "photo": "Mathieu Fabiani",
+  "texte": "Un plateau de télévision des années 70 : rideaux de velours brun, fauteuils, caméras et moniteurs d'époque.",
+  "mise": "b",
+  "images": [
+   "ph-tara-1",
+   "ph-tara-2",
+   "ph-tara-3",
+   "ph-tara-4",
+   "ph-tara-5",
+   "ph-tara-6"
+  ]
+ },
+ {
+  "id": "hermes",
+  "nom": "Hermès",
+  "production": "Hermès",
+  "role": "accessoiriste",
+  "texte": "La neige comme seul décor : une luge, une valise, un foulard, un cercle tracé au sol.",
+  "mise": "c",
+  "images": [
+   "ph-hermes-1",
+   "ph-hermes-2",
+   "ph-hermes-3",
+   "ph-hermes-4"
+  ]
+ },
+ {
+  "id": "video-club",
+  "nom": "Vidéo Club",
+  "detail": "album Euphories",
+  "production": "AKATRE",
+  "photo": "AKATRE",
+  "texte": "Une chambre d'adolescent rose et bleue, néons, guitares et dinosaure blanc, pour l'album et sa promotion.",
+  "mise": "d",
+  "images": [
+   "ph-vc-1",
+   "ph-vc-2",
+   "ph-vc-3",
+   "ph-vc-4",
+   "ph-vc-5"
+  ]
+ },
+ {
+  "id": "coiff-co",
+  "nom": "Coiff & Co",
+  "production": "Atelier B",
+  "photo": "Alan Marty",
+  "texte": "Des aplats pastel et des cercles de couleur, un fond par portrait.",
+  "mise": "a",
+  "images": [
+   "ph-coiff-1",
+   "ph-coiff-2",
+   "ph-coiff-3",
+   "ph-coiff-4",
+   "ph-coiff-5",
+   "ph-coiff-6"
+  ]
+ },
+ {
+  "id": "atelier-intermede",
+  "nom": "Atelier Intermède",
+  "production": "Atelier B",
+  "photo": "Jules Théret",
+  "texte": "Un salon d'atelier chaleureux : canapé, tapis de laine, échelles et chevalets sous les verrières.",
+  "mise": "b",
+  "images": [
+   "ph-atelier-1",
+   "ph-atelier-2",
+   "ph-atelier-3",
+   "ph-atelier-4",
+   "ph-atelier-5",
+   "ph-atelier-6"
+  ]
+ },
+ {
+  "id": "shine",
+  "nom": "Shine",
+  "production": "PLKRM",
+  "photo": "Marine Billet",
+  "texte": "Des bureaux qui ont l'air vrais : open space, atelier d'expédition, salle de réunion, porte rouge.",
+  "mise": "d",
+  "images": [
+   "ph-shine-1",
+   "ph-shine-2",
+   "ph-shine-3",
+   "ph-shine-4",
+   "ph-shine-5"
+  ]
+ },
+ {
+  "id": "yves-rocher",
+  "nom": "Yves Rocher",
+  "detail": "textures et produits",
+  "production": "Sixtine Paris",
+  "photo": "Stan Desjeux",
+  "texte": "Des crèmes dans lesquelles on écrit, des pots qui perlent d'eau : la matière mise en scène.",
+  "mise": "e",
+  "images": [
+   "ph-yr-1",
+   "ph-yr-2",
+   "ph-yr-3",
+   "ph-yr-4",
+   "ph-yr-5"
+  ]
+ },
+ {
+  "id": "nora-hamzawi",
+  "nom": "Nora Hamzawi",
+  "detail": "roman-photo « Couple »",
+  "production": "Éditions du Seuil",
+  "photo": "Stephan Gladieu",
+  "texte": "Un roman-photo entier : cuisine, salon, salle de bains, chaque case est un décor.",
+  "mise": "f",
+  "images": [
+   "ph-nora-1",
+   "ph-nora-2",
+   "ph-nora-3"
+  ]
+ },
+ {
+  "id": "bonne-maman",
+  "nom": "Bonne Maman",
+  "production": "PLKRM",
+  "photo": "The Travel Buds",
+  "texte": "Un pot de confiture décoré pour la fête, tenu à deux mains.",
+  "mise": "f",
+  "images": [
+   "ph-bonnemaman-1"
+  ]
+ }
+]

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Erwan Rio</title>
+<meta name="description" content="Contacter Erwan Rio, décorateur et set designer, pour un tournage, une séance photo ou un événement.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://erwanrio-maquette.vercel.app/contact">
+<style>:root{--fond:#F2F0EB;--texte:#131417;--voile-fond:#012FA6;--ouverture-fond:#F2F0EB;--menu-fond:#F2F0EB}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F0EB">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Erwan Rio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact · Erwan Rio">
+<meta property="og:description" content="Contacter Erwan Rio, décorateur et set designer, pour un tournage, une séance photo ou un événement.">
+<meta property="og:url" content="https://erwanrio-maquette.vercel.app/contact">
+<meta property="og:image" content="https://erwanrio-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter Erwan Rio">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Erwan Rio","jobTitle":"Décorateur, set designer","url":"https://erwanrio-maquette.vercel.app/","telephone":"+33699847546","email":"erwan@erwanrio.fr","knowsAbout":["Décor","Set design","Accessoires","Photographie","Publicité","Brand content"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-disque">
+    <svg class="ouverture-anneau" viewBox="0 0 200 200" aria-hidden="true"><circle class="anneau-trait" cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1.5"/><g class="anneau-graduations"><line x1="100" y1="2" x2="100" y2="14" transform="rotate(0 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(7.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(15 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(22.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(30 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(37.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(45 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(52.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(60 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(67.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(75 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(82.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(90 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(97.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(105 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(112.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(120 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(127.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(135 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(142.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(150 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(157.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(165 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(172.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(180 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(187.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(195 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(202.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(210 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(217.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(225 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(232.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(240 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(247.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(255 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(262.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(270 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(277.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(285 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(292.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(300 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(307.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(315 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(322.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(330 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(337.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(345 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(352.5 100 100)"/></g></svg>
+    <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="96" height="96" data-ouverture-objet>
+  </div>
+  <p class="ouverture-nom">Erwan Rio</p>
+  <p class="ouverture-ligne">Décorateur · set designer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Erwan Rio, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Erwan Rio</b><small>Décorateur, set designer</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33699847546">Appeler 06 99 84 75 46</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-contact ecran" id="debut">
+  <figure class="media ouv-contact-media" data-grok data-iris-centre data-fx="zoom" data-fx-force="8" style="--cadrage:64% 44%;--cadrage-mobile:84% 47%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/studio-mobile-640.webp 640w, /assets/images/grok/studio-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/studio-1440.webp" srcset="/assets/images/grok/studio-960.webp 960w, /assets/images/grok/studio-1440.webp 1440w, /assets/images/grok/studio-1920.webp 1920w" sizes="100vw" alt="Studio photo vide au fond blanc arrondi, tabouret et projecteurs" width="1440" height="810" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur ouv-contact-texte">
+    <p class="surtitre hero-anime">Contact</p>
+    <h1 class="titre-hero titre-hero--page"><span class="l-masque"><span class="l">Parlons</span></span><span class="l-masque"><span class="l">de votre</span></span><span class="l-masque"><span class="l"><em>tournage</em></span></span></h1>
+    <p class="hero-intro hero-anime masque-ecran-tres-bas">Une séance photo, un spot, un contenu de marque, un événement : appelez Erwan ou décrivez le projet.</p>
+    <dl class="coord hero-anime" data-info-cle>
+      <div><dt>Téléphone</dt><dd><a href="tel:+33699847546">06 99 84 75 46</a></dd></div>
+      <div><dt>E-mail</dt><dd><span class="email-texte">erwan@erwanrio.fr</span> <button type="button" class="copier" data-copier="erwan@erwanrio.fr" data-libelle-copie="Adresse copiée">Copier l&#39;adresse</button></dd></div>
+    </dl>
+    <p class="hero-actions hero-anime"><a class="bouton" href="#demande" data-action-principale data-survol="magnetique">Décrire le projet</a></p>
+  </div>
+</section>
+<section class="demande conteneur" id="demande">
+  <header class="demande-tete">
+    <h2 class="titre-xl" data-anime="lignes">Votre demande</h2>
+    <p data-anime>Trois étapes courtes. Rien n&#39;est envoyé : c&#39;est une maquette.</p>
+    <ol class="demande-etapes" data-anime="cascade" aria-hidden="true">
+      <li><span>1</span> Le projet</li><li><span>2</span> Les dates</li><li><span>3</span> Vous</li>
+    </ol>
+    <div class="demande-disque" data-effet="disque" aria-hidden="true" data-visuel><img src="/assets/images/logo.svg" alt="" width="160" height="160" loading="lazy"></div>
+  </header>
+  <form class="formulaire" data-formulaire action="#" novalidate data-anime>
+    <fieldset>
+      <legend><span>1</span> Le projet</legend>
+      <div class="champ">
+        <label for="f-type">Type de projet</label>
+        <select id="f-type" name="type" required>
+          <option value="photo">Séance photo</option><option value="pub">Publicité</option><option value="brand">Brand content</option><option value="web">Vidéo web</option><option value="events">Événement</option><option value="fiction">Fiction, clip ou théâtre</option>
+        </select>
+      </div>
+      <div class="champ">
+        <label for="f-univers">L&#39;univers en quelques mots</label>
+        <textarea id="f-univers" name="univers" rows="3" aria-describedby="aide-univers"></textarea>
+        <p class="champ-aide" id="aide-univers">Une ambiance, une référence, un lieu à recréer.</p>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend><span>2</span> Les dates</legend>
+      <div class="champs-deux">
+        <div class="champ"><label for="f-dates">Dates envisagées</label><input id="f-dates" name="dates"></div>
+        <div class="champ"><label for="f-lieu">Lieu du tournage</label><input id="f-lieu" name="lieu" aria-describedby="aide-lieu"><p class="champ-aide" id="aide-lieu">Studio, décor naturel, ville.</p></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend><span>3</span> Vous</legend>
+      <div class="champs-deux">
+        <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="f-societe">Production, agence ou marque</label><input id="f-societe" name="societe" autocomplete="organization"></div>
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+    </fieldset>
+    <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. <span class="a-completer">Politique de confidentialité : à compléter.</span></p>
+    <button type="submit" class="bouton">Envoyer la demande</button>
+    <p data-message-envoi role="status" tabindex="-1" hidden></p>
+  </form>
+</section>
+<section class="echange" id="echange">
+  <div class="conteneur echange-grille">
+    <div>
+      <h2 class="titre-xl" data-anime="lignes">Pour un premier <em>échange</em></h2>
+      <p data-anime>Rien d&#39;obligatoire, mais ces éléments font gagner du temps :</p>
+      <ul class="liste-coches" data-anime="cascade">
+        <li>le type de projet et le support : photo, film, événement ;</li><li>les dates de préparation, de tournage et de démontage ;</li><li>le lieu : studio, décor naturel, appartement ;</li><li>des images de référence ou une planche d&#39;ambiance ;</li><li>l&#39;ordre de grandeur du budget décor.</li>
+      </ul>
+    </div>
+    <figure class="media echange-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:54% 61%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/table-1200.webp" srcset="/assets/images/grok/table-640.webp 640w, /assets/images/grok/table-960.webp 960w, /assets/images/grok/table-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 40vw" alt="Table de travail de décorateur : échantillons de tissus, nuancier, mètre ruban, croquis (illustration générée)" width="1200" height="1500" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="64">
+      <p><strong>Erwan Rio</strong><br>Décorateur, set designer</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p><a href="tel:+33699847546">06 99 84 75 46</a><br><span class="email-texte">erwan@erwanrio.fr</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Erwan Rio</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33699847546">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+</div>
+</body>
+</html>

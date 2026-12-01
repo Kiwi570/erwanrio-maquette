@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.erwanrio.fr",
+  "pagesTypes": ["/", "/photo", "/films", "/references", "/contact"],
+  "effets": ["hublot", "rangee", "disque", "bande"],
+  "grille": { "dispenses": {} }
+}

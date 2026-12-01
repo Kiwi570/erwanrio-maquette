@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Erwan Rio · décorateur, set designer</title>
+<meta name="description" content="Erwan Rio, décorateur et set designer : décors pour la photo, la publicité, le brand content, les vidéos web et les événements.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://erwanrio-maquette.vercel.app/">
+<style>:root{--fond:#F2F0EB;--texte:#131417;--voile-fond:#012FA6;--ouverture-fond:#F2F0EB;--menu-fond:#F2F0EB}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F0EB">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Erwan Rio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Erwan Rio · décorateur, set designer">
+<meta property="og:description" content="Erwan Rio, décorateur et set designer : décors pour la photo, la publicité, le brand content, les vidéos web et les événements.">
+<meta property="og:url" content="https://erwanrio-maquette.vercel.app/">
+<meta property="og:image" content="https://erwanrio-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Erwan Rio, décorateur et set designer">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Erwan Rio","jobTitle":"Décorateur, set designer","url":"https://erwanrio-maquette.vercel.app/","telephone":"+33699847546","email":"erwan@erwanrio.fr","knowsAbout":["Décor","Set design","Accessoires","Photographie","Publicité","Brand content"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-disque">
+    <svg class="ouverture-anneau" viewBox="0 0 200 200" aria-hidden="true"><circle class="anneau-trait" cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1.5"/><g class="anneau-graduations"><line x1="100" y1="2" x2="100" y2="14" transform="rotate(0 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(7.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(15 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(22.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(30 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(37.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(45 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(52.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(60 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(67.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(75 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(82.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(90 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(97.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(105 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(112.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(120 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(127.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(135 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(142.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(150 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(157.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(165 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(172.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(180 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(187.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(195 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(202.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(210 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(217.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(225 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(232.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(240 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(247.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(255 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(262.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(270 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(277.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(285 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(292.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(300 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(307.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(315 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(322.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(330 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(337.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(345 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(352.5 100 100)"/></g></svg>
+    <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="96" height="96" data-ouverture-objet>
+  </div>
+  <p class="ouverture-nom">Erwan Rio</p>
+  <p class="ouverture-ligne">Décorateur · set designer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Erwan Rio, accueil" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Erwan Rio</b><small>Décorateur, set designer</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33699847546">Appeler 06 99 84 75 46</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-anime">Erwan Rio · décorateur, set designer</p>
+    <h1 class="titre-hero"><span class="l-masque"><span class="l">Le décor,</span></span><span class="l-masque"><span class="l">avant</span></span><span class="l-masque"><span class="l"><em>l&#39;image.</em></span></span></h1>
+    <p class="hero-intro hero-anime masque-ecran-tres-bas">Photo, publicité, brand content, vidéos web et événements : Erwan Rio imagine, trouve et installe les décors que l&#39;objectif va regarder.</p>
+    <div class="hero-actions hero-anime">
+      <a href="/photo" class="bouton" data-libelle="Photo" data-action-principale data-survol="magnetique">Voir les séries photo</a>
+      <a href="/films" class="lien-fleche masque-ecran-tres-bas" data-libelle="Films">Les films</a>
+    </div>
+    <p class="hero-info hero-anime" data-info-cle>Un tournage en vue ? <a href="tel:+33699847546">06 99 84 75 46</a></p>
+  </div>
+  <div class="hero-hublot">
+    <div class="hublot" data-iris-centre="disque" data-effet="hublot" role="img" aria-label="Six décors d&#39;Erwan Rio qui défilent dans un hublot rond">
+      <div class="hublot-cadre" aria-hidden="true"><svg class="hublot-anneau" viewBox="0 0 200 200"><g><line x1="100" y1="2" x2="100" y2="8" transform="rotate(0 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(5 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(10 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(15 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(20 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(25 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(30 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(35 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(40 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(45 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(50 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(55 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(60 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(65 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(70 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(75 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(80 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(85 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(90 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(95 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(100 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(105 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(110 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(115 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(120 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(125 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(130 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(135 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(140 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(145 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(150 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(155 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(160 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(165 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(170 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(175 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(180 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(185 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(190 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(195 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(200 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(205 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(210 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(215 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(220 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(225 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(230 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(235 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(240 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(245 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(250 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(255 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(260 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(265 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(270 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(275 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(280 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(285 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(290 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(295 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(300 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(305 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(310 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(315 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(320 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(325 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(330 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(335 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(340 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(345 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(350 100 100)"/><line x1="100" y1="2" x2="100" y2="5" transform="rotate(355 100 100)"/></g></svg></div>
+      <div class="hublot-disque">
+        <figure class="media hublot-image est-active" data-hublot="0" style="--cadrage:57% 50%">
+  <picture>
+    <img src="/assets/images/h-gemmyo-1280.webp" srcset="/assets/images/h-gemmyo-640.webp 640w, /assets/images/h-gemmyo-960.webp 960w, /assets/images/h-gemmyo-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Longue table dressée sous un lustre, bougies et rideaux de velours, pour Gemmyo" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media hublot-image" data-hublot="1" style="--cadrage:78% 23%">
+  <picture>
+    <img src="/assets/images/h-tara-1280.webp" srcset="/assets/images/h-tara-640.webp 640w, /assets/images/h-tara-960.webp 960w, /assets/images/h-tara-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Invitée en léopard derrière une caméra d&#39;époque, plateau télé des années 70, pour Tara Jarmon" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media hublot-image" data-hublot="2" style="--cadrage:51% 48%">
+  <picture>
+    <img src="/assets/images/h-hermes-1280.webp" srcset="/assets/images/h-hermes-640.webp 640w, /assets/images/h-hermes-960.webp 960w, /assets/images/h-hermes-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Silhouette qui court dans la neige en tirant une valise, pour Hermès" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media hublot-image" data-hublot="3" style="--cadrage:50% 52%">
+  <picture>
+    <img src="/assets/images/h-videoclub-1280.webp" srcset="/assets/images/h-videoclub-640.webp 640w, /assets/images/h-videoclub-960.webp 960w, /assets/images/h-videoclub-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Chambre rose et bleue éclairée au néon, pour l&#39;album Euphories de Vidéo Club" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media hublot-image" data-hublot="4" style="--cadrage:55% 44%">
+  <picture>
+    <img src="/assets/images/h-coiff-1280.webp" srcset="/assets/images/h-coiff-640.webp 640w, /assets/images/h-coiff-960.webp 960w, /assets/images/h-coiff-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Trois modèles devant des aplats lilas et bleus, pour Coiff &amp; Co" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media hublot-image" data-hublot="5" style="--cadrage:51% 50%">
+  <picture>
+    <img src="/assets/images/h-atelier-1280.webp" srcset="/assets/images/h-atelier-640.webp 640w, /assets/images/h-atelier-960.webp 960w, /assets/images/h-atelier-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Salon d&#39;atelier chaleureux, canapé et grandes fenêtres, pour Atelier Intermède" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <span class="hublot-repere" aria-hidden="true"></span>
+    </div>
+    <div class="hublot-bas">
+      <p class="hublot-legende" aria-hidden="true"><span class="hublot-texte est-active" data-hublot-texte="0"><b>Gemmyo</b> ALFA &amp; CO · photo Mathieu Fabiani</span><span class="hublot-texte" data-hublot-texte="1"><b>Tara Jarmon</b> ALFA &amp; CO · photo Mathieu Fabiani</span><span class="hublot-texte" data-hublot-texte="2"><b>Hermès</b> accessoiriste</span><span class="hublot-texte" data-hublot-texte="3"><b>Vidéo Club</b> album Euphories · AKATRE</span><span class="hublot-texte" data-hublot-texte="4"><b>Coiff &amp; Co</b> Atelier B · photo Alan Marty</span><span class="hublot-texte" data-hublot-texte="5"><b>Atelier Intermède</b> Atelier B · photo Jules Théret</span></p>
+      <button type="button" class="pastille-pause" data-hublot-pause aria-pressed="false" data-libelle-pause="Arrêter le défilement des décors" data-libelle-lecture="Relancer le défilement des décors" aria-label="Arrêter le défilement des décors"><span class="icone-pause" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</section>
+<section class="univers conteneur" id="univers">
+  <header class="tete-section">
+    <p class="surtitre" data-anime>Six univers</p>
+    <h2 class="titre-xl" data-anime="lignes">Du shooting photo <em>au plateau de tournage</em></h2>
+  </header>
+  <ul class="univers-grille" data-anime="cascade">
+    <li class="carte-univers">
+      <figure class="media carte-univers-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/u-photo-1100.webp" srcset="/assets/images/u-photo-480.webp 480w, /assets/images/u-photo-820.webp 820w, /assets/images/u-photo-1100.webp 1100w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Mains baguées croisées sous le menton, séance Gemmyo" width="1100" height="825" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="carte-univers-corps">
+        <p class="carte-univers-nombre"><span class="chiffre">11</span> projets</p>
+        <h3><a href="/photo" class="lien-carte" data-libelle="Photo">Photo</a></h3>
+        <p>Séries pour la mode, la joaillerie, la beauté et l&#39;édition.</p>
+      </div>
+    </li><li class="carte-univers">
+      <figure class="media carte-univers-media" style="--cadrage:49% 57%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/u-pub-1100.webp" srcset="/assets/images/u-pub-480.webp 480w, /assets/images/u-pub-820.webp 820w, /assets/images/u-pub-1100.webp 1100w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Décor de jungle construit en studio, cabane de branchages, pour un billboard SeLoger.com" width="1100" height="825" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="carte-univers-corps">
+        <p class="carte-univers-nombre"><span class="chiffre">34</span> projets</p>
+        <h3><a href="/films?univers=pub" class="lien-carte" data-libelle="Films">Publicité</a></h3>
+        <p>Spots télé et web, de la jungle de SeLoger à la cuisine de Réghalal.</p>
+      </div>
+    </li><li class="carte-univers">
+      <figure class="media carte-univers-media" style="--cadrage:68% 42%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/u-brand-1100.webp" srcset="/assets/images/u-brand-480.webp 480w, /assets/images/u-brand-820.webp 820w, /assets/images/u-brand-1100.webp 1100w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Pouf rouge sur fond gris bleuté, plateau Louboutin" width="1100" height="826" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="carte-univers-corps">
+        <p class="carte-univers-nombre"><span class="chiffre">50</span> projets</p>
+        <h3><a href="/films?univers=brand-content" class="lien-carte" data-libelle="Films">Brand content</a></h3>
+        <p>Plateaux de marque pour Dior, Hermès, Louboutin, Kenzo et bien d&#39;autres.</p>
+      </div>
+    </li><li class="carte-univers">
+      <figure class="media carte-univers-media" style="--cadrage:50% 37%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/u-web-1100.webp" srcset="/assets/images/u-web-480.webp 480w, /assets/images/u-web-820.webp 820w, /assets/images/u-web-1100.webp 1100w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Quatre personnalités devant une arche de fleurs, décor d&#39;une vidéo web" width="1100" height="825" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="carte-univers-corps">
+        <p class="carte-univers-nombre"><span class="chiffre">26</span> projets</p>
+        <h3><a href="/films?univers=web" class="lien-carte" data-libelle="Films">YouTube et web</a></h3>
+        <p>Studios et décors pour Prime Video, Canal+, Léna Situations, Les Pachas.</p>
+      </div>
+    </li><li class="carte-univers">
+      <figure class="media carte-univers-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/u-events-1100.webp" srcset="/assets/images/u-events-480.webp 480w, /assets/images/u-events-820.webp 820w, /assets/images/u-events-1100.webp 1100w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Salon rose aux coussins à motifs, la Yéyé Room" width="1100" height="826" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="carte-univers-corps">
+        <p class="carte-univers-nombre"><span class="chiffre">5</span> projets</p>
+        <h3><a href="/films?univers=events" class="lien-carte" data-libelle="Films">Événements</a></h3>
+        <p>Lieux éphémères : la Yéyé Room, Nintendo chez TikTok, une soirée sur une péniche.</p>
+      </div>
+    </li><li class="carte-univers">
+      <figure class="media carte-univers-media" style="--cadrage:51% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/u-textures-1100.webp" srcset="/assets/images/u-textures-480.webp 480w, /assets/images/u-textures-820.webp 820w, /assets/images/u-textures-1100.webp 1100w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 31vw" alt="Trait de crème dans lequel sont écrits les mots « Renforce la barrière cutanée », pour Yves Rocher" width="1100" height="825" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="carte-univers-corps">
+        <p class="carte-univers-nombre"><span class="chiffre">4</span> projets</p>
+        <h3><a href="/photo#yves-rocher" class="lien-carte" data-libelle="Photo">Textures</a></h3>
+        <p>Crèmes, gels et matières mis en scène pour Caudalie, Dessange, Elsève, Yves Rocher.</p>
+      </div>
+    </li>
+  </ul>
+  <p class="univers-aussi" data-anime>Et aussi : cinéma, séries, télévision, clips et théâtre, comme accessoiriste, renfort ou chef déco. <a href="/references" class="lien-fleche" data-libelle="Références">Toutes les références</a></p>
+</section>
+<section class="rangee" id="series">
+  <div class="conteneur rangee-tete">
+    <div>
+      <p class="surtitre" data-anime>Séries photo</p>
+      <h2 class="titre-xl" data-anime="lignes">Un monde <em>par image</em></h2>
+    </div>
+    <div>
+      <p data-anime>Un dîner aux chandelles pour Gemmyo, un studio de télé des années 70 pour Tara Jarmon, la neige pour Hermès : chaque série a son décor.</p>
+      <p data-anime><a href="/photo" class="bouton bouton--contour" data-libelle="Photo">Toutes les séries</a></p>
+    </div>
+  </div>
+  <div class="rangee-fenetre" data-galerie tabindex="0" role="region" aria-label="Séries photo, à faire défiler à l&#39;horizontale">
+    <ol class="rangee-piste" data-effet="rangee">
+      <li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:55% 45%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-gemmyo-1100.webp" srcset="/assets/images/s-gemmyo-480.webp 480w, /assets/images/s-gemmyo-800.webp 800w, /assets/images/s-gemmyo-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Dîner aux chandelles, convives en tenue de soirée, pour Gemmyo" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">01</p>
+        <h3><a href="/photo#gemmyo" class="lien-carte" data-libelle="Photo">Gemmyo</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> ALFA &amp; CO</span><span>Photo Mathieu Fabiani</span></p>
+      </li><li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:26% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-tara-1100.webp" srcset="/assets/images/s-tara-480.webp 480w, /assets/images/s-tara-800.webp 800w, /assets/images/s-tara-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Studio télé vintage, moniteur et rideaux de velours, pour Tara Jarmon" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">02</p>
+        <h3><a href="/photo#tara-jarmon" class="lien-carte" data-libelle="Photo">Tara Jarmon</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> ALFA &amp; CO</span><span>Photo Mathieu Fabiani</span></p>
+      </li><li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:49% 28%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-hermes-1100.webp" srcset="/assets/images/s-hermes-480.webp 480w, /assets/images/s-hermes-800.webp 800w, /assets/images/s-hermes-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Luge rouge et silhouette allongée dans la neige, pour Hermès" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">03</p>
+        <h3><a href="/photo#hermes" class="lien-carte" data-libelle="Photo">Hermès</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> Hermès</span><span class="credit-role">accessoiriste</span></p>
+      </li><li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:50% 40%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-videoclub-1100.webp" srcset="/assets/images/s-videoclub-480.webp 480w, /assets/images/s-videoclub-800.webp 800w, /assets/images/s-videoclub-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Pochette de l&#39;album Euphories de Vidéo Club, chambre rose et bleue" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">04</p>
+        <h3><a href="/photo#video-club" class="lien-carte" data-libelle="Photo">Vidéo Club</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> AKATRE</span><span>Photo AKATRE</span></p>
+      </li><li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:46% 34%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-coiff-1100.webp" srcset="/assets/images/s-coiff-480.webp 480w, /assets/images/s-coiff-800.webp 800w, /assets/images/s-coiff-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Portrait devant un cercle lilas, pour Coiff &amp; Co" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">05</p>
+        <h3><a href="/photo#coiff-co" class="lien-carte" data-libelle="Photo">Coiff &amp; Co</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> Atelier B</span><span>Photo Alan Marty</span></p>
+      </li><li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:48% 36%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-atelier-1100.webp" srcset="/assets/images/s-atelier-480.webp 480w, /assets/images/s-atelier-800.webp 800w, /assets/images/s-atelier-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Modèle sur un canapé dans un salon d&#39;atelier, pour Atelier Intermède" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">06</p>
+        <h3><a href="/photo#atelier-intermede" class="lien-carte" data-libelle="Photo">Atelier Intermède</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> Atelier B</span><span>Photo Jules Théret</span></p>
+      </li><li class="carte-serie" data-fx="vitesse" data-fx-force="2">
+        <figure class="media carte-serie-media" style="--cadrage:59% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/s-shine-1100.webp" srcset="/assets/images/s-shine-480.webp 480w, /assets/images/s-shine-800.webp 800w, /assets/images/s-shine-1100.webp 1100w" sizes="(max-width: 760px) 72vw, 30vw" alt="Grand bureau lumineux, tables et bancs rouges, pour Shine" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="carte-serie-num">07</p>
+        <h3><a href="/photo#shine" class="lien-carte" data-libelle="Photo">Shine</a></h3>
+        <p class="credits"><span><abbr title="Production">Prod.</abbr> PLKRM</span><span>Photo Marine Billet</span></p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="plateau" id="plateau" data-fx="plein-ecran" data-fx-depart="inset(18% 30% 18% 30% round 999px)">
+  <h2 class="visuellement-cache">Le plateau de Tara Jarmon</h2>
+  <div data-collant>
+    <figure class="media plateau-media" style="--cadrage:55% 46%;--cadrage-mobile:50% 16%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/pe-tara-mobile-640.webp 640w, /assets/images/pe-tara-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/pe-tara-1440.webp" srcset="/assets/images/pe-tara-960.webp 960w, /assets/images/pe-tara-1440.webp 1440w, /assets/images/pe-tara-2000.webp 2000w" sizes="100vw" alt="Le plateau de télévision construit pour Tara Jarmon : rideaux de velours, fauteuils, caméras d&#39;époque" width="1440" height="810" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <p class="plateau-mots" aria-hidden="true" data-superpose data-ruban><span data-fx-ecarte="g">Plateau</span><span data-fx-ecarte="d">vintage</span></p>
+    <div class="plateau-legende" data-fx-apres>
+      <p>Rideaux de velours, fauteuils, caméras et moniteurs d&#39;époque : un studio de télévision recomposé pour une collection.</p>
+      <p class="credits">Tara Jarmon · production ALFA &amp; CO · photo Mathieu Fabiani</p>
+    </div>
+  </div>
+</section>
+<section class="maisons" id="maisons">
+  <div class="conteneur maisons-tete">
+    <h2 class="titre-l" data-anime="lignes">Des maisons, des marques, des plateformes</h2>
+    <p data-anime>Quelques noms parmi les 155 lignes de sa liste de projets. <a href="/references" class="lien-fleche" data-libelle="Références">Toutes les références</a></p>
+  </div>
+  <div class="mots" data-fx="mots-geants" data-fx-force="22" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
+    <p data-fx-rangee>Dior · Hermès · Louboutin · Chanel · Kenzo · YSL · Lancôme · Armani ·</p>
+    <p data-fx-rangee data-sens="-1" class="mots-contour">Prime Video · Canal+ · L&#39;Oréal · Yves Rocher · Coca-Cola · Caudalie · Maybelline ·</p>
+  </div>
+</section>
+<section class="brand conteneur" id="brand-content">
+  <header class="tete-section tete-section--deux">
+    <div>
+      <p class="surtitre" data-anime>Brand content</p>
+      <h2 class="titre-xl" data-anime="lignes">Le décor fait <em>partie du message</em></h2>
+    </div>
+    <div>
+      <p data-anime>Pour les marques, des plateaux à leur image : le gris bleuté de Louboutin, le noir et blanc de Dior, la roue de Kenzo.</p>
+      <p data-anime><a href="/films?univers=brand-content" class="bouton bouton--contour" data-libelle="Films">Tous les films</a></p>
+    </div>
+  </header>
+  <ul class="brand-grille" data-anime="cascade">
+    <li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:68% 43%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-louboutin-2-1010.webp" srcset="/assets/images/bc-louboutin-2-400.webp 400w, /assets/images/bc-louboutin-2-700.webp 700w, /assets/images/bc-louboutin-2-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Modèle assise sur un pouf rouge, plateau gris bleuté, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=louboutin" class="lien-carte" data-libelle="Films">Louboutin</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:50% 48%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-dior-1010.webp" srcset="/assets/images/bc-dior-400.webp 400w, /assets/images/bc-dior-700.webp 700w, /assets/images/bc-dior-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Fenêtre en noir et blanc où s&#39;affiche le nom Dior" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=dior" class="lien-carte" data-libelle="Films">Dior</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Titre Provisoire</span><span><abbr title="Réalisation">Réal.</abbr> Marc Thomas</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:48% 48%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-kenzo-1010.webp" srcset="/assets/images/bc-kenzo-400.webp 400w, /assets/images/bc-kenzo-700.webp 700w, /assets/images/bc-kenzo-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Œil géant au centre d&#39;une roue « Truth or Dare », pour Kenzo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=kenzo" class="lien-carte" data-libelle="Films">Kenzo</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Agence Touché</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:54% 55%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-louis-xiii-1010.webp" srcset="/assets/images/bc-louis-xiii-400.webp 400w, /assets/images/bc-louis-xiii-700.webp 700w, /assets/images/bc-louis-xiii-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Carafe de cognac dans un anneau de laiton, pour Louis XIII" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=louis-xiii" class="lien-carte" data-libelle="Films">Louis XIII</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:49% 30%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-hermes-1010.webp" srcset="/assets/images/bc-hermes-400.webp 400w, /assets/images/bc-hermes-700.webp 700w, /assets/images/bc-hermes-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Modèle assis dans la neige, gants rouges, pour Hermès" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=hermes" class="lien-carte" data-libelle="Films">Hermès</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Iconoclast</span><span><abbr title="Réalisation">Réal.</abbr> Scottie Cameron</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:31% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-elseve-1010.webp" srcset="/assets/images/bc-elseve-400.webp 400w, /assets/images/bc-elseve-700.webp 700w, /assets/images/bc-elseve-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Modèle rousse et téléphone rose vintage, pour Elsève" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=elseve" class="lien-carte" data-libelle="Films">Elsève</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine Paris</span><span><abbr title="Réalisation">Réal.</abbr> Cédric Coldfly</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:36% 38%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-kenzo-2-1010.webp" srcset="/assets/images/bc-kenzo-2-400.webp 400w, /assets/images/bc-kenzo-2-700.webp 700w, /assets/images/bc-kenzo-2-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Flacons de verre et coquelicots rouges sur fond blanc, pour Kenzo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=kenzo-2" class="lien-carte" data-libelle="Films">Kenzo</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Agence Touché</span></p>
+    </li><li class="carte-film">
+      <figure class="media carte-film-media" style="--cadrage:61% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-louboutin-4-1010.webp" srcset="/assets/images/bc-louboutin-4-400.webp 400w, /assets/images/bc-louboutin-4-700.webp 700w, /assets/images/bc-louboutin-4-1010.webp 1010w" sizes="(max-width: 760px) 46vw, 23vw" alt="Escarpin argenté posé sur une planche de skate, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3><a href="/films?vue=louboutin-4" class="lien-carte" data-libelle="Films">Louboutin</a></h3>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li>
+  </ul>
+</section>
+<section class="productions" id="productions">
+  <div class="conteneur productions-grille">
+    <div class="productions-texte">
+      <p class="surtitre" data-anime>Sur les plateaux</p>
+      <h2 class="titre-xl" data-anime="lignes">Des productions <em>qui reviennent</em></h2>
+      <p data-anime>Sixtine en tête, puis QLP, PLKRM, Atelier B et une quinzaine d&#39;autres : les noms qui reviennent dans ses crédits.</p>
+      <ul class="pastilles" data-anime="cascade"><li>Sixtine</li><li>QLP</li><li>PLKRM</li><li>Atelier B</li><li>Punch Agency</li><li>Agence Touché</li><li>ALFA &amp; CO</li><li>High Sea</li><li>Top Talents</li><li>Studio71</li><li>MAYAMI</li><li>Aufem</li><li>Iconoclast</li><li>Titre Provisoire</li><li>Blue Paris</li><li>Merci Studio</li><li>Canal+ Factory</li><li>Bump</li></ul>
+    </div>
+    <figure class="media productions-media" data-anime="rideau" style="--cadrage:65% 61%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/pr-visuel-1100.webp" srcset="/assets/images/pr-visuel-480.webp 480w, /assets/images/pr-visuel-800.webp 800w, /assets/images/pr-visuel-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 34vw" alt="Lampe de laiton, coupe de champagne et écrin à bague sur une console, pour Gemmyo" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <dl class="compteurs">
+      <div><dt><span class="chiffre" data-compteur="155">155</span></dt><dd>lignes dans sa liste de projets</dd></div>
+      <div><dt><span class="chiffre" data-compteur="50">50</span></dt><dd>marques en brand content</dd></div>
+      <div><dt><span class="chiffre" data-compteur="34">34</span></dt><dd>publicités</dd></div>
+      <div><dt><span class="chiffre" data-compteur="13">13</span></dt><dd>clips et courts-métrages</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="appel" id="projet" data-section>
+  <div class="conteneur appel-grille">
+    <div class="appel-texte">
+      <p class="surtitre surtitre--clair" data-anime>Un projet ?</p>
+      <h2 class="titre-xl" data-anime="lignes">Un tournage en préparation ?</h2>
+      <p class="appel-intro" data-anime>Appelez Erwan ou décrivez votre projet : univers, dates, lieu. La première conversation commence souvent par une image de référence.</p>
+      <p class="appel-actions" data-anime><a href="/contact#demande" class="bouton bouton--blanc" data-libelle="Contact" data-survol="magnetique">Décrire mon projet</a></p>
+    </div>
+    <div class="appel-coord">
+      <div class="appel-disque" data-effet="disque" aria-hidden="true" data-visuel>
+        <img src="/assets/images/logo-clair.svg" alt="" width="220" height="220" loading="lazy">
+      </div>
+      <dl class="appel-liste" data-anime="cascade">
+        <div><dt>Par téléphone</dt><dd><a href="tel:+33699847546">06 99 84 75 46</a></dd></div>
+        <div><dt>Par e-mail</dt><dd><span class="email-texte">erwan@erwanrio.fr</span> <button type="button" class="copier" data-copier="erwan@erwanrio.fr" data-libelle-copie="Adresse copiée">Copier l&#39;adresse</button></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="64">
+      <p><strong>Erwan Rio</strong><br>Décorateur, set designer</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p><a href="tel:+33699847546">06 99 84 75 46</a><br><span class="email-texte">erwan@erwanrio.fr</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Erwan Rio</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33699847546">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+</div>
+</body>
+</html>

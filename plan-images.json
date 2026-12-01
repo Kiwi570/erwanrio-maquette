@@ -1,0 +1,1651 @@
+[
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-15.jpg",
+  "nom": "h-gemmyo",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 5,
+  "alt": "Longue table dressée sous un lustre, bougies et rideaux de velours, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-11.jpg",
+  "nom": "h-tara",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 5,
+  "alt": "Invitée en léopard derrière une caméra d'époque, plateau télé des années 70, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio-2.png",
+  "nom": "h-hermes",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 5,
+  "alt": "Silhouette qui court dans la neige en tirant une valise, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio-2.jpg",
+  "nom": "h-videoclub",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "Chambre rose et bleue éclairée au néon, pour l'album Euphories de Vidéo Club"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-18.jpg",
+  "nom": "h-coiff",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "Trois modèles devant des aplats lilas et bleus, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-3.jpg",
+  "nom": "h-atelier",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "Salon d'atelier chaleureux, canapé et grandes fenêtres, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-11.jpg",
+  "nom": "u-photo",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   820,
+   1100
+  ],
+  "beaute": 5,
+  "alt": "Mains baguées croisées sous le menton, séance Gemmyo",
+  "cadrage": [
+   50,
+   52
+  ]
+ },
+ {
+  "source": "recu/site/erwanrio-recu/pubs.jpg",
+  "nom": "u-pub",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   820,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Décor de jungle construit en studio, cabane de branchages, pour un billboard SeLoger.com"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/louboutin-2.png",
+  "nom": "u-brand",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   820,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Pouf rouge sur fond gris bleuté, plateau Louboutin"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-20.jpg",
+  "nom": "u-web",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   820,
+   1100
+  ],
+  "beaute": 3,
+  "alt": "Quatre personnalités devant une arche de fleurs, décor d'une vidéo web"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/events.png",
+  "nom": "u-events",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   820,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Salon rose aux coussins à motifs, la Yéyé Room"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yves-rocher-2-erwanrio-8.jpg",
+  "nom": "u-textures",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   820,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Trait de crème dans lequel sont écrits les mots « Renforce la barrière cutanée », pour Yves Rocher"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-14.jpg",
+  "nom": "s-gemmyo",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 5,
+  "alt": "Dîner aux chandelles, convives en tenue de soirée, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-2.jpg",
+  "nom": "s-tara",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 5,
+  "alt": "Studio télé vintage, moniteur et rideaux de velours, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio.png",
+  "nom": "s-hermes",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 5,
+  "alt": "Luge rouge et silhouette allongée dans la neige, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio.jpg",
+  "nom": "s-videoclub",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Pochette de l'album Euphories de Vidéo Club, chambre rose et bleue"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-9.jpg",
+  "nom": "s-coiff",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Portrait devant un cercle lilas, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-2.jpg",
+  "nom": "s-atelier",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Modèle sur un canapé dans un salon d'atelier, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/shine-erwanrio-12.jpg",
+  "nom": "s-shine",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Grand bureau lumineux, tables et bancs rouges, pour Shine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-18.jpg",
+  "nom": "pe-tara",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   2000
+  ],
+  "beaute": 5,
+  "alt": "Le plateau de télévision construit pour Tara Jarmon : rideaux de velours, fauteuils, caméras d'époque",
+  "mobile": "9:16",
+  "source_mobile": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-12.jpg"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/brand-content.png",
+  "nom": "bc-dior",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Fenêtre en noir et blanc où s'affiche le nom Dior"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/dior.png",
+  "nom": "bc-dior-2",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Entretien filmé en noir et blanc, caméra sur trépied, pour Dior"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/louboutin.png",
+  "nom": "bc-louboutin",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Jambes en collants bleus et escarpins à semelle rouge devant un panneau, pour Louboutin"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/louboutin-2.png",
+  "nom": "bc-louboutin-2",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 5,
+  "alt": "Modèle assise sur un pouf rouge, plateau gris bleuté, pour Louboutin"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/louboutin-3.png",
+  "nom": "bc-louboutin-3",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Silhouette en manteau noir à côté d'un grand 7, pour Louboutin"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/louboutin-4.png",
+  "nom": "bc-louboutin-4",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Escarpin argenté posé sur une planche de skate, pour Louboutin"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/louboutin-6.png",
+  "nom": "bc-louboutin-6",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Babies vernies et fauteuil de cuir, pour Louboutin"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/provencale-2.png",
+  "nom": "bc-louis-xiii",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Carafe de cognac dans un anneau de laiton, pour Louis XIII"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/kenzo.png",
+  "nom": "bc-kenzo",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Œil géant au centre d'une roue « Truth or Dare », pour Kenzo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/caudalie-2.png",
+  "nom": "bc-kenzo-2",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Flacons de verre et coquelicots rouges sur fond blanc, pour Kenzo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/prime-video-x-fraiches.png",
+  "nom": "bc-caudalie",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Main tenant un pot de crème rose près d'un réveil, fond rose, pour Caudalie"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/dior-2.png",
+  "nom": "bc-caudalie-2",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Salle de bains bleu pâle où pose une invitée, pour Caudalie"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/one-blade-x-filip.png",
+  "nom": "bc-hr",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Pot de crème Helena Rubinstein en très gros plan"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/helena-rubinstein.png",
+  "nom": "bc-avene",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Tube Avène sur fond rose à motifs"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maybelline-2.png",
+  "nom": "bc-elseve",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Modèle rousse et téléphone rose vintage, pour Elsève"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/avene.png",
+  "nom": "bc-loreal",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Portrait blond platine sur fond clair, pour L'Oréal Paris"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes.png",
+  "nom": "bc-hermes",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Modèle assis dans la neige, gants rouges, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/provencale.png",
+  "nom": "bc-hermes-2",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Luge de bois en mouvement dans la neige, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tutos-cnam.png",
+  "nom": "bc-yves-rocher",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Flacon et pot bleus Yves Rocher sur fond clair"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/castorama.png",
+  "nom": "bc-castorama",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Homme devant un miroir de salle de bains éclairé, pour Castorama"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/castorama-2.png",
+  "nom": "bc-castorama-2",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Scène de salle de bains, pour Castorama"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/pubs.jpg",
+  "nom": "p-seloger",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "Décor de jungle en studio pour SeLoger.com, billboard avant Koh-Lanta"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/se-loger.jpg",
+  "nom": "p-123",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Conductrice au volant, pour 123 Pare-Brise"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/123-pare-brise.jpg",
+  "nom": "p-reghalal",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Boîte de nuggets posée dans une cuisine, pour Réghalal"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/bold.jpg",
+  "nom": "p-infotri",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Famille réunie autour d'une table, campagne « Chaque geste compte », Info Tri"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/reghalal.jpg",
+  "nom": "p-infotri-2",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Partie de pétanque dans un jardin, campagne Info Tri"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tetes-brulees.jpg",
+  "nom": "p-spartoo",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Bottine posée sur un socle turquoise, pour Spartoo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/riviera-bar.jpg",
+  "nom": "p-tetes",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Salle de classe encadrée de bandes jaunes et noires, pour Têtes Brûlées"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/risques-pro.jpg",
+  "nom": "p-riviera",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Chef en toque dans une cuisine, pour Riviera & Bar"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/impekkable.jpg",
+  "nom": "p-match",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Rayon fruits et légumes d'un supermarché, pour Match"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/cosima.jpg",
+  "nom": "p-impekkable",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Grand sac bleu Impekkable porté dans une rue"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/ldlc.jpg",
+  "nom": "p-mikit",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Maison neuve et perroquet géant sur la pelouse, pour Mikit"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/ldlc-2.jpg",
+  "nom": "p-lovys",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Jeune homme assis au milieu de cartons de déménagement, pour Lovys"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/match.jpg",
+  "nom": "p-dgfip",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Trois jeunes penchés sur un projet dans un garage, pour la DGFIP"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault.webp",
+  "nom": "w-purplemind",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo PurpleMind"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-2.jpg",
+  "nom": "w-temps",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature du clip Monsieur Temps d'Emy LTR"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-7.jpg",
+  "nom": "w-suderis",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de Sudéris II"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-8.webp",
+  "nom": "w-djilsi",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de Djilsi : s'échapper d'un camion qui roule vers l'eau"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-12.webp",
+  "nom": "w-talent",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature du Pachas Talent Show de Mayadorable"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-13.jpg",
+  "nom": "w-lena",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de Léna Situations, record du monde"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-14.webp",
+  "nom": "w-pachas",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature des Pachas, création de leur studio"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-15.webp",
+  "nom": "w-eve",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature d'Ève et sa quête"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-17.webp",
+  "nom": "w-boite",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de C'est dans la boîte, Amazon Prime Video"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-19.jpg",
+  "nom": "w-4potes",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de 4 potes et 1 bouton, Prime Video"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-21.webp",
+  "nom": "w-vieux",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature d'Océane, 5 vieux contre 1 jeune caché"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-24.webp",
+  "nom": "w-glucose",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la MasterClass Glucose Goddess"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/maxresdefault-25.jpg",
+  "nom": "w-canal",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de Loup-Garou, Canal+"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/custom-88a4e52f-bc60-479d.jpg",
+  "nom": "w-royal",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la Royal Watch Party, Amazon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/custom-84240f6e-c777-46f5.jpg",
+  "nom": "w-tomorrow",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la Watch Party The Tomorrow War, Amazon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/custom-7754bf7c-5379-4f68.jpg",
+  "nom": "w-primetime",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de Prime Time pour Amazon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/events.png",
+  "nom": "ev-yeye",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 4,
+  "alt": "Salon rose, coussins à motifs et cœurs rouges, la Yéyé Room"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yeye-room.png",
+  "nom": "ev-nintendo",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   700,
+   1010
+  ],
+  "beaute": 3,
+  "alt": "Mur violet où s'affiche « Everybody 1-2-Switch », pour Nintendo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio-3.png",
+  "nom": "ph-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1400
+  ],
+  "beaute": 5,
+  "alt": "Vue du dessus : une silhouette couchée au centre d'un cercle tracé dans la neige, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-15.jpg",
+  "nom": "ph-gemmyo-1",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Longue table sous un lustre, bougies et velours, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-17.jpg",
+  "nom": "ph-gemmyo-2",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Convives attablés à la lueur des bougies, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-11.jpg",
+  "nom": "ph-gemmyo-3",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Portrait souriant, mains baguées, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-12.jpg",
+  "nom": "ph-gemmyo-4",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Table dressée, chandeliers, verres ciselés et écrin, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-9.jpg",
+  "nom": "ph-gemmyo-5",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Main au bracelet doré sur une nappe verte, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-6.jpg",
+  "nom": "ph-gemmyo-6",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Invitée assise dans un fauteuil doré, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-18.jpg",
+  "nom": "ph-tara-1",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Plateau de télévision vintage, deux invitées et caméras, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-3.jpg",
+  "nom": "ph-tara-2",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Caméra d'époque devant une invitée en vert, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-16.jpg",
+  "nom": "ph-tara-3",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Veste à carreaux et col à pois, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-10.jpg",
+  "nom": "ph-tara-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Image en noir et blanc sur un moniteur de régie, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-11.jpg",
+  "nom": "ph-tara-5",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Invitée en léopard derrière une caméra, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-21.jpg",
+  "nom": "ph-tara-6",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Bureau de présentateur et invitées en plateau, pour Tara Jarmon"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio.png",
+  "nom": "ph-hermes-1",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Luge rouge dans la neige, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio-2.png",
+  "nom": "ph-hermes-2",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Course dans la neige avec une valise, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio-3.png",
+  "nom": "ph-hermes-3",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Cercle tracé dans la neige vu du dessus, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/hermes-erwanrio-4.png",
+  "nom": "ph-hermes-4",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Foulard soulevé par le vent sur la neige, pour Hermès"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio-2.jpg",
+  "nom": "ph-vc-1",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Couple dans une chambre rose et bleue, Vidéo Club"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio-4.jpg",
+  "nom": "ph-vc-2",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Guitare et ampli baignés de lumière bleue, Vidéo Club"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio-8.jpg",
+  "nom": "ph-vc-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Chambre d'adolescent rose, guitariste assis, Vidéo Club"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio-13.jpg",
+  "nom": "ph-vc-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Dinosaure blanc posé sur une console rose, Vidéo Club"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/video-club-erwanrio.jpg",
+  "nom": "ph-vc-5",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Pochette de l'album Euphories de Vidéo Club"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-10.jpg",
+  "nom": "ph-coiff-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Modèle assise devant des aplats pastel, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-18.jpg",
+  "nom": "ph-coiff-2",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Trois amis devant un fond lilas et bleu, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-15.jpg",
+  "nom": "ph-coiff-3",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Profil devant un cercle vert et un aplat violet, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-22.jpg",
+  "nom": "ph-coiff-4",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Couple devant des aplats bleu et lilas, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-4.jpg",
+  "nom": "ph-coiff-5",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Dos nu et robe orange sur fond jaune, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/coiff-co-erwanrio-24.jpg",
+  "nom": "ph-coiff-6",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Deux amies qui rient devant des aplats vert et lilas, pour Coiff & Co"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-3.jpg",
+  "nom": "ph-atelier-1",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Trois modèles sur un canapé, salon d'atelier, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-5.jpg",
+  "nom": "ph-atelier-2",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Modèle en veste marine sur un canapé, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-9.jpg",
+  "nom": "ph-atelier-3",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Modèle assise sur un tapis de laine, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-12.jpg",
+  "nom": "ph-atelier-4",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Modèle en combinaison crème contre un mur de pierre, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-4.jpg",
+  "nom": "ph-atelier-5",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Modèle assise sur une table ronde, échelle et chevalets, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/atelier-intermede-erwanrio-14.jpg",
+  "nom": "ph-atelier-6",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Modèle en robe kaki assise sur un banc de bois, pour Atelier Intermède"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/shine-erwanrio-12.jpg",
+  "nom": "ph-shine-1",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Open space lumineux, tables et bancs rouges, pour Shine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/shine-erwanrio-3.jpg",
+  "nom": "ph-shine-2",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Réunion autour d'une table bleue devant un rideau rose, pour Shine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/shine-erwanrio-18.jpg",
+  "nom": "ph-shine-3",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Femme qui passe une porte rouge, pour Shine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/shine-erwanrio-10.jpg",
+  "nom": "ph-shine-4",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Atelier d'expédition, cartons et tablette, pour Shine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/shine-erwanrio-16.jpg",
+  "nom": "ph-shine-5",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Bureau vu d'en haut, équipe au travail, pour Shine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yves-rocher-2-erwanrio-7.jpg",
+  "nom": "ph-yr-1",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Trait de crème sur fond vert où l'on lit « 100 h d'hydratation », pour Yves Rocher"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yves-rocher-2-erwanrio-8.jpg",
+  "nom": "ph-yr-2",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Crème où sont écrits les mots « Renforce la barrière cutanée », pour Yves Rocher"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yves-rocher-2-erwanrio-9.jpg",
+  "nom": "ph-yr-3",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Fond de teint étalé où l'on lit « FPS 50 », pour Yves Rocher"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yves-rocher-2-erwanrio-2.jpg",
+  "nom": "ph-yr-4",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Pot de crème bleu ouvert, texture fouettée, pour Yves Rocher"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/yves-rocher-erwanrio-2.jpg",
+  "nom": "ph-yr-5",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Mains dans des cheveux mouillés, gamme Réparation d'Yves Rocher"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/nora-hamzawi-erwanrio-7.jpg",
+  "nom": "ph-nora-1",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Couverture du roman-photo « Couple » de Nora Hamzawi"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/nora-hamzawi-erwanrio-3.jpg",
+  "nom": "ph-nora-2",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Page du roman-photo : un couple à table dans une cuisine"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/nora-hamzawi-erwanrio-5.jpg",
+  "nom": "ph-nora-3",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Page du roman-photo : « T'as pas vu mes t-shirts blancs ? »"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-2.png",
+  "nom": "ph-bonnemaman-1",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Mains d'enfant tenant un pot de confiture décoré de fleurs, pour Bonne Maman"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/gemmyo-erwanrio-16.jpg",
+  "nom": "pr-visuel",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "beaute": 4,
+  "alt": "Lampe de laiton, coupe de champagne et écrin à bague sur une console, pour Gemmyo"
+ },
+ {
+  "source": "recu/site/erwanrio-recu/tara-jarmon-erwanrio-5.jpg",
+  "nom": "ref-ouverture",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960,
+   1333
+  ],
+  "beaute": 4,
+  "alt": "Moniteur Sony d'époque qui affiche une invitée en plateau, séance Tara Jarmon"
+ },
+ {
+  "source": "recu/grok/studio.jpg",
+  "nom": "grok/studio",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "beaute": 5,
+  "alt": "Studio photo vide au fond blanc arrondi, tabouret de bois et projecteurs éteints (illustration générée)",
+  "mobile": "9:16",
+  "source_mobile": "recu/grok/studio-mobile.jpg",
+  "page": "contact",
+  "emplacement": "Contact : ouverture (grand fond, texte à gauche)",
+  "priorite": "indispensable",
+  "zone_texte": "gauche",
+  "gabarit": "ouverture",
+  "consigne_scene": "a wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title"
+ },
+ {
+  "source": "recu/grok/table.jpg",
+  "nom": "grok/table",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Table de travail de décorateur : échantillons de tissus, nuancier, mètre ruban, croquis (illustration générée)",
+  "page": "contact",
+  "emplacement": "Contact : section « Pour un premier échange » (image à droite)",
+  "priorite": "conseillee",
+  "gabarit": "scene-metier",
+  "consigne_scene": "top-down view of a set designer's work table: fabric swatches in muted colours, a paint colour fan deck, a yellow measuring tape, a cutter, small wooden furniture samples, loose sheets of blank tracing paper, a coffee cup, warm natural light, cobalt blue accents on one swatch"
+ },
+ {
+  "source": "recu/grok/atelier.jpg",
+  "nom": "grok/atelier",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Coin d'atelier de décor : châssis de bois, pots de peinture et toile blanche (illustration générée)",
+  "page": "404",
+  "emplacement": "Page 404 : image à droite du titre",
+  "priorite": "conseillee",
+  "gabarit": "404",
+  "consigne_scene": "a corner of a film set construction workshop: an unpainted plywood wall flat on its wooden frame leaning against a white wall, a half-built doorway frame, paint cans and rollers on a drop cloth, a stepladder, a single work lamp, quiet and empty, nobody in the frame"
+ }
+]

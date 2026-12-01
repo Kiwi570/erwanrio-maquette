@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Films · Erwan Rio</title>
+<meta name="description" content="Publicités, brand content, vidéos web et événements : les décors d&#39;Erwan Rio, avec la production et la réalisation.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://erwanrio-maquette.vercel.app/films">
+<style>:root{--fond:#F2F0EB;--texte:#131417;--voile-fond:#012FA6;--ouverture-fond:#F2F0EB;--menu-fond:#F2F0EB}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script src="/assets/vendor/Flip.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F0EB">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Erwan Rio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Films · Erwan Rio">
+<meta property="og:description" content="Publicités, brand content, vidéos web et événements : les décors d&#39;Erwan Rio, avec la production et la réalisation.">
+<meta property="og:url" content="https://erwanrio-maquette.vercel.app/films">
+<meta property="og:image" content="https://erwanrio-maquette.vercel.app/assets/partage/films-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Films et brand content d&#39;Erwan Rio">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Erwan Rio","jobTitle":"Décorateur, set designer","url":"https://erwanrio-maquette.vercel.app/","telephone":"+33699847546","email":"erwan@erwanrio.fr","knowsAbout":["Décor","Set design","Accessoires","Photographie","Publicité","Brand content"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Films</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-disque">
+    <svg class="ouverture-anneau" viewBox="0 0 200 200" aria-hidden="true"><circle class="anneau-trait" cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1.5"/><g class="anneau-graduations"><line x1="100" y1="2" x2="100" y2="14" transform="rotate(0 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(7.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(15 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(22.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(30 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(37.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(45 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(52.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(60 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(67.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(75 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(82.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(90 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(97.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(105 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(112.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(120 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(127.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(135 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(142.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(150 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(157.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(165 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(172.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(180 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(187.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(195 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(202.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(210 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(217.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(225 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(232.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(240 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(247.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(255 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(262.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(270 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(277.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(285 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(292.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(300 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(307.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(315 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(322.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(330 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(337.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(345 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(352.5 100 100)"/></g></svg>
+    <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="96" height="96" data-ouverture-objet>
+  </div>
+  <p class="ouverture-nom">Erwan Rio</p>
+  <p class="ouverture-ligne">Décorateur · set designer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Erwan Rio, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Erwan Rio</b><small>Décorateur, set designer</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films" aria-current="page">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Films" aria-current="page">Films</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33699847546">Appeler 06 99 84 75 46</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-films" id="debut">
+  <div class="ouv-films-texte">
+      <p class="surtitre hero-anime">Films</p>
+      <h1 class="titre-nombre"><span class="l-masque"><span class="l nombre-geant">52</span></span><span class="l-masque"><span class="l">projets en images</span></span></h1>
+      <p class="hero-intro hero-anime masque-ecran-tres-bas">Publicités, brand content, vidéos web et événements : des images de ses tournages, avec la production et la réalisation quand elles sont connues.</p>
+      <div class="hero-actions hero-anime">
+        <a class="bouton" href="#grille" data-action-principale data-survol="magnetique">Voir la grille</a>
+      </div>
+      <div class="raccourcis hero-anime" data-info-cle role="group" aria-label="Filtrer par univers">
+        <button type="button" class="filtre filtre--petit" data-filtre-externe="pub">Publicité <span class="filtre-n">13</span></button><button type="button" class="filtre filtre--petit" data-filtre-externe="brand-content">Brand content <span class="filtre-n">21</span></button><button type="button" class="filtre filtre--petit" data-filtre-externe="web">Web <span class="filtre-n">16</span></button><button type="button" class="filtre filtre--petit" data-filtre-externe="events">Événements <span class="filtre-n">2</span></button>
+      </div>
+  </div>
+  <div class="bande" data-iris-centre>
+    <div class="bande-col bande-col--0" data-effet="bande">
+      <figure class="media bande-media" style="--cadrage:68% 43%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/bc-louboutin-2-1010.webp" srcset="/assets/images/bc-louboutin-2-400.webp 400w, /assets/images/bc-louboutin-2-700.webp 700w, /assets/images/bc-louboutin-2-1010.webp 1010w" sizes="(max-width: 760px) 40vw, 17vw" alt="Modèle assise sur un pouf rouge, plateau gris bleuté, pour Louboutin" width="1010" height="1010" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media bande-media" style="--cadrage:48% 48%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/bc-kenzo-1010.webp" srcset="/assets/images/bc-kenzo-400.webp 400w, /assets/images/bc-kenzo-700.webp 700w, /assets/images/bc-kenzo-1010.webp 1010w" sizes="(max-width: 760px) 40vw, 17vw" alt="Œil géant au centre d&#39;une roue « Truth or Dare », pour Kenzo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media bande-media" style="--cadrage:50% 51%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/ev-yeye-1010.webp" srcset="/assets/images/ev-yeye-400.webp 400w, /assets/images/ev-yeye-700.webp 700w, /assets/images/ev-yeye-1010.webp 1010w" sizes="(max-width: 760px) 40vw, 17vw" alt="Salon rose, coussins à motifs et cœurs rouges, la Yéyé Room" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div><div class="bande-col bande-col--1" data-effet="bande">
+      <figure class="media bande-media" style="--cadrage:47% 57%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/p-seloger-1280.webp" srcset="/assets/images/p-seloger-480.webp 480w, /assets/images/p-seloger-800.webp 800w, /assets/images/p-seloger-1280.webp 1280w" sizes="(max-width: 760px) 40vw, 17vw" alt="Décor de jungle en studio pour SeLoger.com, billboard avant Koh-Lanta" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media bande-media" style="--cadrage:49% 43%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/w-canal-1280.webp" srcset="/assets/images/w-canal-480.webp 480w, /assets/images/w-canal-800.webp 800w, /assets/images/w-canal-1280.webp 1280w" sizes="(max-width: 760px) 40vw, 17vw" alt="Miniature de Loup-Garou, Canal+" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media bande-media" style="--cadrage:50% 48%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/bc-dior-1010.webp" srcset="/assets/images/bc-dior-400.webp 400w, /assets/images/bc-dior-700.webp 700w, /assets/images/bc-dior-1010.webp 1010w" sizes="(max-width: 760px) 40vw, 17vw" alt="Fenêtre en noir et blanc où s&#39;affiche le nom Dior" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="grille-films conteneur" id="grille" data-filtrable data-param="univers" data-flip>
+  <div class="filtres" role="group" aria-label="Filtrer par univers">
+    <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout <span class="filtre-n">52</span></button>
+    <button type="button" class="filtre" data-filtre="pub" aria-pressed="false">Publicité <span class="filtre-n">13</span></button><button type="button" class="filtre" data-filtre="brand-content" aria-pressed="false">Brand content <span class="filtre-n">21</span></button><button type="button" class="filtre" data-filtre="web" aria-pressed="false">Web <span class="filtre-n">16</span></button><button type="button" class="filtre" data-filtre="events" aria-pressed="false">Événements <span class="filtre-n">2</span></button>
+  </div>
+  <p class="filtres-compte" aria-live="polite"><b data-compte>52</b> projets affichés</p>
+  <ul class="films-grille" data-anime="cascade" data-liste>
+    <li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=seloger" data-sans-transition data-vue="seloger" data-groupe="films" data-titre="SeLoger.com · billboard avant Koh-Lanta" data-credits="Prod. Sixtine · Réal. Sébastien Sort" aria-label="Voir en grand : SeLoger.com, billboard avant Koh-Lanta">
+        <figure class="media carte-film-media" style="--cadrage:47% 57%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-seloger-1280.webp" srcset="/assets/images/p-seloger-480.webp 480w, /assets/images/p-seloger-800.webp 800w, /assets/images/p-seloger-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Décor de jungle en studio pour SeLoger.com, billboard avant Koh-Lanta" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">SeLoger.com</h2>
+      <p class="carte-film-detail">billboard avant Koh-Lanta</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Sébastien Sort</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=louboutin" data-sans-transition data-vue="louboutin" data-groupe="films" data-titre="Louboutin" data-credits="Prod. Punch Agency · Réal. Issa Tall" aria-label="Voir en grand : Louboutin">
+        <figure class="media carte-film-media" style="--cadrage:68% 43%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-louboutin-2-1010.webp" srcset="/assets/images/bc-louboutin-2-400.webp 400w, /assets/images/bc-louboutin-2-700.webp 700w, /assets/images/bc-louboutin-2-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Modèle assise sur un pouf rouge, plateau gris bleuté, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Louboutin</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=dior" data-sans-transition data-vue="dior" data-groupe="films" data-titre="Dior" data-credits="Prod. Titre Provisoire · Réal. Marc Thomas" aria-label="Voir en grand : Dior">
+        <figure class="media carte-film-media" style="--cadrage:50% 48%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-dior-1010.webp" srcset="/assets/images/bc-dior-400.webp 400w, /assets/images/bc-dior-700.webp 700w, /assets/images/bc-dior-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Fenêtre en noir et blanc où s&#39;affiche le nom Dior" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Dior</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Titre Provisoire</span><span><abbr title="Réalisation">Réal.</abbr> Marc Thomas</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=prime-4-potes" data-sans-transition data-vue="prime-4-potes" data-groupe="films" data-titre="Prime Video · 4 potes et 1 bouton" data-credits="" aria-label="Voir en grand : Prime Video, 4 potes et 1 bouton">
+        <figure class="media carte-film-media" style="--cadrage:52% 40%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-4potes-1280.webp" srcset="/assets/images/w-4potes-480.webp 480w, /assets/images/w-4potes-800.webp 800w, /assets/images/w-4potes-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de 4 potes et 1 bouton, Prime Video" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Prime Video</h2>
+      <p class="carte-film-detail">4 potes et 1 bouton</p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=kenzo" data-sans-transition data-vue="kenzo" data-groupe="films" data-titre="Kenzo" data-credits="Prod. Agence Touché" aria-label="Voir en grand : Kenzo">
+        <figure class="media carte-film-media" style="--cadrage:48% 48%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-kenzo-1010.webp" srcset="/assets/images/bc-kenzo-400.webp 400w, /assets/images/bc-kenzo-700.webp 700w, /assets/images/bc-kenzo-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Œil géant au centre d&#39;une roue « Truth or Dare », pour Kenzo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Kenzo</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Agence Touché</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=reghalal" data-sans-transition data-vue="reghalal" data-groupe="films" data-titre="Réghalal" data-credits="Prod. High Sea · Réal. Christophe Jambert" aria-label="Voir en grand : Réghalal">
+        <figure class="media carte-film-media" style="--cadrage:28% 17%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-reghalal-1280.webp" srcset="/assets/images/p-reghalal-480.webp 480w, /assets/images/p-reghalal-800.webp 800w, /assets/images/p-reghalal-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Boîte de nuggets posée dans une cuisine, pour Réghalal" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Réghalal</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> High Sea</span><span><abbr title="Réalisation">Réal.</abbr> Christophe Jambert</span></p>
+    </li><li class="carte-film" data-u="events" data-item>
+      <a class="vignette" href="/films?vue=yeye-room" data-sans-transition data-vue="yeye-room" data-groupe="films" data-titre="La Yéyé Room · Atmosphera x Cha Cha Pop x Grazia, Westfield Les 4 Temps" data-credits="" aria-label="Voir en grand : La Yéyé Room, Atmosphera x Cha Cha Pop x Grazia, Westfield Les 4 Temps">
+        <figure class="media carte-film-media" style="--cadrage:50% 51%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/ev-yeye-1010.webp" srcset="/assets/images/ev-yeye-400.webp 400w, /assets/images/ev-yeye-700.webp 700w, /assets/images/ev-yeye-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Salon rose, coussins à motifs et cœurs rouges, la Yéyé Room" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Événements</p>
+      <h2 class="carte-film-nom">La Yéyé Room</h2>
+      <p class="carte-film-detail">Atmosphera x Cha Cha Pop x Grazia, Westfield Les 4 Temps</p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=louis-xiii" data-sans-transition data-vue="louis-xiii" data-groupe="films" data-titre="Louis XIII" data-credits="Prod. Sixtine" aria-label="Voir en grand : Louis XIII">
+        <figure class="media carte-film-media" style="--cadrage:54% 55%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-louis-xiii-1010.webp" srcset="/assets/images/bc-louis-xiii-400.webp 400w, /assets/images/bc-louis-xiii-700.webp 700w, /assets/images/bc-louis-xiii-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Carafe de cognac dans un anneau de laiton, pour Louis XIII" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Louis XIII</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=canal-loup-garou" data-sans-transition data-vue="canal-loup-garou" data-groupe="films" data-titre="Canal+ · Loup-Garou" data-credits="Prod. Canal+ Factory" aria-label="Voir en grand : Canal+, Loup-Garou">
+        <figure class="media carte-film-media" style="--cadrage:49% 43%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-canal-1280.webp" srcset="/assets/images/w-canal-480.webp 480w, /assets/images/w-canal-800.webp 800w, /assets/images/w-canal-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de Loup-Garou, Canal+" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Canal+</h2>
+      <p class="carte-film-detail">Loup-Garou</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Canal+ Factory</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=hermes" data-sans-transition data-vue="hermes" data-groupe="films" data-titre="Hermès" data-credits="Prod. Iconoclast · Réal. Scottie Cameron" aria-label="Voir en grand : Hermès">
+        <figure class="media carte-film-media" style="--cadrage:49% 30%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-hermes-1010.webp" srcset="/assets/images/bc-hermes-400.webp 400w, /assets/images/bc-hermes-700.webp 700w, /assets/images/bc-hermes-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Modèle assis dans la neige, gants rouges, pour Hermès" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Hermès</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Iconoclast</span><span><abbr title="Réalisation">Réal.</abbr> Scottie Cameron</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=spartoo" data-sans-transition data-vue="spartoo" data-groupe="films" data-titre="Spartoo" data-credits="Prod. Sixtine · Réal. Bounty / Banana" aria-label="Voir en grand : Spartoo">
+        <figure class="media carte-film-media" style="--cadrage:49% 45%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-spartoo-1280.webp" srcset="/assets/images/p-spartoo-480.webp 480w, /assets/images/p-spartoo-800.webp 800w, /assets/images/p-spartoo-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Bottine posée sur un socle turquoise, pour Spartoo" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Spartoo</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Bounty / Banana</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=louboutin-2" data-sans-transition data-vue="louboutin-2" data-groupe="films" data-titre="Louboutin" data-credits="Prod. Punch Agency · Réal. Issa Tall" aria-label="Voir en grand : Louboutin">
+        <figure class="media carte-film-media" style="--cadrage:51% 53%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-louboutin-1010.webp" srcset="/assets/images/bc-louboutin-400.webp 400w, /assets/images/bc-louboutin-700.webp 700w, /assets/images/bc-louboutin-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Jambes en collants bleus et escarpins à semelle rouge devant un panneau, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Louboutin</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=eve-quete" data-sans-transition data-vue="eve-quete" data-groupe="films" data-titre="Ève et sa quête" data-credits="Prod. Carpe Diem Productions · Réal. Haroun Saifi" aria-label="Voir en grand : Ève et sa quête">
+        <figure class="media carte-film-media" style="--cadrage:65% 39%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-eve-1280.webp" srcset="/assets/images/w-eve-480.webp 480w, /assets/images/w-eve-800.webp 800w, /assets/images/w-eve-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature d&#39;Ève et sa quête" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Ève et sa quête</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Carpe Diem Productions</span><span><abbr title="Réalisation">Réal.</abbr> Haroun Saifi</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=caudalie" data-sans-transition data-vue="caudalie" data-groupe="films" data-titre="Caudalie" data-credits="" aria-label="Voir en grand : Caudalie">
+        <figure class="media carte-film-media" style="--cadrage:55% 56%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-caudalie-1010.webp" srcset="/assets/images/bc-caudalie-400.webp 400w, /assets/images/bc-caudalie-700.webp 700w, /assets/images/bc-caudalie-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Main tenant un pot de crème rose près d&#39;un réveil, fond rose, pour Caudalie" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Caudalie</h2>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=tetes-brulees" data-sans-transition data-vue="tetes-brulees" data-groupe="films" data-titre="Têtes Brûlées" data-credits="Prod. Sixtine · Photo Maxime Baudin" aria-label="Voir en grand : Têtes Brûlées">
+        <figure class="media carte-film-media" style="--cadrage:96% 58%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-tetes-1280.webp" srcset="/assets/images/p-tetes-480.webp 480w, /assets/images/p-tetes-800.webp 800w, /assets/images/p-tetes-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Salle de classe encadrée de bandes jaunes et noires, pour Têtes Brûlées" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Têtes Brûlées</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span>Photo Maxime Baudin</span></p>
+    </li><li class="carte-film" data-u="events" data-item>
+      <a class="vignette" href="/films?vue=nintendo" data-sans-transition data-vue="nintendo" data-groupe="films" data-titre="Nintendo · Everybody 1-2-Switch chez TikTok France" data-credits="" aria-label="Voir en grand : Nintendo, Everybody 1-2-Switch chez TikTok France">
+        <figure class="media carte-film-media" style="--cadrage:48% 47%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/ev-nintendo-1010.webp" srcset="/assets/images/ev-nintendo-400.webp 400w, /assets/images/ev-nintendo-700.webp 700w, /assets/images/ev-nintendo-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Mur violet où s&#39;affiche « Everybody 1-2-Switch », pour Nintendo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Événements</p>
+      <h2 class="carte-film-nom">Nintendo</h2>
+      <p class="carte-film-detail">Everybody 1-2-Switch chez TikTok France</p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=kenzo-2" data-sans-transition data-vue="kenzo-2" data-groupe="films" data-titre="Kenzo" data-credits="Prod. Agence Touché" aria-label="Voir en grand : Kenzo">
+        <figure class="media carte-film-media" style="--cadrage:36% 38%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-kenzo-2-1010.webp" srcset="/assets/images/bc-kenzo-2-400.webp 400w, /assets/images/bc-kenzo-2-700.webp 700w, /assets/images/bc-kenzo-2-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Flacons de verre et coquelicots rouges sur fond blanc, pour Kenzo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Kenzo</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Agence Touché</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=glucose-goddess" data-sans-transition data-vue="glucose-goddess" data-groupe="films" data-titre="Glucose Goddess · MasterClass" data-credits="Prod. Sixtine" aria-label="Voir en grand : Glucose Goddess, MasterClass">
+        <figure class="media carte-film-media" style="--cadrage:49% 40%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-glucose-1280.webp" srcset="/assets/images/w-glucose-480.webp 480w, /assets/images/w-glucose-800.webp 800w, /assets/images/w-glucose-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de la MasterClass Glucose Goddess" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Glucose Goddess</h2>
+      <p class="carte-film-detail">MasterClass</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=mikit" data-sans-transition data-vue="mikit" data-groupe="films" data-titre="Mikit" data-credits="Prod. Sixtine · Réal. Sébastien Sort" aria-label="Voir en grand : Mikit">
+        <figure class="media carte-film-media" style="--cadrage:39% 42%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-mikit-1280.webp" srcset="/assets/images/p-mikit-480.webp 480w, /assets/images/p-mikit-800.webp 800w, /assets/images/p-mikit-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Maison neuve et perroquet géant sur la pelouse, pour Mikit" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Mikit</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Sébastien Sort</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=hermes-2" data-sans-transition data-vue="hermes-2" data-groupe="films" data-titre="Hermès" data-credits="Prod. Iconoclast · Réal. Scottie Cameron" aria-label="Voir en grand : Hermès">
+        <figure class="media carte-film-media" style="--cadrage:55% 33%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-hermes-2-1010.webp" srcset="/assets/images/bc-hermes-2-400.webp 400w, /assets/images/bc-hermes-2-700.webp 700w, /assets/images/bc-hermes-2-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Luge de bois en mouvement dans la neige, pour Hermès" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Hermès</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Iconoclast</span><span><abbr title="Réalisation">Réal.</abbr> Scottie Cameron</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=louboutin-3" data-sans-transition data-vue="louboutin-3" data-groupe="films" data-titre="Louboutin" data-credits="Prod. Punch Agency · Réal. Issa Tall" aria-label="Voir en grand : Louboutin">
+        <figure class="media carte-film-media" style="--cadrage:39% 28%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-louboutin-3-1010.webp" srcset="/assets/images/bc-louboutin-3-400.webp 400w, /assets/images/bc-louboutin-3-700.webp 700w, /assets/images/bc-louboutin-3-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Silhouette en manteau noir à côté d&#39;un grand 7, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Louboutin</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=lena-situations" data-sans-transition data-vue="lena-situations" data-groupe="films" data-titre="Léna Situations · On a un record du monde" data-credits="Prod. QLP" aria-label="Voir en grand : Léna Situations, On a un record du monde">
+        <figure class="media carte-film-media" style="--cadrage:50% 30%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-lena-1280.webp" srcset="/assets/images/w-lena-480.webp 480w, /assets/images/w-lena-800.webp 800w, /assets/images/w-lena-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de Léna Situations, record du monde" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Léna Situations</h2>
+      <p class="carte-film-detail">On a un record du monde</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=riviera-bar" data-sans-transition data-vue="riviera-bar" data-groupe="films" data-titre="Riviera &amp; Bar" data-credits="Prod. Sixtine" aria-label="Voir en grand : Riviera &amp; Bar">
+        <figure class="media carte-film-media" style="--cadrage:48% 38%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-riviera-1280.webp" srcset="/assets/images/p-riviera-480.webp 480w, /assets/images/p-riviera-800.webp 800w, /assets/images/p-riviera-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Chef en toque dans une cuisine, pour Riviera &amp; Bar" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Riviera &amp; Bar</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=elseve" data-sans-transition data-vue="elseve" data-groupe="films" data-titre="Elsève" data-credits="Prod. Sixtine Paris · Réal. Cédric Coldfly" aria-label="Voir en grand : Elsève">
+        <figure class="media carte-film-media" style="--cadrage:31% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-elseve-1010.webp" srcset="/assets/images/bc-elseve-400.webp 400w, /assets/images/bc-elseve-700.webp 700w, /assets/images/bc-elseve-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Modèle rousse et téléphone rose vintage, pour Elsève" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Elsève</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine Paris</span><span><abbr title="Réalisation">Réal.</abbr> Cédric Coldfly</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=dior-2" data-sans-transition data-vue="dior-2" data-groupe="films" data-titre="Dior" data-credits="Prod. Titre Provisoire · Réal. Marc Thomas" aria-label="Voir en grand : Dior">
+        <figure class="media carte-film-media" style="--cadrage:50% 42%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-dior-2-1010.webp" srcset="/assets/images/bc-dior-2-400.webp 400w, /assets/images/bc-dior-2-700.webp 700w, /assets/images/bc-dior-2-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Entretien filmé en noir et blanc, caméra sur trépied, pour Dior" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Dior</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Titre Provisoire</span><span><abbr title="Réalisation">Réal.</abbr> Marc Thomas</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=monsieur-temps" data-sans-transition data-vue="monsieur-temps" data-groupe="films" data-titre="Emy LTR · Monsieur Temps" data-credits="Prod. QLP" aria-label="Voir en grand : Emy LTR, Monsieur Temps">
+        <figure class="media carte-film-media" style="--cadrage:81% 32%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-temps-1280.webp" srcset="/assets/images/w-temps-480.webp 480w, /assets/images/w-temps-800.webp 800w, /assets/images/w-temps-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature du clip Monsieur Temps d&#39;Emy LTR" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Emy LTR</h2>
+      <p class="carte-film-detail">Monsieur Temps</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=info-tri" data-sans-transition data-vue="info-tri" data-groupe="films" data-titre="Info Tri · « Chaque geste compte »" data-credits="Prod. Sixtine · Réal. Franck Allera" aria-label="Voir en grand : Info Tri, « Chaque geste compte »">
+        <figure class="media carte-film-media" style="--cadrage:43% 30%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-infotri-1280.webp" srcset="/assets/images/p-infotri-480.webp 480w, /assets/images/p-infotri-800.webp 800w, /assets/images/p-infotri-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Famille réunie autour d&#39;une table, campagne « Chaque geste compte », Info Tri" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Info Tri</h2>
+      <p class="carte-film-detail">« Chaque geste compte »</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Franck Allera</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=helena-rubinstein" data-sans-transition data-vue="helena-rubinstein" data-groupe="films" data-titre="Helena Rubinstein" data-credits="Prod. Sixtine Paris · Réal. Cédric Coldfly" aria-label="Voir en grand : Helena Rubinstein">
+        <figure class="media carte-film-media" style="--cadrage:47% 52%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-hr-1010.webp" srcset="/assets/images/bc-hr-400.webp 400w, /assets/images/bc-hr-700.webp 700w, /assets/images/bc-hr-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Pot de crème Helena Rubinstein en très gros plan" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Helena Rubinstein</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine Paris</span><span><abbr title="Réalisation">Réal.</abbr> Cédric Coldfly</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=djilsi" data-sans-transition data-vue="djilsi" data-groupe="films" data-titre="Djilsi · 1 h pour s&#39;échapper d&#39;un camion" data-credits="Prod. QLP · Réal. Manas" aria-label="Voir en grand : Djilsi, 1 h pour s&#39;échapper d&#39;un camion">
+        <figure class="media carte-film-media" style="--cadrage:30% 25%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-djilsi-1280.webp" srcset="/assets/images/w-djilsi-480.webp 480w, /assets/images/w-djilsi-800.webp 800w, /assets/images/w-djilsi-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de Djilsi : s&#39;échapper d&#39;un camion qui roule vers l&#39;eau" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Djilsi</h2>
+      <p class="carte-film-detail">1 h pour s&#39;échapper d&#39;un camion</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span><span><abbr title="Réalisation">Réal.</abbr> Manas</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=louboutin-4" data-sans-transition data-vue="louboutin-4" data-groupe="films" data-titre="Louboutin" data-credits="Prod. Punch Agency · Réal. Issa Tall" aria-label="Voir en grand : Louboutin">
+        <figure class="media carte-film-media" style="--cadrage:61% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-louboutin-4-1010.webp" srcset="/assets/images/bc-louboutin-4-400.webp 400w, /assets/images/bc-louboutin-4-700.webp 700w, /assets/images/bc-louboutin-4-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Escarpin argenté posé sur une planche de skate, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Louboutin</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=match" data-sans-transition data-vue="match" data-groupe="films" data-titre="Match" data-credits="Prod. High Sea" aria-label="Voir en grand : Match">
+        <figure class="media carte-film-media" style="--cadrage:54% 35%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-match-1280.webp" srcset="/assets/images/p-match-480.webp 480w, /assets/images/p-match-800.webp 800w, /assets/images/p-match-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Rayon fruits et légumes d&#39;un supermarché, pour Match" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Match</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> High Sea</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=caudalie-2" data-sans-transition data-vue="caudalie-2" data-groupe="films" data-titre="Caudalie · avec Léna Situations" data-credits="" aria-label="Voir en grand : Caudalie, avec Léna Situations">
+        <figure class="media carte-film-media" style="--cadrage:50% 31%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-caudalie-2-1010.webp" srcset="/assets/images/bc-caudalie-2-400.webp 400w, /assets/images/bc-caudalie-2-700.webp 700w, /assets/images/bc-caudalie-2-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Salle de bains bleu pâle où pose une invitée, pour Caudalie" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Caudalie</h2>
+      <p class="carte-film-detail">avec Léna Situations</p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=boite" data-sans-transition data-vue="boite" data-groupe="films" data-titre="Amazon Prime Video · C&#39;est dans la boîte" data-credits="" aria-label="Voir en grand : Amazon Prime Video, C&#39;est dans la boîte">
+        <figure class="media carte-film-media" style="--cadrage:48% 40%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-boite-1280.webp" srcset="/assets/images/w-boite-480.webp 480w, /assets/images/w-boite-800.webp 800w, /assets/images/w-boite-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de C&#39;est dans la boîte, Amazon Prime Video" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Amazon Prime Video</h2>
+      <p class="carte-film-detail">C&#39;est dans la boîte</p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=avene" data-sans-transition data-vue="avene" data-groupe="films" data-titre="Avène" data-credits="Prod. Sixtine Paris · Réal. Tanguy Masson" aria-label="Voir en grand : Avène">
+        <figure class="media carte-film-media" style="--cadrage:58% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-avene-1010.webp" srcset="/assets/images/bc-avene-400.webp 400w, /assets/images/bc-avene-700.webp 700w, /assets/images/bc-avene-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Tube Avène sur fond rose à motifs" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Avène</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine Paris</span><span><abbr title="Réalisation">Réal.</abbr> Tanguy Masson</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=lovys" data-sans-transition data-vue="lovys" data-groupe="films" data-titre="Lovys" data-credits="Prod. Sixtine · Réal. Tom Evrard" aria-label="Voir en grand : Lovys">
+        <figure class="media carte-film-media" style="--cadrage:47% 43%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-lovys-1280.webp" srcset="/assets/images/p-lovys-480.webp 480w, /assets/images/p-lovys-800.webp 800w, /assets/images/p-lovys-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Jeune homme assis au milieu de cartons de déménagement, pour Lovys" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Lovys</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Tom Evrard</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=pachas" data-sans-transition data-vue="pachas" data-groupe="films" data-titre="Les Pachas · création de leur studio" data-credits="Prod. QLP" aria-label="Voir en grand : Les Pachas, création de leur studio">
+        <figure class="media carte-film-media" style="--cadrage:52% 39%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-pachas-1280.webp" srcset="/assets/images/w-pachas-480.webp 480w, /assets/images/w-pachas-800.webp 800w, /assets/images/w-pachas-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature des Pachas, création de leur studio" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Les Pachas</h2>
+      <p class="carte-film-detail">création de leur studio</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=loreal" data-sans-transition data-vue="loreal" data-groupe="films" data-titre="L&#39;Oréal Paris" data-credits="" aria-label="Voir en grand : L&#39;Oréal Paris">
+        <figure class="media carte-film-media" style="--cadrage:51% 48%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-loreal-1010.webp" srcset="/assets/images/bc-loreal-400.webp 400w, /assets/images/bc-loreal-700.webp 700w, /assets/images/bc-loreal-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Portrait blond platine sur fond clair, pour L&#39;Oréal Paris" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">L&#39;Oréal Paris</h2>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=dgfip" data-sans-transition data-vue="dgfip" data-groupe="films" data-titre="DGFIP" data-credits="Prod. Sixtine · Réal. Tom Evrard" aria-label="Voir en grand : DGFIP">
+        <figure class="media carte-film-media" style="--cadrage:49% 59%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-dgfip-1280.webp" srcset="/assets/images/p-dgfip-480.webp 480w, /assets/images/p-dgfip-800.webp 800w, /assets/images/p-dgfip-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Trois jeunes penchés sur un projet dans un garage, pour la DGFIP" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">DGFIP</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Tom Evrard</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=royal-watch-party" data-sans-transition data-vue="royal-watch-party" data-groupe="films" data-titre="Amazon · Royal Watch Party" data-credits="" aria-label="Voir en grand : Amazon, Royal Watch Party">
+        <figure class="media carte-film-media" style="--cadrage:69% 57%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-royal-1280.webp" srcset="/assets/images/w-royal-480.webp 480w, /assets/images/w-royal-800.webp 800w, /assets/images/w-royal-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de la Royal Watch Party, Amazon" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Amazon</h2>
+      <p class="carte-film-detail">Royal Watch Party</p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=louboutin-6" data-sans-transition data-vue="louboutin-6" data-groupe="films" data-titre="Louboutin" data-credits="Prod. Punch Agency · Réal. Issa Tall" aria-label="Voir en grand : Louboutin">
+        <figure class="media carte-film-media" style="--cadrage:57% 58%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-louboutin-6-1010.webp" srcset="/assets/images/bc-louboutin-6-400.webp 400w, /assets/images/bc-louboutin-6-700.webp 700w, /assets/images/bc-louboutin-6-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Babies vernies et fauteuil de cuir, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Louboutin</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Punch Agency</span><span><abbr title="Réalisation">Réal.</abbr> Issa Tall</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=123-pare-brise" data-sans-transition data-vue="123-pare-brise" data-groupe="films" data-titre="123 Pare-Brise" data-credits="Prod. Sixtine Paris · Photo Rémi Binisti" aria-label="Voir en grand : 123 Pare-Brise">
+        <figure class="media carte-film-media" style="--cadrage:67% 42%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-123-1280.webp" srcset="/assets/images/p-123-480.webp 480w, /assets/images/p-123-800.webp 800w, /assets/images/p-123-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Conductrice au volant, pour 123 Pare-Brise" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">123 Pare-Brise</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine Paris</span><span>Photo Rémi Binisti</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=purplemind" data-sans-transition data-vue="purplemind" data-groupe="films" data-titre="PurpleMind" data-credits="Prod. QLP · Réal. Emy LTR" aria-label="Voir en grand : PurpleMind">
+        <figure class="media carte-film-media" style="--cadrage:58% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-purplemind-1280.webp" srcset="/assets/images/w-purplemind-480.webp 480w, /assets/images/w-purplemind-800.webp 800w, /assets/images/w-purplemind-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de la vidéo PurpleMind" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">PurpleMind</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span><span><abbr title="Réalisation">Réal.</abbr> Emy LTR</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=yves-rocher" data-sans-transition data-vue="yves-rocher" data-groupe="films" data-titre="Yves Rocher" data-credits="Prod. Sixtine Paris · Réal. Clément Balmey" aria-label="Voir en grand : Yves Rocher">
+        <figure class="media carte-film-media" style="--cadrage:53% 52%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-yves-rocher-1010.webp" srcset="/assets/images/bc-yves-rocher-400.webp 400w, /assets/images/bc-yves-rocher-700.webp 700w, /assets/images/bc-yves-rocher-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Flacon et pot bleus Yves Rocher sur fond clair" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Yves Rocher</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine Paris</span><span><abbr title="Réalisation">Réal.</abbr> Clément Balmey</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=impekkable" data-sans-transition data-vue="impekkable" data-groupe="films" data-titre="Impekkable" data-credits="Prod. Sixtine · Réal. Kaba" aria-label="Voir en grand : Impekkable">
+        <figure class="media carte-film-media" style="--cadrage:39% 16%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-impekkable-800.webp" srcset="/assets/images/p-impekkable-480.webp 480w, /assets/images/p-impekkable-800.webp 800w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Grand sac bleu Impekkable porté dans une rue" width="800" height="450" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Impekkable</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Kaba</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=talent-show" data-sans-transition data-vue="talent-show" data-groupe="films" data-titre="Mayadorable · Les Pachas Talent Show" data-credits="Prod. QLP · Réal. Tom Evrard" aria-label="Voir en grand : Mayadorable, Les Pachas Talent Show">
+        <figure class="media carte-film-media" style="--cadrage:51% 35%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-talent-1280.webp" srcset="/assets/images/w-talent-480.webp 480w, /assets/images/w-talent-800.webp 800w, /assets/images/w-talent-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature du Pachas Talent Show de Mayadorable" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Mayadorable</h2>
+      <p class="carte-film-detail">Les Pachas Talent Show</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span><span><abbr title="Réalisation">Réal.</abbr> Tom Evrard</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=castorama" data-sans-transition data-vue="castorama" data-groupe="films" data-titre="Castorama" data-credits="Prod. Sixtine · Réal. Al Hyunh" aria-label="Voir en grand : Castorama">
+        <figure class="media carte-film-media" style="--cadrage:62% 17%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-castorama-1010.webp" srcset="/assets/images/bc-castorama-400.webp 400w, /assets/images/bc-castorama-700.webp 700w, /assets/images/bc-castorama-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Homme devant un miroir de salle de bains éclairé, pour Castorama" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Castorama</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Al Hyunh</span></p>
+    </li><li class="carte-film" data-u="pub" data-item>
+      <a class="vignette" href="/films?vue=info-tri-2" data-sans-transition data-vue="info-tri-2" data-groupe="films" data-titre="Info Tri · « Chaque geste compte »" data-credits="Prod. Sixtine · Réal. Franck Allera" aria-label="Voir en grand : Info Tri, « Chaque geste compte »">
+        <figure class="media carte-film-media" style="--cadrage:56% 39%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-infotri-2-1280.webp" srcset="/assets/images/p-infotri-2-480.webp 480w, /assets/images/p-infotri-2-800.webp 800w, /assets/images/p-infotri-2-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Partie de pétanque dans un jardin, campagne Info Tri" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Publicité</p>
+      <h2 class="carte-film-nom">Info Tri</h2>
+      <p class="carte-film-detail">« Chaque geste compte »</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Franck Allera</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=suderis" data-sans-transition data-vue="suderis" data-groupe="films" data-titre="Sudéris II" data-credits="Prod. QLP" aria-label="Voir en grand : Sudéris II">
+        <figure class="media carte-film-media" style="--cadrage:50% 54%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-suderis-1280.webp" srcset="/assets/images/w-suderis-480.webp 480w, /assets/images/w-suderis-800.webp 800w, /assets/images/w-suderis-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de Sudéris II" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Sudéris II</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span></p>
+    </li><li class="carte-film" data-u="brand-content" data-item>
+      <a class="vignette" href="/films?vue=castorama-2" data-sans-transition data-vue="castorama-2" data-groupe="films" data-titre="Castorama" data-credits="Prod. Sixtine · Réal. Al Hyunh" aria-label="Voir en grand : Castorama">
+        <figure class="media carte-film-media" style="--cadrage:64% 26%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/bc-castorama-2-1010.webp" srcset="/assets/images/bc-castorama-2-400.webp 400w, /assets/images/bc-castorama-2-700.webp 700w, /assets/images/bc-castorama-2-1010.webp 1010w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Scène de salle de bains, pour Castorama" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Brand content</p>
+      <h2 class="carte-film-nom">Castorama</h2>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> Sixtine</span><span><abbr title="Réalisation">Réal.</abbr> Al Hyunh</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=tomorrow-war" data-sans-transition data-vue="tomorrow-war" data-groupe="films" data-titre="Amazon · Watch Party The Tomorrow War" data-credits="" aria-label="Voir en grand : Amazon, Watch Party The Tomorrow War">
+        <figure class="media carte-film-media" style="--cadrage:59% 37%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-tomorrow-1280.webp" srcset="/assets/images/w-tomorrow-480.webp 480w, /assets/images/w-tomorrow-800.webp 800w, /assets/images/w-tomorrow-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de la Watch Party The Tomorrow War, Amazon" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Amazon</h2>
+      <p class="carte-film-detail">Watch Party The Tomorrow War</p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=vieux" data-sans-transition data-vue="vieux" data-groupe="films" data-titre="Océane · 5 vieux contre 1 jeune caché" data-credits="Prod. QLP" aria-label="Voir en grand : Océane, 5 vieux contre 1 jeune caché">
+        <figure class="media carte-film-media" style="--cadrage:49% 35%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-vieux-1280.webp" srcset="/assets/images/w-vieux-480.webp 480w, /assets/images/w-vieux-800.webp 800w, /assets/images/w-vieux-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature d&#39;Océane, 5 vieux contre 1 jeune caché" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Océane</h2>
+      <p class="carte-film-detail">5 vieux contre 1 jeune caché</p>
+      <p class="credits"><span><abbr title="Production">Prod.</abbr> QLP</span></p>
+    </li><li class="carte-film" data-u="web" data-item>
+      <a class="vignette" href="/films?vue=prime-time" data-sans-transition data-vue="prime-time" data-groupe="films" data-titre="Prime Time pour Amazon" data-credits="" aria-label="Voir en grand : Prime Time pour Amazon">
+        <figure class="media carte-film-media" style="--cadrage:75% 38%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/w-primetime-1280.webp" srcset="/assets/images/w-primetime-480.webp 480w, /assets/images/w-primetime-800.webp 800w, /assets/images/w-primetime-1280.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Miniature de Prime Time pour Amazon" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </a>
+      <p class="carte-film-u">Web</p>
+      <h2 class="carte-film-nom">Prime Time pour Amazon</h2>
+    </li>
+  </ul>
+  <p class="filtres-vide" data-vide hidden>Aucun projet dans cet univers.</p>
+</section>
+<section class="appel" id="projet" data-section>
+  <div class="conteneur appel-grille">
+    <div class="appel-texte">
+      <p class="surtitre surtitre--clair" data-anime>Un projet ?</p>
+      <h2 class="titre-xl" data-anime="lignes">Un tournage en préparation ?</h2>
+      <p class="appel-intro" data-anime>Appelez Erwan ou décrivez votre projet : univers, dates, lieu. La première conversation commence souvent par une image de référence.</p>
+      <p class="appel-actions" data-anime><a href="/contact?type=pub#demande" class="bouton bouton--blanc" data-libelle="Contact" data-survol="magnetique">Décrire mon projet</a></p>
+    </div>
+    <div class="appel-coord">
+      <div class="appel-disque" data-effet="disque" aria-hidden="true" data-visuel>
+        <img src="/assets/images/logo-clair.svg" alt="" width="220" height="220" loading="lazy">
+      </div>
+      <dl class="appel-liste" data-anime="cascade">
+        <div><dt>Par téléphone</dt><dd><a href="tel:+33699847546">06 99 84 75 46</a></dd></div>
+        <div><dt>Par e-mail</dt><dd><span class="email-texte">erwan@erwanrio.fr</span> <button type="button" class="copier" data-copier="erwan@erwanrio.fr" data-libelle-copie="Adresse copiée">Copier l&#39;adresse</button></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="64">
+      <p><strong>Erwan Rio</strong><br>Décorateur, set designer</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p><a href="tel:+33699847546">06 99 84 75 46</a><br><span class="email-texte">erwan@erwanrio.fr</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films" aria-current="page">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Erwan Rio</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33699847546">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+</div>
+</body>
+</html>

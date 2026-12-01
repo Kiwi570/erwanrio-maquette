@@ -1,0 +1,254 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "appeler": "Appeler",
+    "actionEntete": "Contact",
+    "evitement": "Aller au contenu",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de présentation : les formulaires sont simulés, rien n'est envoyé.",
+    "mentionIa": "Illustration générée",
+    "introLigne": "Décorateur · set designer",
+    "langueAutre": "English",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "metier": "Décorateur, set designer",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "copier": "Copier l'adresse",
+    "copie": "Adresse copiée",
+    "contact": "Contact",
+    "credits": "Crédits",
+    "production": "Production",
+    "realisation": "Réalisation",
+    "photo": "Photo",
+    "role": "Rôle",
+    "voir": "Voir en grand",
+    "precedent": "Image précédente",
+    "suivant": "Image suivante",
+    "visionneuse": "Visionneuse",
+    "fin": {
+      "surtitre": "Un projet ?",
+      "titre1": "Un tournage",
+      "titre2": "en préparation ?",
+      "texte": "Appelez Erwan ou décrivez votre projet : univers, dates, lieu. La première conversation commence souvent par une image de référence.",
+      "action": "Décrire mon projet",
+      "tel": "Par téléphone",
+      "email": "Par e-mail"
+    }
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Erwan Rio · décorateur, set designer",
+      "description": "Erwan Rio, décorateur et set designer : décors pour la photo, la publicité, le brand content, les vidéos web et les événements.",
+      "nav": "Accueil",
+      "partageAlt": "Erwan Rio, décorateur et set designer",
+      "accroche": "Le décor, avant l'image."
+    },
+    "photo": {
+      "titre": "Séries photo · Erwan Rio",
+      "description": "Les décors d'Erwan Rio pour Gemmyo, Tara Jarmon, Hermès, Vidéo Club, Coiff & Co, Shine, Yves Rocher et d'autres.",
+      "nav": "Photo",
+      "partageAlt": "Séries photo d'Erwan Rio",
+      "accroche": "Séries photo : un monde par image."
+    },
+    "films": {
+      "titre": "Films · Erwan Rio",
+      "description": "Publicités, brand content, vidéos web et événements : les décors d'Erwan Rio, avec la production et la réalisation.",
+      "nav": "Films",
+      "partageAlt": "Films et brand content d'Erwan Rio",
+      "accroche": "Pub, brand content, web, événements."
+    },
+    "references": {
+      "titre": "Références · Erwan Rio",
+      "description": "La liste complète des projets d'Erwan Rio : brand content, publicité, web, photo, télévision, clips, cinéma, séries, événements et théâtre.",
+      "nav": "Références",
+      "partageAlt": "Références d'Erwan Rio",
+      "accroche": "155 lignes, de la pub au théâtre."
+    },
+    "contact": {
+      "titre": "Contact · Erwan Rio",
+      "description": "Contacter Erwan Rio, décorateur et set designer, pour un tournage, une séance photo ou un événement.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Erwan Rio",
+      "accroche": "Parlons de votre tournage."
+    },
+    "404": {
+      "titre": "Page introuvable · Erwan Rio",
+      "description": "Cette page n'existe pas.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Ce décor n'est pas monté."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Erwan Rio · décorateur, set designer",
+      "titre1": "Le décor,",
+      "titre2": "avant",
+      "titre3": "l'image.",
+      "texte": "Photo, publicité, brand content, vidéos web et événements : Erwan Rio imagine, trouve et installe les décors que l'objectif va regarder.",
+      "action": "Voir les séries photo",
+      "action2": "Les films",
+      "info": "Un tournage en vue ?",
+      "hublot": "Six décors d'Erwan Rio qui défilent dans un hublot rond",
+      "pause": "Arrêter le défilement des décors",
+      "lecture": "Relancer le défilement des décors"
+    },
+    "univers": {
+      "surtitre": "Six univers",
+      "titre1": "Du shooting photo",
+      "titre2": "au plateau de tournage",
+      "projets": "projets",
+      "aussi": "Et aussi : cinéma, séries, télévision, clips et théâtre, comme accessoiriste, renfort ou chef déco.",
+      "aussiLien": "Toutes les références",
+      "photo": "Séries pour la mode, la joaillerie, la beauté et l'édition.",
+      "pub": "Spots télé et web, de la jungle de SeLoger à la cuisine de Réghalal.",
+      "brand": "Plateaux de marque pour Dior, Hermès, Louboutin, Kenzo et bien d'autres.",
+      "web": "Studios et décors pour Prime Video, Canal+, Léna Situations, Les Pachas.",
+      "events": "Lieux éphémères : la Yéyé Room, Nintendo chez TikTok, une soirée sur une péniche.",
+      "textures": "Crèmes, gels et matières mis en scène pour Caudalie, Dessange, Elsève, Yves Rocher.",
+      "nomPhoto": "Photo",
+      "nomPub": "Publicité",
+      "nomBrand": "Brand content",
+      "nomWeb": "YouTube et web",
+      "nomEvents": "Événements",
+      "nomTextures": "Textures"
+    },
+    "series": {
+      "surtitre": "Séries photo",
+      "titre1": "Un monde",
+      "titre2": "par image",
+      "texte": "Un dîner aux chandelles pour Gemmyo, un studio de télé des années 70 pour Tara Jarmon, la neige pour Hermès : chaque série a son décor.",
+      "action": "Toutes les séries",
+      "region": "Séries photo, à faire défiler à l'horizontale"
+    },
+    "plateau": {
+      "titre": "Le plateau de Tara Jarmon",
+      "mot1": "Plateau",
+      "mot2": "vintage",
+      "legende": "Tara Jarmon · production ALFA & CO · photo Mathieu Fabiani",
+      "texte": "Rideaux de velours, fauteuils, caméras et moniteurs d'époque : un studio de télévision recomposé pour une collection."
+    },
+    "maisons": {
+      "titre": "Des maisons, des marques, des plateformes",
+      "texte": "Quelques noms parmi les 155 lignes de sa liste de projets.",
+      "rangee1": "Dior · Hermès · Louboutin · Chanel · Kenzo · YSL · Lancôme · Armani ·",
+      "rangee2": "Prime Video · Canal+ · L'Oréal · Yves Rocher · Coca-Cola · Caudalie · Maybelline ·"
+    },
+    "brand": {
+      "surtitre": "Brand content",
+      "titre1": "Le décor fait",
+      "titre2": "partie du message",
+      "texte": "Pour les marques, des plateaux à leur image : le gris bleuté de Louboutin, le noir et blanc de Dior, la roue de Kenzo.",
+      "action": "Tous les films"
+    },
+    "productions": {
+      "surtitre": "Sur les plateaux",
+      "titre1": "Des productions",
+      "titre2": "qui reviennent",
+      "texte": "Sixtine en tête, puis QLP, PLKRM, Atelier B et une quinzaine d'autres : les noms qui reviennent dans ses crédits.",
+      "c1": "lignes dans sa liste de projets",
+      "c2": "marques en brand content",
+      "c3": "publicités",
+      "c4": "clips et courts-métrages"
+    }
+  },
+  "photo": {
+    "surtitre": "Photo · {n} séries",
+    "titre1": "Séries",
+    "titre2": "photo",
+    "texte": "Mode, joaillerie, beauté, édition : des décors pensés pour l'objectif, de la nappe d'un dîner à la neige.",
+    "sommaire": "Les séries",
+    "action": "Commencer par Gemmyo",
+    "info": "{n} séries, {m} photos",
+    "accessoiriste": "Erwan Rio, accessoiriste",
+    "voirSerie": "Voir la série"
+  },
+  "films": {
+    "surtitre": "Films",
+    "titre": "projets en images",
+    "texte": "Publicités, brand content, vidéos web et événements : des images de ses tournages, avec la production et la réalisation quand elles sont connues.",
+    "filtres": "Filtrer par univers",
+    "tout": "Tout",
+    "compte": "projets affichés",
+    "aucun": "Aucun projet dans cet univers.",
+    "info": "Publicité, brand content, web, événements",
+    "action": "Voir la grille",
+    "bande": "Quelques images de ses tournages"
+  },
+  "references": {
+    "surtitre": "Références",
+    "titre1": "Toute",
+    "titre2": "la liste",
+    "texte": "Les projets que liste Erwan Rio, par univers, avec son rôle quand il est précisé : décors, accessoires, renfort, stage.",
+    "lignes": "lignes",
+    "recherche": "Chercher une marque, une production, un titre",
+    "rechercheCourt": "Chercher",
+    "filtres": "Filtrer par univers",
+    "tout": "Tout",
+    "compte": "lignes affichées",
+    "aucun": "Aucune ligne ne correspond. Essayez un autre mot ou un autre univers.",
+    "effacer": "Effacer",
+    "action": "Parcourir la liste",
+    "info": "{n} univers, de la pub au théâtre"
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titre1": "Parlons",
+    "titre2": "de votre",
+    "titre3": "tournage",
+    "texte": "Une séance photo, un spot, un contenu de marque, un événement : appelez Erwan ou décrivez le projet.",
+    "action": "Décrire le projet",
+    "tel": "Téléphone",
+    "email": "E-mail",
+    "demande": {
+      "titre": "Votre demande",
+      "texte": "Trois étapes courtes. Rien n'est envoyé : c'est une maquette.",
+      "etape1": "Le projet",
+      "etape2": "Les dates",
+      "etape3": "Vous",
+      "type": "Type de projet",
+      "photo": "Séance photo",
+      "pub": "Publicité",
+      "brand": "Brand content",
+      "web": "Vidéo web",
+      "events": "Événement",
+      "fiction": "Fiction, clip ou théâtre",
+      "univers": "L'univers en quelques mots",
+      "universAide": "Une ambiance, une référence, un lieu à recréer.",
+      "dates": "Dates envisagées",
+      "lieu": "Lieu du tournage",
+      "lieuAide": "Studio, décor naturel, ville.",
+      "nom": "Nom",
+      "societe": "Production, agence ou marque",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "suivant": "Étape suivante",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. <span class=\"a-completer\">Politique de confidentialité : à compléter.</span>",
+      "recap": "Votre demande"
+    },
+    "echange": {
+      "titre1": "Pour un premier",
+      "titre2": "échange",
+      "texte": "Rien d'obligatoire, mais ces éléments font gagner du temps :",
+      "l1": "le type de projet et le support : photo, film, événement ;",
+      "l2": "les dates de préparation, de tournage et de démontage ;",
+      "l3": "le lieu : studio, décor naturel, appartement ;",
+      "l4": "des images de référence ou une planche d'ambiance ;",
+      "l5": "l'ordre de grandeur du budget décor."
+    },
+    "alt": "Studio photo vide au fond blanc arrondi, tabouret et projecteurs"
+  },
+  "introuvable": {
+    "titre1": "Ce décor",
+    "titre2": "n'est pas monté.",
+    "texte": "La page que vous cherchez n'existe pas, ou elle a été démontée. Le reste du plateau est toujours là.",
+    "retour": "Revenir à l'accueil"
+  }
+}

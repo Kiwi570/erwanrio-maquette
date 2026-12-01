@@ -1,0 +1,16 @@
+{
+ "id": "20261130-195146-complet-cible-partiel",
+ "date": "2026-11-30T19:56:09.528Z",
+ "niveau": "complet",
+ "pages": "/,/contact,/films,/references",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

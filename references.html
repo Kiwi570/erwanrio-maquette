@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Références · Erwan Rio</title>
+<meta name="description" content="La liste complète des projets d&#39;Erwan Rio : brand content, publicité, web, photo, télévision, clips, cinéma, séries, événements et théâtre.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://erwanrio-maquette.vercel.app/references">
+<style>:root{--fond:#F2F0EB;--texte:#131417;--voile-fond:#012FA6;--ouverture-fond:#F2F0EB;--menu-fond:#F2F0EB}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F0EB">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Erwan Rio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Références · Erwan Rio">
+<meta property="og:description" content="La liste complète des projets d&#39;Erwan Rio : brand content, publicité, web, photo, télévision, clips, cinéma, séries, événements et théâtre.">
+<meta property="og:url" content="https://erwanrio-maquette.vercel.app/references">
+<meta property="og:image" content="https://erwanrio-maquette.vercel.app/assets/partage/references-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Références d&#39;Erwan Rio">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Erwan Rio","jobTitle":"Décorateur, set designer","url":"https://erwanrio-maquette.vercel.app/","telephone":"+33699847546","email":"erwan@erwanrio.fr","knowsAbout":["Décor","Set design","Accessoires","Photographie","Publicité","Brand content"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Références</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-disque">
+    <svg class="ouverture-anneau" viewBox="0 0 200 200" aria-hidden="true"><circle class="anneau-trait" cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1.5"/><g class="anneau-graduations"><line x1="100" y1="2" x2="100" y2="14" transform="rotate(0 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(7.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(15 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(22.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(30 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(37.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(45 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(52.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(60 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(67.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(75 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(82.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(90 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(97.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(105 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(112.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(120 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(127.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(135 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(142.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(150 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(157.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(165 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(172.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(180 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(187.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(195 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(202.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(210 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(217.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(225 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(232.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(240 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(247.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(255 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(262.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(270 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(277.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(285 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(292.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(300 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(307.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(315 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(322.5 100 100)"/><line x1="100" y1="2" x2="100" y2="14" transform="rotate(330 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(337.5 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(345 100 100)"/><line x1="100" y1="2" x2="100" y2="8" transform="rotate(352.5 100 100)"/></g></svg>
+    <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="96" height="96" data-ouverture-objet>
+  </div>
+  <p class="ouverture-nom">Erwan Rio</p>
+  <p class="ouverture-ligne">Décorateur · set designer</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Erwan Rio, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Erwan Rio</b><small>Décorateur, set designer</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références" aria-current="page">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références" aria-current="page">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33699847546">Appeler 06 99 84 75 46</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-refs" id="debut">
+  <div class="ouv-refs-tete">
+    <div>
+      <p class="surtitre hero-anime">Références</p>
+      <h1 class="titre-hero titre-hero--page"><span class="l-masque"><span class="l">Toute</span></span><span class="l-masque"><span class="l"><em>la liste</em></span></span></h1>
+    </div>
+    <div class="ouv-refs-texte">
+      <p class="refs-total hero-anime"><span class="chiffre" data-compteur="155">155</span> lignes</p>
+      <p class="hero-intro hero-anime masque-ecran-tres-bas">Les projets que liste Erwan Rio, par univers, avec son rôle quand il est précisé : décors, accessoires, renfort, stage.</p>
+      <div class="hero-actions hero-anime">
+        <a class="bouton" href="#liste" data-action-principale data-survol="magnetique">Parcourir la liste</a>
+        <p class="hero-info" data-info-cle>11 univers, de la pub au théâtre</p>
+      </div>
+    </div>
+  </div>
+  <ul class="ouv-refs-bande" data-anime="cascade" data-iris-centre>
+    <li class="bande-univers">
+      <figure class="media bande-univers-media" style="--cadrage:36% 38%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-kenzo-2-1010.webp" srcset="/assets/images/bc-kenzo-2-400.webp 400w, /assets/images/bc-kenzo-2-700.webp 700w, /assets/images/bc-kenzo-2-1010.webp 1010w" sizes="(max-width: 760px) 30vw, 15vw" alt="Flacons de verre et coquelicots rouges sur fond blanc, pour Kenzo" width="1010" height="1010" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <a class="lien-carte" href="#cat-brand-content"><b>Brand content</b> <span>50</span></a>
+    </li><li class="bande-univers">
+      <figure class="media bande-univers-media" style="--cadrage:96% 58%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/p-tetes-1280.webp" srcset="/assets/images/p-tetes-480.webp 480w, /assets/images/p-tetes-800.webp 800w, /assets/images/p-tetes-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 15vw" alt="Salle de classe encadrée de bandes jaunes et noires, pour Têtes Brûlées" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a class="lien-carte" href="#cat-pub"><b>Publicité</b> <span>34</span></a>
+    </li><li class="bande-univers">
+      <figure class="media bande-univers-media" style="--cadrage:48% 40%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/w-boite-1280.webp" srcset="/assets/images/w-boite-480.webp 480w, /assets/images/w-boite-800.webp 800w, /assets/images/w-boite-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 15vw" alt="Miniature de C&#39;est dans la boîte, Amazon Prime Video" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a class="lien-carte" href="#cat-web"><b>YouTube et web</b> <span>26</span></a>
+    </li><li class="bande-univers">
+      <figure class="media bande-univers-media" style="--cadrage:31% 31%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/ph-tara-2-1200.webp" srcset="/assets/images/ph-tara-2-480.webp 480w, /assets/images/ph-tara-2-800.webp 800w, /assets/images/ph-tara-2-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 15vw" alt="Caméra d&#39;époque devant une invitée en vert, pour Tara Jarmon" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a class="lien-carte" href="#cat-photo"><b>Photo</b> <span>11</span></a>
+    </li><li class="bande-univers">
+      <figure class="media bande-univers-media" style="--cadrage:48% 47%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/ev-nintendo-1010.webp" srcset="/assets/images/ev-nintendo-400.webp 400w, /assets/images/ev-nintendo-700.webp 700w, /assets/images/ev-nintendo-1010.webp 1010w" sizes="(max-width: 760px) 30vw, 15vw" alt="Mur violet où s&#39;affiche « Everybody 1-2-Switch », pour Nintendo" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a class="lien-carte" href="#cat-events"><b>Événements</b> <span>5</span></a>
+    </li><li class="bande-univers">
+      <figure class="media bande-univers-media" style="--cadrage:47% 48%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/ph-yr-1-1200.webp" srcset="/assets/images/ph-yr-1-480.webp 480w, /assets/images/ph-yr-1-800.webp 800w, /assets/images/ph-yr-1-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 15vw" alt="Trait de crème sur fond vert où l&#39;on lit « 100 h d&#39;hydratation », pour Yves Rocher" width="1200" height="1500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a class="lien-carte" href="#cat-textures"><b>Textures</b> <span>4</span></a>
+    </li>
+  </ul>
+</section>
+<section class="liste-refs conteneur" id="liste" data-filtrable data-param="cat" data-recherche>
+  <div class="refs-outils">
+    <div class="champ champ--recherche">
+      <label for="recherche-refs">Chercher</label>
+      <input id="recherche-refs" name="q" type="search" autocomplete="off" placeholder="Chercher une marque, une production, un titre" data-recherche-champ>
+    </div>
+    <div class="filtres" role="group" aria-label="Filtrer par univers">
+      <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout <span class="filtre-n">155</span></button>
+      <button type="button" class="filtre" data-filtre="brand-content" aria-pressed="false">Brand content <span class="filtre-n">50</span></button><button type="button" class="filtre" data-filtre="textures" aria-pressed="false">Textures <span class="filtre-n">4</span></button><button type="button" class="filtre" data-filtre="pub" aria-pressed="false">Publicité <span class="filtre-n">34</span></button><button type="button" class="filtre" data-filtre="web" aria-pressed="false">YouTube et web <span class="filtre-n">26</span></button><button type="button" class="filtre" data-filtre="photo" aria-pressed="false">Photo <span class="filtre-n">11</span></button><button type="button" class="filtre" data-filtre="tv" aria-pressed="false">Télévision <span class="filtre-n">4</span></button><button type="button" class="filtre" data-filtre="clips" aria-pressed="false">Courts-métrages et clips <span class="filtre-n">13</span></button><button type="button" class="filtre" data-filtre="films" aria-pressed="false">Cinéma <span class="filtre-n">3</span></button><button type="button" class="filtre" data-filtre="series" aria-pressed="false">Séries <span class="filtre-n">3</span></button><button type="button" class="filtre" data-filtre="events" aria-pressed="false">Événements <span class="filtre-n">5</span></button><button type="button" class="filtre" data-filtre="theatre" aria-pressed="false">Théâtre et lives <span class="filtre-n">2</span></button>
+    </div>
+    <p class="filtres-compte" aria-live="polite"><b data-compte>155</b> lignes affichées</p>
+  </div>
+  <div class="refs-groupes" data-liste>
+    <section class="refs-groupe" data-groupe-cat="brand-content" aria-labelledby="cat-brand-content">
+      <div class="refs-tete">
+        <figure class="media refs-vignette" data-fx="zoom" style="--cadrage:68% 43%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/bc-louboutin-2-1010.webp" srcset="/assets/images/bc-louboutin-2-400.webp 400w, /assets/images/bc-louboutin-2-700.webp 700w, /assets/images/bc-louboutin-2-1010.webp 1010w" sizes="120px" alt="Modèle assise sur un pouf rouge, plateau gris bleuté, pour Louboutin" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h2 id="cat-brand-content" class="refs-titre" data-anime><span class="refs-nom">Brand content</span><span class="refs-n">50</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="brand-content" data-item><b>Accor Hotel</b></li><li data-u="brand-content" data-item><b>Armani</b></li><li data-u="brand-content" data-item><b>Avène</b></li><li data-u="brand-content" data-item><b>BIC</b></li><li data-u="brand-content" data-item><b>Bonne Maman</b></li><li data-u="brand-content" data-item><b>Canderel</b></li><li data-u="brand-content" data-item><b>Carrefour</b></li><li data-u="brand-content" data-item><b>Castorama</b></li><li data-u="brand-content" data-item><b>Caudalie</b></li><li data-u="brand-content" data-item><b>Chanel</b></li><li data-u="brand-content" data-item><b>CFTC</b></li><li data-u="brand-content" data-item><b>CNAM</b></li><li data-u="brand-content" data-item><b>Coca-Cola</b></li><li data-u="brand-content" data-item><b>De Dietrich</b></li><li data-u="brand-content" data-item><b>Devialet</b> <span class="refs-detail">Gold Phantom</span></li><li data-u="brand-content" data-item><b>Dior</b></li><li data-u="brand-content" data-item><b>EDF</b></li><li data-u="brand-content" data-item><b>Elsève</b></li><li data-u="brand-content" data-item><b>Flying Blue</b></li><li data-u="brand-content" data-item><b>Flunch</b></li><li data-u="brand-content" data-item><b>Franck Provost</b></li><li data-u="brand-content" data-item><b>Garnier</b></li><li data-u="brand-content" data-item><b>Helena Rubinstein</b></li><li data-u="brand-content" data-item><b>Kenzo</b></li><li data-u="brand-content" data-item><b>La Provençale</b></li><li data-u="brand-content" data-item><b>Lancôme</b></li><li data-u="brand-content" data-item><b>Lidl</b></li><li data-u="brand-content" data-item><b>Louboutin</b></li><li data-u="brand-content" data-item><b>L&#39;Oréal</b></li><li data-u="brand-content" data-item><b>Marly &amp; Dan</b></li><li data-u="brand-content" data-item><b>Maybelline</b></li><li data-u="brand-content" data-item><b>Mazars</b></li><li data-u="brand-content" data-item><b>MSD</b></li><li data-u="brand-content" data-item><b>Nestlé</b></li><li data-u="brand-content" data-item><b>Nuxe</b></li><li data-u="brand-content" data-item><b>Orange</b></li><li data-u="brand-content" data-item><b>Orange Cyberdéfense</b></li><li data-u="brand-content" data-item><b>Paris FC</b></li><li data-u="brand-content" data-item><b>Petit Bateau</b></li><li data-u="brand-content" data-item><b>Philips Lumileds</b></li><li data-u="brand-content" data-item><b>Promelec</b></li><li data-u="brand-content" data-item><b>Schneider</b></li><li data-u="brand-content" data-item><b>Sofinco</b></li><li data-u="brand-content" data-item><b>Sonepar</b></li><li data-u="brand-content" data-item><b>Société Générale</b></li><li data-u="brand-content" data-item><b>Teva</b></li><li data-u="brand-content" data-item><b>Triage</b></li><li data-u="brand-content" data-item><b>Velux</b></li><li data-u="brand-content" data-item><b>Yves Rocher</b></li><li data-u="brand-content" data-item><b>YSL</b></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="textures" aria-labelledby="cat-textures">
+      <div class="refs-tete">
+        <figure class="media refs-vignette" data-fx="zoom" style="--cadrage:51% 45%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/ph-yr-2-1200.webp" srcset="/assets/images/ph-yr-2-480.webp 480w, /assets/images/ph-yr-2-800.webp 800w, /assets/images/ph-yr-2-1200.webp 1200w" sizes="120px" alt="Crème où sont écrits les mots « Renforce la barrière cutanée », pour Yves Rocher" width="1200" height="1500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h2 id="cat-textures" class="refs-titre" data-anime><span class="refs-nom">Textures</span><span class="refs-n">4</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="textures" data-item><b>Caudalie</b></li><li data-u="textures" data-item><b>Dessange</b></li><li data-u="textures" data-item><b>Elsève</b></li><li data-u="textures" data-item><b>Yves Rocher</b></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="pub" aria-labelledby="cat-pub">
+      <div class="refs-tete">
+        <figure class="media refs-vignette" data-fx="zoom" style="--cadrage:47% 57%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/p-seloger-1280.webp" srcset="/assets/images/p-seloger-480.webp 480w, /assets/images/p-seloger-800.webp 800w, /assets/images/p-seloger-1280.webp 1280w" sizes="120px" alt="Décor de jungle en studio pour SeLoger.com, billboard avant Koh-Lanta" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h2 id="cat-pub" class="refs-titre" data-anime><span class="refs-nom">Publicité</span><span class="refs-n">34</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="pub" data-item><b>123 Pare-Brise</b></li><li data-u="pub" data-item><b>Aqua Beverages</b></li><li data-u="pub" data-item><b>Arkopharma</b></li><li data-u="pub" data-item><b>Avène</b></li><li data-u="pub" data-item><b>Carrefour</b></li><li data-u="pub" data-item><b>Comtesse du Barry</b></li><li data-u="pub" data-item><b>Danone</b></li><li data-u="pub" data-item><b>Darty Cuisine</b></li><li data-u="pub" data-item><b>DGFIP</b></li><li data-u="pub" data-item><b>Euro-Assurance</b></li><li data-u="pub" data-item><b>Fly</b></li><li data-u="pub" data-item><b>France Services</b></li><li data-u="pub" data-item><b>France Toner</b></li><li data-u="pub" data-item><b>Gouvernement</b> <span class="refs-detail">Info Tri</span></li><li data-u="pub" data-item><b>Hermès</b> <span class="refs-detail">hiver 2025</span> <span class="credit-role">accessoiriste</span></li><li data-u="pub" data-item><b>Heyme</b></li><li data-u="pub" data-item><b>Impekkable</b></li><li data-u="pub" data-item><b>La Compagnie du Lit</b></li><li data-u="pub" data-item><b>Loua</b></li><li data-u="pub" data-item><b>Lovys</b></li><li data-u="pub" data-item><b>Mapa</b></li><li data-u="pub" data-item><b>Match</b></li><li data-u="pub" data-item><b>Maître Coq</b></li><li data-u="pub" data-item><b>Maurice Lacroix</b></li><li data-u="pub" data-item><b>Ocean Spray</b></li><li data-u="pub" data-item><b>Oursons Cémoi</b></li><li data-u="pub" data-item><b>Pièces Jaunes</b></li><li data-u="pub" data-item><b>Réghalal</b></li><li data-u="pub" data-item><b>Riviera &amp; Bar</b></li><li data-u="pub" data-item><b>SeLoger.com</b> <span class="refs-detail">billboard 2021 avant Koh-Lanta</span></li><li data-u="pub" data-item><b>Sodebo</b></li><li data-u="pub" data-item><b>Spartoo</b></li><li data-u="pub" data-item><b>Têtes Brûlées</b></li><li data-u="pub" data-item><b>Travel Car</b></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="web" aria-labelledby="cat-web">
+      <div class="refs-tete">
+        <figure class="media refs-vignette" data-fx="zoom" style="--cadrage:52% 39%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/w-pachas-1280.webp" srcset="/assets/images/w-pachas-480.webp 480w, /assets/images/w-pachas-800.webp 800w, /assets/images/w-pachas-1280.webp 1280w" sizes="120px" alt="Miniature des Pachas, création de leur studio" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h2 id="cat-web" class="refs-titre" data-anime><span class="refs-nom">YouTube et web</span><span class="refs-n">26</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="web" data-item><b>Djilsi</b> <span class="refs-detail">Roi du silence 2, avec Squeezie, Gotaga et Billy</span></li><li data-u="web" data-item><b>Djilsi</b> <span class="refs-detail">1 h pour s’échapper d’un camion qui roule droit vers l’eau</span></li><li data-u="web" data-item><b>Les Pachas (Mayadorable)</b> <span class="refs-detail">création de leur studio</span></li><li data-u="web" data-item><b>Mayadorable</b> <span class="refs-detail">Qui fera notre première partie à l’Olympia ?</span></li><li data-u="web" data-item><b>Glucose Goddess</b> <span class="refs-detail">MasterClass</span></li><li data-u="web" data-item><b>Justezoé</b> <span class="refs-detail">création de son studio</span></li><li data-u="web" data-item><b>Prime Video</b> <span class="refs-detail">4 potes et 1 bouton, saisons 1, 2 et 3</span></li><li data-u="web" data-item><b>Léna Situations</b> <span class="refs-detail">On a un record du monde</span></li><li data-u="web" data-item><b>Océane</b> <span class="refs-detail">Dr Love</span></li><li data-u="web" data-item><b>Océane</b> <span class="refs-detail">Les reines de la nuit</span></li><li data-u="web" data-item><b>Océane</b> <span class="refs-detail">5 vieux vs 1 jeune caché</span></li><li data-u="web" data-item><b>Mayadorable</b> <span class="refs-detail">Les Pachas Talent Show</span></li><li data-u="web" data-item><b>Billy</b> <span class="refs-detail">La mystérieuse académie</span></li><li data-u="web" data-item><b>Johan Papz</b> <span class="refs-detail">Fini le célibat</span></li><li data-u="web" data-item><b>Amazon Prime Video</b> <span class="refs-detail">C’est dans la boîte, avec Bilal Hassani et Léna Situations</span></li><li data-u="web" data-item><b>Amazon Prime Video</b> <span class="refs-detail">C’est dans la boîte, avec Claude et Zoé</span></li><li data-u="web" data-item><b>Amazon Prime Video</b> <span class="refs-detail">C’est dans la boîte, avec Emy LTR et Diego Alary</span></li><li data-u="web" data-item><b>Amazon Prime Video</b> <span class="refs-detail">avec Emy LTR et Riadh</span></li><li data-u="web" data-item><b>Canal+</b> <span class="refs-detail">Loup-Garou</span></li><li data-u="web" data-item><b>Shany&#39;z</b> <span class="refs-detail">L’incroyable karaoké</span></li><li data-u="web" data-item><b>Julie Bourges</b> <span class="refs-detail">podcast</span></li><li data-u="web" data-item><b>Bliss Stories</b> <span class="refs-detail">par Clémentine Galey</span></li><li data-u="web" data-item><b>Amazon Watch Party</b></li><li data-u="web" data-item><b>Prime Time pour Amazon</b></li><li data-u="web" data-item><b>La Loge Beauté</b> <span class="refs-detail">par Mélinda Noël</span></li><li data-u="web" data-item><b>TikTok France</b> <span class="refs-detail">contenu digital</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="photo" aria-labelledby="cat-photo">
+      <div class="refs-tete">
+        <figure class="media refs-vignette" data-fx="zoom" style="--cadrage:41% 20%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/ph-gemmyo-3-1200.webp" srcset="/assets/images/ph-gemmyo-3-480.webp 480w, /assets/images/ph-gemmyo-3-800.webp 800w, /assets/images/ph-gemmyo-3-1200.webp 1200w" sizes="120px" alt="Portrait souriant, mains baguées, pour Gemmyo" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h2 id="cat-photo" class="refs-titre" data-anime><span class="refs-nom">Photo</span><span class="refs-n">11</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="photo" data-item><b>Gemmyo</b></li><li data-u="photo" data-item><b>Tara Jarmon</b></li><li data-u="photo" data-item><b>Bonne Maman</b></li><li data-u="photo" data-item><b>Shine</b></li><li data-u="photo" data-item><b>Hermès</b> <span class="credit-role">accessoiriste</span></li><li data-u="photo" data-item><b>Atelier Intermède</b></li><li data-u="photo" data-item><b>Coiff &amp; Co</b></li><li data-u="photo" data-item><b>BNP</b></li><li data-u="photo" data-item><b>Monoprix</b> <span class="refs-detail">Les 9 jours</span></li><li data-u="photo" data-item><b>Euphories</b> <span class="refs-detail">Vidéo Club, photos pour l’album et la promo</span></li><li data-u="photo" data-item><b>Nora Hamzawi</b> <span class="refs-detail">roman-photo, Seuil, photographe Stephan Gladieu</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="tv" aria-labelledby="cat-tv">
+      <div class="refs-tete">
+        <h2 id="cat-tv" class="refs-titre" data-anime><span class="refs-nom">Télévision</span><span class="refs-n">4</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="tv" data-item><b>Qui sera le plus nul ?</b> <span class="refs-detail">BBC pour TF1</span> <span class="credit-role">accessoiriste</span></li><li data-u="tv" data-item><b>Qui sera le plus nul ? 2</b> <span class="refs-detail">BBC pour TF1</span> <span class="credit-role">accessoiriste</span></li><li data-u="tv" data-item><b>Soirée Pyjama avec Vincent Dedienne</b> <span class="refs-detail">Bangumi</span></li><li data-u="tv" data-item><b>Très très bon</b> <span class="refs-detail">TV Only</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="clips" aria-labelledby="cat-clips">
+      <div class="refs-tete">
+        <h2 id="cat-clips" class="refs-titre" data-anime><span class="refs-nom">Courts-métrages et clips</span><span class="refs-n">13</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="clips" data-item><b>VITAA</b> <span class="refs-detail">Les choses qu’on fait</span></li><li data-u="clips" data-item><b>VITAA</b> <span class="refs-detail">On n’oublie pas</span></li><li data-u="clips" data-item><b>Arslane</b> <span class="refs-detail">Seul</span></li><li data-u="clips" data-item><b>Charles</b> <span class="refs-detail">N’importe quoi</span></li><li data-u="clips" data-item><b>Emy LTR</b> <span class="refs-detail">Lucifer</span></li><li data-u="clips" data-item><b>Emy LTR</b> <span class="refs-detail">Monsieur Temps</span></li><li data-u="clips" data-item><b>PurpleMind</b> <span class="refs-detail">réalisé par Emy LTR</span></li><li data-u="clips" data-item><b>Sudéris II</b> <span class="refs-detail">Emy LTR, réalisé par Haroun Saifi</span></li><li data-u="clips" data-item><b>Ève et sa quête</b> <span class="refs-detail">Jérémie Dethelot, réalisé par Haroun Saifi</span></li><li data-u="clips" data-item><b>Bora Bora</b> <span class="refs-detail">réalisé par Frédéric De Poncharra, Dacor Production</span></li><li data-u="clips" data-item><b>Andy Raconte</b> <span class="refs-detail">La copine parfaite</span></li><li data-u="clips" data-item><b>Andy Raconte</b> <span class="refs-detail">Le bar des morts</span></li><li data-u="clips" data-item><b>Il faut sauver le cinéma français</b> <span class="refs-detail">réalisé par Max Chabat</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="films" aria-labelledby="cat-films">
+      <div class="refs-tete">
+        <h2 id="cat-films" class="refs-titre" data-anime><span class="refs-nom">Cinéma</span><span class="refs-n">3</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="films" data-item><b>Délocalisés</b> <span class="refs-detail">Ali Bougheraba</span> <span class="credit-role">renfort, retakes</span></li><li data-u="films" data-item><b>Le Redoutable</b> <span class="refs-detail">Michel Hazanavicius</span> <span class="credit-role">stagiaire</span></li><li data-u="films" data-item><b>Vive la crise</b> <span class="refs-detail">Jean-François Davy</span> <span class="credit-role">stagiaire</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="series" aria-labelledby="cat-series">
+      <div class="refs-tete">
+        <h2 id="cat-series" class="refs-titre" data-anime><span class="refs-nom">Séries</span><span class="refs-n">3</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="series" data-item><b>La Maison</b> <span class="refs-detail">Apple TV</span> <span class="credit-role">renfort accessoiriste</span></li><li data-u="series" data-item><b>Guépardes</b> <span class="refs-detail">Bangumi pour TF1 Séries Films, 180 épisodes, réalisé par Doria Achour et Sylvain Cattenoy</span> <span class="credit-role">accessoiriste</span></li><li data-u="series" data-item><b>Neknomination</b> <span class="refs-detail">web-série, 10 épisodes</span> <span class="credit-role">chef déco</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="events" aria-labelledby="cat-events">
+      <div class="refs-tete">
+        <figure class="media refs-vignette" data-fx="zoom" style="--cadrage:50% 51%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/ev-yeye-1010.webp" srcset="/assets/images/ev-yeye-400.webp 400w, /assets/images/ev-yeye-700.webp 700w, /assets/images/ev-yeye-1010.webp 1010w" sizes="120px" alt="Salon rose, coussins à motifs et cœurs rouges, la Yéyé Room" width="1010" height="1010" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h2 id="cat-events" class="refs-titre" data-anime><span class="refs-nom">Événements</span><span class="refs-n">5</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="events" data-item><b>La Yéyé Room</b> <span class="refs-detail">Atmosphera x Cha Cha Pop x Grazia, Westfield Les 4 Temps</span></li><li data-u="events" data-item><b>Nintendo</b> <span class="refs-detail">Everybody 1-2-Switch chez TikTok France</span></li><li data-u="events" data-item><b>Cluse x Justezoé</b> <span class="refs-detail">soirée de lancement sur une péniche</span></li><li data-u="events" data-item><b>Benefit</b> <span class="refs-detail">Pyjama party, Bump</span></li><li data-u="events" data-item><b>Le Salon de la photo</b> <span class="refs-detail">scène pour les talks</span></li>
+      </ul>
+    </section><section class="refs-groupe" data-groupe-cat="theatre" aria-labelledby="cat-theatre">
+      <div class="refs-tete">
+        <h2 id="cat-theatre" class="refs-titre" data-anime><span class="refs-nom">Théâtre et lives</span><span class="refs-n">2</span></h2>
+      </div>
+      <ul class="refs-lignes" data-anime="cascade">
+        <li data-u="theatre" data-item><b>Jacques de Bascher</b> <span class="refs-detail">de et avec Gabriel Marc, mise en scène Guila Braoude</span></li><li data-u="theatre" data-item><b>Podkatz</b> <span class="refs-detail">le live de Juliette Katz, alias Coucou les girls</span></li>
+      </ul>
+    </section>
+  </div>
+  <p class="filtres-vide" data-vide hidden>Aucune ligne ne correspond. Essayez un autre mot ou un autre univers. <button type="button" class="lien" data-effacer>Effacer</button></p>
+</section>
+<section class="appel" id="projet" data-section>
+  <div class="conteneur appel-grille">
+    <div class="appel-texte">
+      <p class="surtitre surtitre--clair" data-anime>Un projet ?</p>
+      <h2 class="titre-xl" data-anime="lignes">Un tournage en préparation ?</h2>
+      <p class="appel-intro" data-anime>Appelez Erwan ou décrivez votre projet : univers, dates, lieu. La première conversation commence souvent par une image de référence.</p>
+      <p class="appel-actions" data-anime><a href="/contact#demande" class="bouton bouton--blanc" data-libelle="Contact" data-survol="magnetique">Décrire mon projet</a></p>
+    </div>
+    <div class="appel-coord">
+      <div class="appel-disque" data-effet="disque" aria-hidden="true" data-visuel>
+        <img src="/assets/images/logo-clair.svg" alt="" width="220" height="220" loading="lazy">
+      </div>
+      <dl class="appel-liste" data-anime="cascade">
+        <div><dt>Par téléphone</dt><dd><a href="tel:+33699847546">06 99 84 75 46</a></dd></div>
+        <div><dt>Par e-mail</dt><dd><span class="email-texte">erwan@erwanrio.fr</span> <button type="button" class="copier" data-copier="erwan@erwanrio.fr" data-libelle-copie="Adresse copiée">Copier l&#39;adresse</button></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo.svg" alt="" width="64" height="64">
+      <p><strong>Erwan Rio</strong><br>Décorateur, set designer</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p><a href="tel:+33699847546">06 99 84 75 46</a><br><span class="email-texte">erwan@erwanrio.fr</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références" aria-current="page">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Erwan Rio</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33699847546">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
+</div>
+</body>
+</html>

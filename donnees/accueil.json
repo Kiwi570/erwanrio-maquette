@@ -1,0 +1,29 @@
+{
+ "hublot": [
+  { "image": "h-gemmyo", "nom": "Gemmyo", "credit": "ALFA & CO · photo Mathieu Fabiani" },
+  { "image": "h-tara", "nom": "Tara Jarmon", "credit": "ALFA & CO · photo Mathieu Fabiani" },
+  { "image": "h-hermes", "nom": "Hermès", "credit": "accessoiriste" },
+  { "image": "h-videoclub", "nom": "Vidéo Club", "credit": "album Euphories · AKATRE" },
+  { "image": "h-coiff", "nom": "Coiff & Co", "credit": "Atelier B · photo Alan Marty" },
+  { "image": "h-atelier", "nom": "Atelier Intermède", "credit": "Atelier B · photo Jules Théret" }
+ ],
+ "univers": [
+  { "cle": "photo", "image": "u-photo", "ref": "photo", "page": "photo" },
+  { "cle": "pub", "image": "u-pub", "ref": "pub", "page": "films", "params": "univers=pub" },
+  { "cle": "brand", "image": "u-brand", "ref": "brand-content", "page": "films", "params": "univers=brand-content" },
+  { "cle": "web", "image": "u-web", "ref": "web", "page": "films", "params": "univers=web" },
+  { "cle": "events", "image": "u-events", "ref": "events", "page": "films", "params": "univers=events" },
+  { "cle": "textures", "image": "u-textures", "ref": "textures", "page": "photo", "ancre": "yves-rocher" }
+ ],
+ "series": [
+  { "image": "s-gemmyo", "id": "gemmyo" },
+  { "image": "s-tara", "id": "tara-jarmon" },
+  { "image": "s-hermes", "id": "hermes" },
+  { "image": "s-videoclub", "id": "video-club" },
+  { "image": "s-coiff", "id": "coiff-co" },
+  { "image": "s-atelier", "id": "atelier-intermede" },
+  { "image": "s-shine", "id": "shine" }
+ ],
+ "brand": ["louboutin", "dior", "kenzo", "louis-xiii", "hermes", "elseve", "kenzo-2", "louboutin-4"],
+ "productions": ["Sixtine", "QLP", "PLKRM", "Atelier B", "Punch Agency", "Agence Touché", "ALFA & CO", "High Sea", "Top Talents", "Studio71", "MAYAMI", "Aufem", "Iconoclast", "Titre Provisoire", "Blue Paris", "Merci Studio", "Canal+ Factory", "Bump"]
+}

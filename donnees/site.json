@@ -1,0 +1,15 @@
+{
+  "nom": "Erwan Rio",
+  "adresse": "https://erwanrio-maquette.vercel.app",
+  "siteActuel": "www.erwanrio.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "photo", "films", "references", "contact"],
+  "actionEntete": { "page": "contact" },
+  "couleurs": { "fond": "#F2F0EB", "texte": "#131417", "voile": "#012FA6", "ouverture": "#F2F0EB", "menu": "#F2F0EB", "theme": "#F2F0EB" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "06 99 84 75 46", "telephoneLien": "+33699847546", "email": "erwan@erwanrio.fr" },
+  "polices": ["/assets/polices/archivo.woff2"],
+  "imagePartage": "h-gemmyo-1280.webp",
+  "curseur": true
+}

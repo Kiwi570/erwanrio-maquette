@@ -1,0 +1,20 @@
+… mesures
+  17/234
+  44/234
+  75/234
+  98/234
+  123/234
+  138/234
+  160/234
+  179/234
+  201/234
+  219/234
+  fait en 320 s
+… mesures:balayage
+  fait en 46 s
+… ecran
+  fait en 44 s
+
+Échecs : 7 · À regarder : 0 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/contact,/films,/references --seulement=fichiers,mesures
+Rapport : /home/claude/erwanrio-maquette/_audit/rapport/rapport.md (passe 20261130-194422-complet-partiel)

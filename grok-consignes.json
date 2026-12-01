@@ -1,0 +1,60 @@
+{
+  "client": "Erwan Rio",
+  "activite": "services-b2b",
+  "direction": "Plateau",
+  "date": "2026-11-30T18:12:33.897Z",
+  "images": [
+    {
+      "nom": "grok/studio",
+      "fichier": "studio.jpg",
+      "page": "contact",
+      "emplacement": "Contact : ouverture (grand fond, texte à gauche) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/studio",
+      "fichier": "studio-mobile.jpg",
+      "page": "contact",
+      "emplacement": "Contact : ouverture (grand fond, texte à gauche) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/table",
+      "fichier": "table.jpg",
+      "page": "contact",
+      "emplacement": "Contact : section « Pour un premier échange » (image à droite)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "conseillee",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of a set designer's work table: fabric swatches in muted colours, a paint colour fan deck, a yellow measuring tape, a cutter, small wooden furniture samples, loose sheets of blank tracing paper, a coffee cup, warm natural light, cobalt blue accents on one swatch. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/atelier",
+      "fichier": "atelier.jpg",
+      "page": "404",
+      "emplacement": "Page 404 : image à droite du titre",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "conseillee",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A corner of a film set construction workshop: an unpainted plywood wall flat on its wooden frame leaning against a white wall, a half-built doorway frame, paint cans and rollers on a drop cloth, a stepladder, a single work lamp, quiet and empty, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

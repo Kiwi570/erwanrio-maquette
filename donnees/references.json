@@ -1,0 +1,608 @@
+{
+ "source": "erwanrio.fr/mes-projets, relevé du 30 novembre 2026 ; orthographes harmonisées (accents), voir README",
+ "total": 155,
+ "categories": [
+  {
+   "cle": "brand-content",
+   "nom": "Brand content",
+   "liste": [
+    {
+     "nom": "Accor Hotel"
+    },
+    {
+     "nom": "Armani"
+    },
+    {
+     "nom": "Avène"
+    },
+    {
+     "nom": "BIC"
+    },
+    {
+     "nom": "Bonne Maman"
+    },
+    {
+     "nom": "Canderel"
+    },
+    {
+     "nom": "Carrefour"
+    },
+    {
+     "nom": "Castorama"
+    },
+    {
+     "nom": "Caudalie"
+    },
+    {
+     "nom": "Chanel"
+    },
+    {
+     "nom": "CFTC"
+    },
+    {
+     "nom": "CNAM"
+    },
+    {
+     "nom": "Coca-Cola"
+    },
+    {
+     "nom": "De Dietrich"
+    },
+    {
+     "nom": "Devialet",
+     "detail": "Gold Phantom"
+    },
+    {
+     "nom": "Dior"
+    },
+    {
+     "nom": "EDF"
+    },
+    {
+     "nom": "Elsève"
+    },
+    {
+     "nom": "Flying Blue"
+    },
+    {
+     "nom": "Flunch"
+    },
+    {
+     "nom": "Franck Provost"
+    },
+    {
+     "nom": "Garnier"
+    },
+    {
+     "nom": "Helena Rubinstein"
+    },
+    {
+     "nom": "Kenzo"
+    },
+    {
+     "nom": "La Provençale"
+    },
+    {
+     "nom": "Lancôme"
+    },
+    {
+     "nom": "Lidl"
+    },
+    {
+     "nom": "Louboutin"
+    },
+    {
+     "nom": "L'Oréal"
+    },
+    {
+     "nom": "Marly & Dan"
+    },
+    {
+     "nom": "Maybelline"
+    },
+    {
+     "nom": "Mazars"
+    },
+    {
+     "nom": "MSD"
+    },
+    {
+     "nom": "Nestlé"
+    },
+    {
+     "nom": "Nuxe"
+    },
+    {
+     "nom": "Orange"
+    },
+    {
+     "nom": "Orange Cyberdéfense"
+    },
+    {
+     "nom": "Paris FC"
+    },
+    {
+     "nom": "Petit Bateau"
+    },
+    {
+     "nom": "Philips Lumileds"
+    },
+    {
+     "nom": "Promelec"
+    },
+    {
+     "nom": "Schneider"
+    },
+    {
+     "nom": "Sofinco"
+    },
+    {
+     "nom": "Sonepar"
+    },
+    {
+     "nom": "Société Générale"
+    },
+    {
+     "nom": "Teva"
+    },
+    {
+     "nom": "Triage"
+    },
+    {
+     "nom": "Velux"
+    },
+    {
+     "nom": "Yves Rocher"
+    },
+    {
+     "nom": "YSL"
+    }
+   ]
+  },
+  {
+   "cle": "textures",
+   "nom": "Textures",
+   "liste": [
+    {
+     "nom": "Caudalie"
+    },
+    {
+     "nom": "Dessange"
+    },
+    {
+     "nom": "Elsève"
+    },
+    {
+     "nom": "Yves Rocher"
+    }
+   ]
+  },
+  {
+   "cle": "pub",
+   "nom": "Publicité",
+   "liste": [
+    {
+     "nom": "123 Pare-Brise"
+    },
+    {
+     "nom": "Aqua Beverages"
+    },
+    {
+     "nom": "Arkopharma"
+    },
+    {
+     "nom": "Avène"
+    },
+    {
+     "nom": "Carrefour"
+    },
+    {
+     "nom": "Comtesse du Barry"
+    },
+    {
+     "nom": "Danone"
+    },
+    {
+     "nom": "Darty Cuisine"
+    },
+    {
+     "nom": "DGFIP"
+    },
+    {
+     "nom": "Euro-Assurance"
+    },
+    {
+     "nom": "Fly"
+    },
+    {
+     "nom": "France Services"
+    },
+    {
+     "nom": "France Toner"
+    },
+    {
+     "nom": "Gouvernement",
+     "detail": "Info Tri"
+    },
+    {
+     "nom": "Hermès",
+     "detail": "hiver 2025",
+     "role": "accessoiriste"
+    },
+    {
+     "nom": "Heyme"
+    },
+    {
+     "nom": "Impekkable"
+    },
+    {
+     "nom": "La Compagnie du Lit"
+    },
+    {
+     "nom": "Loua"
+    },
+    {
+     "nom": "Lovys"
+    },
+    {
+     "nom": "Mapa"
+    },
+    {
+     "nom": "Match"
+    },
+    {
+     "nom": "Maître Coq"
+    },
+    {
+     "nom": "Maurice Lacroix"
+    },
+    {
+     "nom": "Ocean Spray"
+    },
+    {
+     "nom": "Oursons Cémoi"
+    },
+    {
+     "nom": "Pièces Jaunes"
+    },
+    {
+     "nom": "Réghalal"
+    },
+    {
+     "nom": "Riviera & Bar"
+    },
+    {
+     "nom": "SeLoger.com",
+     "detail": "billboard 2021 avant Koh-Lanta"
+    },
+    {
+     "nom": "Sodebo"
+    },
+    {
+     "nom": "Spartoo"
+    },
+    {
+     "nom": "Têtes Brûlées"
+    },
+    {
+     "nom": "Travel Car"
+    }
+   ]
+  },
+  {
+   "cle": "web",
+   "nom": "YouTube et web",
+   "liste": [
+    {
+     "nom": "Djilsi",
+     "detail": "Roi du silence 2, avec Squeezie, Gotaga et Billy"
+    },
+    {
+     "nom": "Djilsi",
+     "detail": "1 h pour s’échapper d’un camion qui roule droit vers l’eau"
+    },
+    {
+     "nom": "Les Pachas (Mayadorable)",
+     "detail": "création de leur studio"
+    },
+    {
+     "nom": "Mayadorable",
+     "detail": "Qui fera notre première partie à l’Olympia ?"
+    },
+    {
+     "nom": "Glucose Goddess",
+     "detail": "MasterClass"
+    },
+    {
+     "nom": "Justezoé",
+     "detail": "création de son studio"
+    },
+    {
+     "nom": "Prime Video",
+     "detail": "4 potes et 1 bouton, saisons 1, 2 et 3"
+    },
+    {
+     "nom": "Léna Situations",
+     "detail": "On a un record du monde"
+    },
+    {
+     "nom": "Océane",
+     "detail": "Dr Love"
+    },
+    {
+     "nom": "Océane",
+     "detail": "Les reines de la nuit"
+    },
+    {
+     "nom": "Océane",
+     "detail": "5 vieux vs 1 jeune caché"
+    },
+    {
+     "nom": "Mayadorable",
+     "detail": "Les Pachas Talent Show"
+    },
+    {
+     "nom": "Billy",
+     "detail": "La mystérieuse académie"
+    },
+    {
+     "nom": "Johan Papz",
+     "detail": "Fini le célibat"
+    },
+    {
+     "nom": "Amazon Prime Video",
+     "detail": "C’est dans la boîte, avec Bilal Hassani et Léna Situations"
+    },
+    {
+     "nom": "Amazon Prime Video",
+     "detail": "C’est dans la boîte, avec Claude et Zoé"
+    },
+    {
+     "nom": "Amazon Prime Video",
+     "detail": "C’est dans la boîte, avec Emy LTR et Diego Alary"
+    },
+    {
+     "nom": "Amazon Prime Video",
+     "detail": "avec Emy LTR et Riadh"
+    },
+    {
+     "nom": "Canal+",
+     "detail": "Loup-Garou"
+    },
+    {
+     "nom": "Shany'z",
+     "detail": "L’incroyable karaoké"
+    },
+    {
+     "nom": "Julie Bourges",
+     "detail": "podcast"
+    },
+    {
+     "nom": "Bliss Stories",
+     "detail": "par Clémentine Galey"
+    },
+    {
+     "nom": "Amazon Watch Party"
+    },
+    {
+     "nom": "Prime Time pour Amazon"
+    },
+    {
+     "nom": "La Loge Beauté",
+     "detail": "par Mélinda Noël"
+    },
+    {
+     "nom": "TikTok France",
+     "detail": "contenu digital"
+    }
+   ]
+  },
+  {
+   "cle": "photo",
+   "nom": "Photo",
+   "liste": [
+    {
+     "nom": "Gemmyo"
+    },
+    {
+     "nom": "Tara Jarmon"
+    },
+    {
+     "nom": "Bonne Maman"
+    },
+    {
+     "nom": "Shine"
+    },
+    {
+     "nom": "Hermès",
+     "role": "accessoiriste"
+    },
+    {
+     "nom": "Atelier Intermède"
+    },
+    {
+     "nom": "Coiff & Co"
+    },
+    {
+     "nom": "BNP"
+    },
+    {
+     "nom": "Monoprix",
+     "detail": "Les 9 jours"
+    },
+    {
+     "nom": "Euphories",
+     "detail": "Vidéo Club, photos pour l’album et la promo"
+    },
+    {
+     "nom": "Nora Hamzawi",
+     "detail": "roman-photo, Seuil, photographe Stephan Gladieu"
+    }
+   ]
+  },
+  {
+   "cle": "tv",
+   "nom": "Télévision",
+   "liste": [
+    {
+     "nom": "Qui sera le plus nul ?",
+     "detail": "BBC pour TF1",
+     "role": "accessoiriste"
+    },
+    {
+     "nom": "Qui sera le plus nul ? 2",
+     "detail": "BBC pour TF1",
+     "role": "accessoiriste"
+    },
+    {
+     "nom": "Soirée Pyjama avec Vincent Dedienne",
+     "detail": "Bangumi"
+    },
+    {
+     "nom": "Très très bon",
+     "detail": "TV Only"
+    }
+   ]
+  },
+  {
+   "cle": "clips",
+   "nom": "Courts-métrages et clips",
+   "liste": [
+    {
+     "nom": "VITAA",
+     "detail": "Les choses qu’on fait"
+    },
+    {
+     "nom": "VITAA",
+     "detail": "On n’oublie pas"
+    },
+    {
+     "nom": "Arslane",
+     "detail": "Seul"
+    },
+    {
+     "nom": "Charles",
+     "detail": "N’importe quoi"
+    },
+    {
+     "nom": "Emy LTR",
+     "detail": "Lucifer"
+    },
+    {
+     "nom": "Emy LTR",
+     "detail": "Monsieur Temps"
+    },
+    {
+     "nom": "PurpleMind",
+     "detail": "réalisé par Emy LTR"
+    },
+    {
+     "nom": "Sudéris II",
+     "detail": "Emy LTR, réalisé par Haroun Saifi"
+    },
+    {
+     "nom": "Ève et sa quête",
+     "detail": "Jérémie Dethelot, réalisé par Haroun Saifi"
+    },
+    {
+     "nom": "Bora Bora",
+     "detail": "réalisé par Frédéric De Poncharra, Dacor Production"
+    },
+    {
+     "nom": "Andy Raconte",
+     "detail": "La copine parfaite"
+    },
+    {
+     "nom": "Andy Raconte",
+     "detail": "Le bar des morts"
+    },
+    {
+     "nom": "Il faut sauver le cinéma français",
+     "detail": "réalisé par Max Chabat"
+    }
+   ]
+  },
+  {
+   "cle": "films",
+   "nom": "Cinéma",
+   "liste": [
+    {
+     "nom": "Délocalisés",
+     "detail": "Ali Bougheraba",
+     "role": "renfort, retakes"
+    },
+    {
+     "nom": "Le Redoutable",
+     "detail": "Michel Hazanavicius",
+     "role": "stagiaire"
+    },
+    {
+     "nom": "Vive la crise",
+     "detail": "Jean-François Davy",
+     "role": "stagiaire"
+    }
+   ]
+  },
+  {
+   "cle": "series",
+   "nom": "Séries",
+   "liste": [
+    {
+     "nom": "La Maison",
+     "detail": "Apple TV",
+     "role": "renfort accessoiriste"
+    },
+    {
+     "nom": "Guépardes",
+     "detail": "Bangumi pour TF1 Séries Films, 180 épisodes, réalisé par Doria Achour et Sylvain Cattenoy",
+     "role": "accessoiriste"
+    },
+    {
+     "nom": "Neknomination",
+     "detail": "web-série, 10 épisodes",
+     "role": "chef déco"
+    }
+   ]
+  },
+  {
+   "cle": "events",
+   "nom": "Événements",
+   "liste": [
+    {
+     "nom": "La Yéyé Room",
+     "detail": "Atmosphera x Cha Cha Pop x Grazia, Westfield Les 4 Temps"
+    },
+    {
+     "nom": "Nintendo",
+     "detail": "Everybody 1-2-Switch chez TikTok France"
+    },
+    {
+     "nom": "Cluse x Justezoé",
+     "detail": "soirée de lancement sur une péniche"
+    },
+    {
+     "nom": "Benefit",
+     "detail": "Pyjama party, Bump"
+    },
+    {
+     "nom": "Le Salon de la photo",
+     "detail": "scène pour les talks"
+    }
+   ]
+  },
+  {
+   "cle": "theatre",
+   "nom": "Théâtre et lives",
+   "liste": [
+    {
+     "nom": "Jacques de Bascher",
+     "detail": "de et avec Gabriel Marc, mise en scène Guila Braoude"
+    },
+    {
+     "nom": "Podkatz",
+     "detail": "le live de Juliette Katz, alias Coucou les girls"
+    }
+   ]
+  }
+ ]
+}

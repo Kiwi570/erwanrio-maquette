@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Erwan Rio — trois directions</title>
+<style>
+@font-face { font-family: 'Archivo'; src: url(polices/archivo-latin-wdth-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: 'Gloock'; src: url(polices/gloock-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Hanken'; src: url(polices/hanken-grotesk-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'Instrument'; src: url(polices/instrument-sans-latin-wdth-normal.woff2) format('woff2'); font-weight: 400 700; font-stretch: 75% 100%; }
+@font-face { font-family: 'Mono'; src: url(polices/jetbrains-mono-latin-400-normal.woff2) format('woff2'); }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1680px; background: #d9d6cf; font: 15px/1.45 'Hanken', sans-serif; color: #1a1a1a; padding: 28px; }
+h1 { font: 700 22px 'Hanken'; margin-bottom: 4px; }
+.sous { color: #55524c; margin-bottom: 22px; }
+.grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: start; }
+.dir { border-radius: 14px; overflow: hidden; }
+.tete { padding: 26px 26px 20px; }
+.etiquette { font: 600 12px/1 'Hanken'; letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+.titre { margin: 14px 0 10px; }
+.amb { font-size: 14.5px; opacity: .92; }
+.photos { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 6px; height: 250px; padding: 0 26px; }
+.photos img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; display: block; }
+.corps { padding: 18px 26px 26px; }
+.pal { display: flex; gap: 6px; margin: 4px 0 14px; }
+.pal div { flex: 1; height: 58px; border-radius: 6px; padding: 6px 7px; font: 600 11px/1.2 'Mono'; display: flex; flex-direction: column; justify-content: flex-end; }
+.bloc h3 { font: 700 12px/1 'Hanken'; letter-spacing: .12em; text-transform: uppercase; margin: 16px 0 7px; opacity: .8; }
+.bloc p, .bloc li { font-size: 14px; }
+.bloc ol { padding-left: 18px; }
+.bloc li { margin: 2px 0; }
+.bouton { display: inline-block; padding: 11px 18px; border-radius: 999px; font-weight: 700; font-size: 14px; margin-top: 10px; }
+.reco { display: inline-block; padding: 4px 10px; border-radius: 99px; font: 700 11px/1 'Hanken'; letter-spacing: .08em; text-transform: uppercase; margin-left: 8px; vertical-align: 2px; }
+
+/* A — Plateau */
+.a { background: #F2F0EB; color: #131417; }
+.a .titre { font-family: 'Archivo'; font-stretch: 125%; font-weight: 800; font-size: 44px; line-height: .95; text-transform: uppercase; letter-spacing: -.01em; }
+.a .titre em { font-style: normal; color: #012FA6; }
+.a .rond { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #012FA6; color: #fff; font: 900 17px 'Archivo'; font-stretch: 125%; vertical-align: middle; margin-right: 10px; }
+.a .bouton { background: #012FA6; color: #fff; }
+.a .reco { background: #012FA6; color: #fff; }
+.a .photos img:first-child { border-radius: 50%; aspect-ratio: 1; height: auto; align-self: center; }
+
+/* B — Coulisses */
+.b { background: #17120F; color: #EEE5D7; }
+.b .titre { font-family: 'Gloock'; font-size: 48px; line-height: 1; }
+.b .titre em { font-style: normal; color: #E8A33A; }
+.b .bouton { background: #E8A33A; color: #17120F; }
+.b .photos { position: relative; }
+.b .photos img { filter: brightness(.95); }
+
+/* C — Feuille de service */
+.c { background: #EFEBE4; color: #121212; }
+.c .titre { font-family: 'Instrument'; font-stretch: 75%; font-weight: 700; font-size: 54px; line-height: .92; text-transform: uppercase; }
+.c .titre em { font-style: normal; color: #C8301E; }
+.c .bouton { background: #C8301E; color: #fff; }
+.c .credits { font: 12.5px/1.55 'Mono'; border-top: 1px solid #121212; margin-top: 12px; }
+.c .credits div { display: grid; grid-template-columns: 1.1fr 1fr 1fr; border-bottom: 1px solid #12121233; padding: 5px 0; }
+.c .credits div:nth-child(2) { color: #C8301E; }
+</style>
+</head>
+<body>
+<h1>Erwan Rio — décorateur, set designer · trois directions</h1>
+<p class="sous">Les photos sont toutes les siennes (Gemmyo, Tara Jarmon, Hermès, Vidéo Club, Coiff &amp; Co, Shine, Atelier Intermède, Yves Rocher). Le bleu cobalt #012FA6 est celui de son logo « ER ».</p>
+<div class="grille">
+
+<section class="dir a">
+  <div class="tete">
+    <p class="etiquette">A · Plateau <span class="reco">Recommandée</span></p>
+    <h2 class="titre"><span class="rond">ER</span>Le décor,<br>avant <em>l'image</em></h2>
+    <p class="amb">Un studio prêt à tourner : fond cyclo blanc cassé, lumière franche, le bleu cobalt de son logo comme seul accent. Ses images font toute la couleur.</p>
+  </div>
+  <div class="photos">
+    <img src="../../recu/site/erwanrio-recu/coiff-co-erwanrio-15.jpg" alt="">
+    <img src="../../recu/site/erwanrio-recu/hermes-erwanrio-2.png" alt="">
+    <img src="../../recu/site/erwanrio-recu/gemmyo-erwanrio-15.jpg" alt="">
+  </div>
+  <div class="corps">
+    <div class="pal">
+      <div style="background:#F2F0EB;outline:1px solid #0002">#F2F0EB<br>cyclo</div>
+      <div style="background:#E5E2DB">#E5E2DB<br>béton</div>
+      <div style="background:#131417;color:#F2F0EB">#131417<br>encre</div>
+      <div style="background:#012FA6;color:#fff">#012FA6<br>logo</div>
+    </div>
+    <div class="bloc">
+      <h3>Typographies</h3>
+      <p>Titres : Archivo élargi, très gras, en capitales (cousin du lettrage « ER »). Texte : Archivo. Bouton : blanc sur cobalt, contraste 10,7.</p>
+      <h3>L'idée qui relie</h3>
+      <p>Le rond bleu du logo : il ouvre le site, devient un hublot qui fait défiler ses décors, puis sert de voile entre les pages (un disque qui part du clic).</p>
+      <h3>Accueil</h3>
+      <ol>
+        <li>Titre en très grand, hublot rond qui fait tourner ses décors comme un plateau tournant, appel et téléphone</li>
+        <li>Six univers en grandes cartes : photo, pub, brand content, web, events, cinéma et séries</li>
+        <li>Séries photo en grand (Gemmyo, Tara Jarmon, Hermès, Vidéo Club), crédits production et photographe</li>
+        <li>La table de Gemmyo qui s'ouvre jusqu'au plein écran</li>
+        <li>Les marques en mots géants qui filent (Dior, Hermès, Louboutin, Chanel…)</li>
+        <li>Brand content : vignettes, production et réalisation</li>
+        <li>Les productions qui l'appellent et les chiffres vrais</li>
+        <li>Appel final sur fond cobalt</li>
+      </ol>
+      <h3>Proche de</h3>
+      <p>Nolanis (clair, cartes nettes) et Fit-Tri (un seul système, capitales).</p>
+      <span class="bouton">Voir les réalisations</span>
+    </div>
+  </div>
+</section>
+
+<section class="dir b">
+  <div class="tete">
+    <p class="etiquette">B · Coulisses</p>
+    <h2 class="titre">Entre deux prises, <em>la lumière</em></h2>
+    <p class="amb">Le plateau dans la pénombre, velours et lampes tungstène, comme ses séries Gemmyo et Tara Jarmon. Sombre et chaud ; les listes et le contact passent sur crème.</p>
+  </div>
+  <div class="photos">
+    <img src="../../recu/site/erwanrio-recu/tara-jarmon-erwanrio-18.jpg" alt="">
+    <img src="../../recu/site/erwanrio-recu/gemmyo-erwanrio-12.jpg" alt="">
+    <img src="../../recu/site/erwanrio-recu/tara-jarmon-erwanrio-3.jpg" alt="">
+  </div>
+  <div class="corps">
+    <div class="pal">
+      <div style="background:#17120F;outline:1px solid #fff3">#17120F<br>velours</div>
+      <div style="background:#241C17">#241C17<br>coulisse</div>
+      <div style="background:#EEE5D7;color:#17120F">#EEE5D7<br>crème</div>
+      <div style="background:#E8A33A;color:#17120F">#E8A33A<br>tungstène</div>
+    </div>
+    <div class="bloc">
+      <h3>Typographies</h3>
+      <p>Titres : Gloock, sérif contrasté. Texte : Hanken Grotesk. Bouton : encre sur ambre, contraste 8,6.</p>
+      <h3>L'idée qui relie</h3>
+      <p>La lumière : un projecteur suit le pointeur sur l'ouverture et révèle le décor ; sur téléphone, il balaie seul.</p>
+      <h3>Accueil</h3>
+      <ol>
+        <li>Le studio de Tara Jarmon en plein cadre, dans le noir, révélé par le projecteur</li>
+        <li>Séries photo une à une, titre géant et crédits</li>
+        <li>Les univers, éclairés au passage</li>
+        <li>Brand content en bandeau</li>
+        <li>Index des références sur fond crème</li>
+        <li>Appel final dans la lumière</li>
+      </ol>
+      <h3>Proche de</h3>
+      <p>Les Plus Hautes Eaux, Pierre Becq. Risque : ses images pastel (Coiff &amp; Co, Shine) y sont moins à leur place.</p>
+      <span class="bouton">Voir les réalisations</span>
+    </div>
+  </div>
+</section>
+
+<section class="dir c">
+  <div class="tete">
+    <p class="etiquette">C · Feuille de service</p>
+    <h2 class="titre">155 crédits, <em>un générique</em></h2>
+    <p class="amb">L'index éditorial : ses crédits comme une feuille de service (marque, production, réalisation) ; chaque ligne survolée fait apparaître l'image.</p>
+  </div>
+  <div class="photos">
+    <img src="../../recu/site/erwanrio-recu/shine-erwanrio-12.jpg" alt="">
+    <img src="../../recu/site/erwanrio-recu/atelier-intermede-erwanrio-3.jpg" alt="">
+    <img src="../../recu/site/erwanrio-recu/yves-rocher-2-erwanrio-8.jpg" alt="">
+  </div>
+  <div class="corps">
+    <div class="pal">
+      <div style="background:#EFEBE4;outline:1px solid #0002">#EFEBE4<br>papier</div>
+      <div style="background:#E2DDD3">#E2DDD3<br>carton</div>
+      <div style="background:#121212;color:#EFEBE4">#121212<br>encre</div>
+      <div style="background:#C8301E;color:#fff">#C8301E<br>claquette</div>
+    </div>
+    <div class="bloc">
+      <h3>Typographies</h3>
+      <p>Titres : Instrument Sans condensée en capitales. Crédits : JetBrains Mono. Bouton : blanc sur rouge, contraste 5,4.</p>
+      <div class="credits"><div><span>Gemmyo</span><span>ALFA &amp; CO</span><span>M. Fabiani</span></div><div><span>Louboutin</span><span>Punch Agency</span><span>Issa Tall</span></div><div><span>Se Loger</span><span>Sixtine</span><span>S. Sort</span></div></div>
+      <h3>L'idée qui relie</h3>
+      <p>La feuille de service : chaque projet est une ligne de crédits, du premier écran à la page références.</p>
+      <h3>Accueil</h3>
+      <ol>
+        <li>Son nom en très grand et la liste des six univers ; survoler un univers montre une image</li>
+        <li>Index filtrable des 155 crédits, aperçu au survol (dans la ligne sur téléphone)</li>
+        <li>Séries photo en planches empilées</li>
+        <li>Brand content en grille</li>
+        <li>Appel final</li>
+      </ol>
+      <h3>Proche de</h3>
+      <p>Artic (revue éditoriale), Observatoire des CSE. Risque : des images plus petites.</p>
+      <span class="bouton">Voir les réalisations</span>
+    </div>
+  </div>
+</section>
+
+</div>
+</body>
+</html>

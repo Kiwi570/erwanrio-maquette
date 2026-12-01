@@ -1,0 +1,266 @@
+{
+  "dossier": "/home/claude/erwanrio-maquette/recu/grok",
+  "date": "2026-11-30T18:15:45.082Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "atelier.jpg",
+      "nom": "atelier",
+      "drapeau": null,
+      "largeur": 1320,
+      "hauteur": 1637,
+      "ratio": "4:5",
+      "ratio_valeur": 0.806,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 440431,
+      "transparence": false,
+      "sujet": {
+        "x": 15.4,
+        "y": 25,
+        "l": 80.8,
+        "h": 65.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        64
+      ],
+      "cadrage_css": "53% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 38.6,
+        "bruit": 0.78,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "40404c4cceeb2809",
+      "drapeaux": [
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "studio-mobile.jpg",
+      "nom": "studio-mobile",
+      "drapeau": null,
+      "largeur": 1320,
+      "hauteur": 2347,
+      "ratio": "9:16",
+      "ratio_valeur": 0.562,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 431435,
+      "transparence": false,
+      "sujet": {
+        "x": 61.1,
+        "y": 28.1,
+        "l": 38.9,
+        "h": 68.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        84,
+        47
+      ],
+      "cadrage_css": "84% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 25.6,
+        "bruit": 0.41,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "fdfdf8f0f9f3f7f3",
+      "drapeaux": [
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "studio.jpg",
+      "nom": "studio",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 278881,
+      "transparence": false,
+      "sujet": {
+        "x": 37.5,
+        "y": 22.2,
+        "l": 56.3,
+        "h": 55.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        64,
+        44
+      ],
+      "cadrage_css": "64% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 27.4,
+        "bruit": 0.4,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f4f1d9d9f0f2eefc",
+      "drapeaux": [
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "table.jpg",
+      "nom": "table",
+      "drapeau": null,
+      "largeur": 1320,
+      "hauteur": 1637,
+      "ratio": "4:5",
+      "ratio_valeur": 0.806,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 698164,
+      "transparence": false,
+      "sujet": {
+        "x": 3.8,
+        "y": 6.3,
+        "l": 96.2,
+        "h": 84.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        61
+      ],
+      "cadrage_css": "54% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 71.8,
+        "bruit": 1.83,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0989e462303a1918",
+      "drapeaux": []
+    }
+  ]
+}

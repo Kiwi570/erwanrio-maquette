@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-30T18:15:34.043Z",
+  "plan": "/home/claude/erwanrio-maquette/plan-images.json",
+  "attendus": 4,
+  "recus": 4,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "studio.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "studio-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "table.jpg",
+      "problemes": [
+        "ratio 0.81 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Top-down view of a set designer's work table: fabric swatches in muted colours, a paint colour fan deck, a yellow measuring tape, a cutter, small wooden furniture samples, loose sheets of blank tracing paper, a coffee cup, warm natural light, cobalt blue accents on one swatch. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "atelier.jpg",
+      "problemes": [
+        "ratio 0.81 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A corner of a film set construction workshop: an unpainted plywood wall flat on its wooden frame leaning against a white wall, a half-built doorway frame, paint cans and rollers on a drop cloth, a stepladder, a single work lamp, quiet and empty, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/studio",
+      "attendu": "studio.jpg",
+      "fichier": "studio.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/studio",
+      "mobile": true,
+      "attendu": "studio-mobile.jpg",
+      "fichier": "studio-mobile.jpg",
+      "priorite": "indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A wide empty professional photo studio with a seamless white cyclorama wall curving into the floor, a single bare wooden stool off-center on the right, two softbox lights on stands switched off, a few strips of blue gaffer tape marking positions on the pale grey floor, coiled black cables, soft daylight from a high side window, calm and clean, the left third of the frame is plain pale wall for a title. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/table",
+      "attendu": "table.jpg",
+      "fichier": "table.jpg",
+      "priorite": "conseillee",
+      "problemes": [
+        "ratio 0.81 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1637,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Top-down view of a set designer's work table: fabric swatches in muted colours, a paint colour fan deck, a yellow measuring tape, a cutter, small wooden furniture samples, loose sheets of blank tracing paper, a coffee cup, warm natural light, cobalt blue accents on one swatch. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/atelier",
+      "attendu": "atelier.jpg",
+      "fichier": "atelier.jpg",
+      "priorite": "conseillee",
+      "problemes": [
+        "ratio 0.81 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1637,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A corner of a film set construction workshop: an unpainted plywood wall flat on its wooden frame leaning against a white wall, a half-built doorway frame, paint cans and rollers on a drop cloth, a stepladder, a single work lamp, quiet and empty, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, calm, clean and bright mood, palette of off-white, pale concrete grey, deep ink and a single cobalt blue accent, soft natural daylight from the side, tactile matte plaster, raw plywood, linen and painted wood, set in a professional photo studio on an ordinary weekday morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}
