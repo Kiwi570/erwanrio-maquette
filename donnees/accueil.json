@@ -1,29 +1,290 @@
 {
  "hublot": [
-  { "image": "h-gemmyo", "nom": "Gemmyo", "credit": "ALFA & CO · photo Mathieu Fabiani" },
-  { "image": "h-tara", "nom": "Tara Jarmon", "credit": "ALFA & CO · photo Mathieu Fabiani" },
-  { "image": "h-hermes", "nom": "Hermès", "credit": "accessoiriste" },
-  { "image": "h-videoclub", "nom": "Vidéo Club", "credit": "album Euphories · AKATRE" },
-  { "image": "h-coiff", "nom": "Coiff & Co", "credit": "Atelier B · photo Alan Marty" },
-  { "image": "h-atelier", "nom": "Atelier Intermède", "credit": "Atelier B · photo Jules Théret" }
+  {
+   "image": "h-gemmyo",
+   "nom": "Gemmyo",
+   "credit": "ALFA & CO · photo Mathieu Fabiani",
+   "serie": "gemmyo"
+  },
+  {
+   "image": "h-tara",
+   "nom": "Tara Jarmon",
+   "credit": "ALFA & CO · photo Mathieu Fabiani",
+   "serie": "tara-jarmon"
+  },
+  {
+   "image": "h-hermes",
+   "nom": "Hermès",
+   "credit": "accessoiriste",
+   "serie": "hermes"
+  },
+  {
+   "image": "h-videoclub",
+   "nom": "Vidéo Club",
+   "credit": "album Euphories · AKATRE",
+   "serie": "video-club"
+  },
+  {
+   "image": "h-coiff",
+   "nom": "Coiff & Co",
+   "credit": "Atelier B · photo Alan Marty",
+   "serie": "coiff-co"
+  },
+  {
+   "image": "h-atelier",
+   "nom": "Atelier Intermède",
+   "credit": "Atelier B · photo Jules Théret",
+   "serie": "atelier-intermede"
+  }
  ],
  "univers": [
-  { "cle": "photo", "image": "u-photo", "ref": "photo", "page": "photo" },
-  { "cle": "pub", "image": "u-pub", "ref": "pub", "page": "films", "params": "univers=pub" },
-  { "cle": "brand", "image": "u-brand", "ref": "brand-content", "page": "films", "params": "univers=brand-content" },
-  { "cle": "web", "image": "u-web", "ref": "web", "page": "films", "params": "univers=web" },
-  { "cle": "events", "image": "u-events", "ref": "events", "page": "films", "params": "univers=events" },
-  { "cle": "textures", "image": "u-textures", "ref": "textures", "page": "photo", "ancre": "yves-rocher" }
+  {
+   "cle": "photo",
+   "image": "u-photo",
+   "ref": "photo",
+   "page": "photo",
+   "phares": [
+    {
+     "nom": "Gemmyo",
+     "page": "photo",
+     "ancre": "gemmyo"
+    },
+    {
+     "nom": "Hermès",
+     "page": "photo",
+     "ancre": "hermes"
+    },
+    {
+     "nom": "Tara Jarmon",
+     "page": "photo",
+     "ancre": "tara-jarmon"
+    }
+   ]
+  },
+  {
+   "cle": "pub",
+   "image": "u-pub",
+   "ref": "pub",
+   "page": "films",
+   "phares": [
+    {
+     "nom": "SeLoger.com",
+     "page": "films",
+     "params": "vue=seloger"
+    },
+    {
+     "nom": "Réghalal",
+     "page": "films",
+     "params": "vue=reghalal"
+    },
+    {
+     "nom": "Spartoo",
+     "page": "films",
+     "params": "vue=spartoo"
+    }
+   ],
+   "ancre": "publicite"
+  },
+  {
+   "cle": "brand",
+   "image": "u-brand",
+   "ref": "brand-content",
+   "page": "films",
+   "phares": [
+    {
+     "nom": "Louboutin",
+     "page": "films",
+     "params": "vue=louboutin"
+    },
+    {
+     "nom": "Dior",
+     "page": "films",
+     "params": "vue=dior"
+    },
+    {
+     "nom": "Kenzo",
+     "page": "films",
+     "params": "vue=kenzo"
+    }
+   ],
+   "ancre": "brand-content"
+  },
+  {
+   "cle": "web",
+   "image": "u-web",
+   "ref": "web",
+   "page": "films",
+   "phares": [
+    {
+     "nom": "Prime Video",
+     "page": "films",
+     "params": "vue=prime-4-potes"
+    },
+    {
+     "nom": "Canal+",
+     "page": "films",
+     "params": "vue=canal-loup-garou"
+    },
+    {
+     "nom": "Léna Situations",
+     "page": "films",
+     "params": "vue=lena-situations"
+    }
+   ],
+   "ancre": "web"
+  },
+  {
+   "cle": "events",
+   "image": "u-events",
+   "ref": "events",
+   "page": "films",
+   "phares": [
+    {
+     "nom": "La Yéyé Room",
+     "page": "films",
+     "params": "vue=yeye-room"
+    },
+    {
+     "nom": "Nintendo",
+     "page": "films",
+     "params": "vue=nintendo"
+    }
+   ],
+   "ancre": "evenements"
+  },
+  {
+   "cle": "textures",
+   "image": "u-textures",
+   "ref": "textures",
+   "page": "photo",
+   "ancre": "yves-rocher",
+   "phares": [
+    {
+     "nom": "Yves Rocher",
+     "page": "photo",
+     "ancre": "yves-rocher"
+    },
+    {
+     "nom": "Elsève",
+     "page": "films",
+     "params": "vue=elseve"
+    },
+    {
+     "nom": "Caudalie",
+     "page": "films",
+     "params": "vue=caudalie"
+    }
+   ]
+  }
  ],
  "series": [
-  { "image": "s-gemmyo", "id": "gemmyo" },
-  { "image": "s-tara", "id": "tara-jarmon" },
-  { "image": "s-hermes", "id": "hermes" },
-  { "image": "s-videoclub", "id": "video-club" },
-  { "image": "s-coiff", "id": "coiff-co" },
-  { "image": "s-atelier", "id": "atelier-intermede" },
-  { "image": "s-shine", "id": "shine" }
+  {
+   "image": "s-gemmyo",
+   "id": "gemmyo"
+  },
+  {
+   "image": "s-tara",
+   "id": "tara-jarmon"
+  },
+  {
+   "image": "s-hermes",
+   "id": "hermes"
+  },
+  {
+   "image": "s-videoclub",
+   "id": "video-club"
+  },
+  {
+   "image": "s-coiff",
+   "id": "coiff-co"
+  },
+  {
+   "image": "s-atelier",
+   "id": "atelier-intermede"
+  },
+  {
+   "image": "s-shine",
+   "id": "shine"
+  }
  ],
- "brand": ["louboutin", "dior", "kenzo", "louis-xiii", "hermes", "elseve", "kenzo-2", "louboutin-4"],
- "productions": ["Sixtine", "QLP", "PLKRM", "Atelier B", "Punch Agency", "Agence Touché", "ALFA & CO", "High Sea", "Top Talents", "Studio71", "MAYAMI", "Aufem", "Iconoclast", "Titre Provisoire", "Blue Paris", "Merci Studio", "Canal+ Factory", "Bump"]
+ "productions": [
+  "Sixtine",
+  "QLP",
+  "PLKRM",
+  "Atelier B",
+  "Punch Agency",
+  "Agence Touché",
+  "ALFA & CO",
+  "High Sea",
+  "Top Talents",
+  "Studio71",
+  "MAYAMI",
+  "Aufem",
+  "Iconoclast",
+  "Titre Provisoire",
+  "Blue Paris",
+  "Merci Studio",
+  "Canal+ Factory",
+  "Bump"
+ ],
+ "marques": {
+  "rangee1": [
+   {
+    "nom": "Dior",
+    "image": "bc-dior"
+   },
+   {
+    "nom": "Hermès",
+    "image": "bc-hermes"
+   },
+   {
+    "nom": "Louboutin",
+    "image": "bc-louboutin-2"
+   },
+   {
+    "nom": "Chanel"
+   },
+   {
+    "nom": "Kenzo",
+    "image": "bc-kenzo"
+   },
+   {
+    "nom": "YSL"
+   },
+   {
+    "nom": "Lancôme"
+   },
+   {
+    "nom": "Armani"
+   }
+  ],
+  "rangee2": [
+   {
+    "nom": "Prime Video",
+    "image": "w-4potes"
+   },
+   {
+    "nom": "Canal+",
+    "image": "w-canal"
+   },
+   {
+    "nom": "L'Oréal",
+    "image": "bc-loreal"
+   },
+   {
+    "nom": "Yves Rocher",
+    "image": "bc-yves-rocher"
+   },
+   {
+    "nom": "Coca-Cola"
+   },
+   {
+    "nom": "Caudalie",
+    "image": "bc-caudalie"
+   },
+   {
+    "nom": "Maybelline"
+   }
+  ]
+ }
 }

@@ -1,29 +1,40 @@
 # Rapport d’audit
 
-Projet : `erwanrio-maquette` · 30/11/2026 21:03:45 · 7 min · 2 page(s) · audit standard ciblé sur /,/references (étapes : films, bords, mouvement, fluidite, parcours)
+Projet : `erwanrio-maquette` · 01/12/2026 15:41:39 · 24 min · 6 page(s) · audit complet
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261130-195639-standard-cible-partiel` · version ?v=1
+- Passe : `20261201-141719-complet` · version ?v=2
 - Échecs : **0**
-- À regarder : **4**
-- Non lancé : **0**
-- Contrôles passés : films d’ouverture (4), films de transition (4), bords de l’écran (3), intro accélérable et passable (7), menu (1), clavier (2), liens et boutons (2), liens profonds (13), liens vers la page en cours (2), changements de hauteur (2), parcours du projet (1), fluidité (4), défilement selon l’appareil (5), mouvement (4), effets du plan (4), souris immobile (2)
+- À regarder : **9**
+- Non lancé : **1**
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), grille wouahou (5), mesures (234), balayage (5), films d’ouverture (10), films de transition (10), bords de l’écran (6), intro accélérable et passable (7), menu (1), clavier (6), liens et boutons (6), liens profonds (16), liens vers la page en cours (5), changements de hauteur (5), parcours du projet (1), tient dans l’écran (8), fluidité (10), défilement selon l’appareil (5), mouvement (10), effets du plan (4), souris immobile (6), vitesse (5), captures (1)
 
-## Passes de cette version (?v=1)
+## Grille wouahou
+
+| Point | État | Détail |
+|---|---|---|
+| 1. L’effet signature se manipule | ✓ présent | accueil |
+| 2. L’intro devient la page | ✓ présent | objet d’ouverture sur 5 page(s), versObjet dans l’intro |
+| 3. La transition reprend le motif | ✓ présent | voile en iris |
+| 4. Quelque chose relie les sections et les pages | ✗ absent | sur aucune page |
+| 5. Un titre fait l’événement sur chaque page | ✗ absent | sur aucune page |
+| 6. La scène est un geste du métier | · sans objet | aucune scène épinglée marquée ni galerie générique |
+| 7. L’action principale a un retour physique | ✓ présent | sur /contact |
+
+Le script vérifie les marques (`data-grille`, `data-iris-centre`, forme du voile, `versObjet`) ; la force et la justesse de chaque point se jugent sur les captures et les films.
+
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261130-185635-standard | standard | toutes | toutes | 133 | 84 | 2 | échecs |
-| 20261130-192108-standard | standard | toutes | toutes | 0 | 5 | 102 | INCOMPLET |
-| 20261130-192213-standard | standard | toutes | toutes | 8 | 12 | 1 | échecs |
-| 20261130-194306-standard-cible-partiel | standard | /,/references | mesures, ecran | 0 | 0 | 0 | complet |
-| 20261130-194422-complet-partiel | complet | toutes | mesures, ecran | 7 | 0 | 0 | échecs |
-| 20261130-195146-complet-cible-partiel | complet | /,/contact,/films,/references | fichiers, mesures | 0 | 1 | 0 | complet |
-| **20261130-195639-standard-cible-partiel** (celle-ci) | standard | /,/references | films, bords, mouvement, fluidite, parcours | 0 | 4 | 0 | complet |
+| 20261201-134456-rapide | rapide | toutes | toutes | 3 | 9 | 1 | échecs |
+| 20261201-135322-standard | standard | toutes | toutes | 15 | 9 | 1 | échecs |
+| 20261201-141518-standard-cible-partiel | standard | /,/films,/photo,/contact | fichiers, mesures | 0 | 1 | 0 | complet |
+| **20261201-141719-complet** (celle-ci) | complet | toutes | toutes | 0 | 9 | 1 | complet |
 
 ## Échecs
 
@@ -31,14 +42,28 @@ Aucun.
 
 ## À regarder
 
+### « à compléter » visible (1)
+
+- **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+
+### grille : rien ne relie les sections (point 4) (1)
+
+- **grille : rien ne relie les sections (point 4)** — sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille="fil"
+
+### grille : aucun titre ne fait l’événement (point 5) (1)
+
+- **grille : aucun titre ne fait l’événement (point 5)** — sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille="typo"
+
+### ouverture : changement brusque (3)
+
+- **ouverture : changement brusque** — `/` — à 1367 ms (différence 21 %) (films/ouverture-390.png) _(390×844 film)_
+- **ouverture : changement brusque** — `/photo` — à 1450 ms (différence 21 %) (films/ouverture-photo-390.png) _(390×844 film)_
+- **ouverture : changement brusque** — `/references` — à 1333 ms (différence 20 %) (films/ouverture-references-390.png) _(390×844 film)_
+
 ### au retour arrière, élément qui réapparaît en s’animant (2)
 
-- **au retour arrière, élément qui réapparaît en s’animant** — `/` — div.hublot > div.hublot-disque > figure.media.hublot-image _(1366×768 retour arrière, 390×844 retour arrière)_
-- **au retour arrière, élément qui réapparaît en s’animant** — `/` — figure.media.hublot-image > picture > img « Invitée en léopard derrière une caméra d » _(1366×768 retour arrière, 390×844 retour arrière)_
-
-### ouverture : changement brusque (1)
-
-- **ouverture : changement brusque** — `/` — à 1417 ms (différence 20 %) (films/ouverture-390.png) _(390×844 film)_
+- **au retour arrière, élément qui réapparaît en s’animant** — `/` — div.hublot > div.hublot-disque > figure.media.hublot-image _(390×844 retour arrière)_
+- **au retour arrière, élément qui réapparaît en s’animant** — `/` — figure.media.hublot-image > picture > img « Invitée en léopard derrière une caméra d » _(390×844 retour arrière)_
 
 ### effet qui ne bouge pas au défilement (1)
 
@@ -46,22 +71,53 @@ Aucun.
 
 ## Non lancé
 
-Tout a été lancé.
+- **Safari (WebKit)** : WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)
 
+### À vérifier dans Safari sur le Mac (WebKit indisponible ici)
+
+- Ouverture de chaque page : rien qui clignote, intro complète au premier chargement et au rechargement.
+- Changement de page : le voile couvre l’écran, pas de page blanche ; retour arrière sans intro ni voile resté.
+- Défilement : fluide (natif), en-tête qui se cache et revient sans clignoter, sections épinglées entières.
+- Menu sur iPhone (mode Responsive de Safari) : ouverture, fermeture, page bloquée derrière.
+- Polices, images, mention « Illustration générée », formulaires et barre fixe du bas.
 
 ## Repères
 
-- Audit standard : étapes lourdes sur /, /references.
+- Numéro de version des fichiers : ?v=2
+- Journal v2 : 1 étape(s) notée(s), 29 min de travail pour 90 min de budget, 0 min d’attente de l’utilisateur.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
-- Ouverture / (1366×768) : 2723 ms depuis le premier octet
-- Ouverture /references (1366×768) : 2638 ms depuis le premier octet
-- Ouverture / (390×844) : 2746 ms depuis le premier octet
-- Ouverture /references (390×844) : 2672 ms depuis le premier octet
-- Bords de l’écran : 179 images d’intro, 19 de voile et 58 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
-- Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 373, tâche la plus longue 0 ms
-- Fluidité /references 1366×768 (molette) : 0 % d'images lentes sur 338, tâche la plus longue 51 ms
-- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1439, tâche la plus longue 0 ms
-- Fluidité /references 390×844 (doigt) : 0 % d'images lentes sur 1359, tâche la plus longue 0 ms
+- Ouverture / (1366×768) : 2672 ms depuis le premier octet
+- Ouverture /contact (1366×768) : 2607 ms depuis le premier octet
+- Ouverture /films (1366×768) : 2611 ms depuis le premier octet
+- film de l'ouverture /films 1366×768 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Ouverture /photo (1366×768) : 2602 ms depuis le premier octet
+- Ouverture /references (1366×768) : 2585 ms depuis le premier octet
+- Ouverture / (390×844) : 2674 ms depuis le premier octet
+- Ouverture /contact (390×844) : 2625 ms depuis le premier octet
+- Ouverture /films (390×844) : 2584 ms depuis le premier octet
+- Ouverture /photo (390×844) : 2628 ms depuis le premier octet
+- film de l'ouverture /photo 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Ouverture /references (390×844) : 2582 ms depuis le premier octet
+- Bords de l’écran : 516 images d’intro, 31 de voile et 134 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
+- Tient dans l'écran /contact : aucune section épinglée ou plein écran.
+- Tient dans l'écran /films : aucune section épinglée ou plein écran.
+- Tient dans l'écran /photo : aucune section épinglée ou plein écran.
+- Tient dans l'écran /references : aucune section épinglée ou plein écran.
+- Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 331, tâche la plus longue 0 ms
+- Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 175, tâche la plus longue 0 ms
+- Fluidité /films 1366×768 (molette) : 0 % d'images lentes sur 439, tâche la plus longue 0 ms
+- Fluidité /photo 1366×768 (molette) : 0 % d'images lentes sur 576, tâche la plus longue 0 ms
+- Fluidité /references 1366×768 (molette) : 0 % d'images lentes sur 343, tâche la plus longue 0 ms
+- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 0, tâche la plus longue 0 ms
+- Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms
+- Fluidité /films 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms
+- Fluidité /photo 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms
+- Fluidité /references 390×844 (doigt) : 0 % d'images lentes sur 1345, tâche la plus longue 0 ms
+- Vitesse / : 0.56 s de calcul au chargement (téléphone ralenti).
+- Vitesse /contact : 0.26 s de calcul au chargement (téléphone ralenti).
+- Vitesse /films : 0.43 s de calcul au chargement (téléphone ralenti).
+- Vitesse /photo : 0.39 s de calcul au chargement (téléphone ralenti).
+- Vitesse /references : 0.51 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

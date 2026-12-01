@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F2F0EB">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -75,7 +75,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Erwan Rio</b><small>Décorateur, set designer</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/photo" data-libelle="Photo" aria-current="page">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/photo" data-libelle="Photo" aria-current="page">Photo</a></li><li><a href="/films" data-libelle="Pub et contenus">Pub et contenus</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
@@ -102,7 +102,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo" aria-current="page">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo" aria-current="page">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Pub et contenus">Pub et contenus</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p><a class="bouton" href="tel:+33699847546">Appeler 06 99 84 75 46</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -125,6 +125,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
 </section>
+<div class="salles">
+<nav class="barre-series" data-sommaire aria-label="Les séries">
+  <div class="barre-series-dedans">
+    <p class="barre-titre generique" aria-hidden="true">Les séries</p>
+    <ol><li><a href="#gemmyo"><span class="barre-num">01</span><span class="barre-nom">Gemmyo</span></a></li><li><a href="#tara-jarmon"><span class="barre-num">02</span><span class="barre-nom">Tara Jarmon</span></a></li><li><a href="#hermes"><span class="barre-num">03</span><span class="barre-nom">Hermès</span></a></li><li><a href="#video-club"><span class="barre-num">04</span><span class="barre-nom">Vidéo Club</span></a></li><li><a href="#coiff-co"><span class="barre-num">05</span><span class="barre-nom">Coiff &amp; Co</span></a></li><li><a href="#atelier-intermede"><span class="barre-num">06</span><span class="barre-nom">Atelier Intermède</span></a></li><li><a href="#shine"><span class="barre-num">07</span><span class="barre-nom">Shine</span></a></li><li><a href="#yves-rocher"><span class="barre-num">08</span><span class="barre-nom">Yves Rocher</span></a></li><li><a href="#nora-hamzawi"><span class="barre-num">09</span><span class="barre-nom">Nora Hamzawi</span></a></li><li><a href="#bonne-maman"><span class="barre-num">10</span><span class="barre-nom">Bonne Maman</span></a></li></ol>
+    <p class="barre-courante" aria-hidden="true"><span class="barre-courante-num generique" data-barre-num>01 / 10</span> <b data-barre-nom>Gemmyo</b></p>
+    <a class="barre-fleche" href="#debut" data-barre-prec aria-label="Série précédente"><span aria-hidden="true">←</span></a>
+    <a class="barre-fleche" href="#tara-jarmon" data-barre-suiv aria-label="Série suivante"><span aria-hidden="true">→</span></a>
+  </div>
+</nav>
 <section class="salle salle--a" id="gemmyo">
   <header class="salle-tete">
     <p class="salle-num" data-anime>01</p>
@@ -511,6 +521,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </a>
   </div>
 </section>
+</div>
 <section class="appel" id="projet" data-section>
   <div class="conteneur appel-grille">
     <div class="appel-texte">
@@ -543,7 +554,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p><strong>Sommaire</strong></p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo" aria-current="page">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo" aria-current="page">Photo</a></li><li><a href="/films" data-libelle="Pub et contenus">Pub et contenus</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
     </nav>
   </div>
   <div class="conteneur pied-bas"><p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Erwan Rio</p></div>

@@ -1,0 +1,169 @@
+{
+ "mission": "marque-hermes",
+ "taille": "1440x900",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.2,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9308,
+   "titres": [
+    "h1 LE DÉCOR, AVANT L'IMAGE."
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Voir les séries photo",
+    "Les films",
+    "06 99 84 75 46",
+    "Arrêter le défilement des décors"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 99 84 75 46"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "defiler 4",
+   "resultat": "ok",
+   "gestes": 4,
+   "secondes": 6.1,
+   "adresse": "/",
+   "y": 3060,
+   "hauteurPage": 9308,
+   "titres": [
+    "h3 HERMÈS",
+    "h3 VIDÉO CLUB",
+    "h3 COIFF & CO",
+    "h3 ATELIER INTERMÈDE",
+    "h3 SHINE"
+   ],
+   "actions": [
+    "VIDÉO CLUB",
+    "COIFF & CO",
+    "ATELIER INTERMÈDE",
+    "SHINE"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 2,
+   "geste": "cliquer Hermès",
+   "resultat": "ok",
+   "gestes": 5,
+   "secondes": 9.2,
+   "adresse": "/photo#hermes",
+   "y": 3975,
+   "hauteurPage": 13625,
+   "titres": [
+    "h2 HERMÈS"
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Voir en grand : Image en noir et blanc sur un moniteur de régie, pour Tara Jarmo",
+    "Voir en grand : Luge rouge dans la neige, pour Hermès",
+    "Voir en grand : Course dans la neige avec une valise, pour Hermès",
+    "Voir en grand : Cercle tracé dans la neige vu du dessus, pour Hermès",
+    "Voir en grand : Foulard soulevé par le vent sur la neige, pour Hermès"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "attendre 1500",
+   "resultat": "ok",
+   "gestes": 5,
+   "secondes": 10.7,
+   "adresse": "/photo#hermes",
+   "y": 3975,
+   "hauteurPage": 13625,
+   "titres": [
+    "h2 HERMÈS"
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Voir en grand : Image en noir et blanc sur un moniteur de régie, pour Tara Jarmo",
+    "Voir en grand : Luge rouge dans la neige, pour Hermès",
+    "Voir en grand : Course dans la neige avec une valise, pour Hermès",
+    "Voir en grand : Cercle tracé dans la neige vu du dessus, pour Hermès",
+    "Voir en grand : Foulard soulevé par le vent sur la neige, pour Hermès"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 4,
+   "geste": "capture",
+   "resultat": "ok",
+   "gestes": 5,
+   "secondes": 10.7,
+   "adresse": "/photo#hermes",
+   "y": 3975,
+   "hauteurPage": 13625,
+   "titres": [
+    "h2 HERMÈS"
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Voir en grand : Image en noir et blanc sur un moniteur de régie, pour Tara Jarmo",
+    "Voir en grand : Luge rouge dans la neige, pour Hermès",
+    "Voir en grand : Course dans la neige avec une valise, pour Hermès",
+    "Voir en grand : Cercle tracé dans la neige vu du dessus, pour Hermès",
+    "Voir en grand : Foulard soulevé par le vent sur la neige, pour Hermès"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-4.png"
+  }
+ ]
+}

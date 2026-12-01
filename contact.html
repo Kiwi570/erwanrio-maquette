@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F2F0EB">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -75,7 +75,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><b>Erwan Rio</b><small>Décorateur, set designer</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+      <ul><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Pub et contenus">Pub et contenus</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton" href="/contact" data-libelle="Contact">Contact</a>
@@ -102,7 +102,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/photo" class="menu-lien" data-libelle="Photo">Photo</a></li><li style="--i:2"><a href="/films" class="menu-lien" data-libelle="Pub et contenus">Pub et contenus</a></li><li style="--i:3"><a href="/references" class="menu-lien" data-libelle="Références">Références</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
   <p><a class="bouton" href="tel:+33699847546">Appeler 06 99 84 75 46</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -126,14 +126,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="demande conteneur" id="demande">
   <header class="demande-tete">
     <h2 class="titre-xl" data-anime="lignes">Votre demande</h2>
-    <p data-anime>Trois étapes courtes. Rien n&#39;est envoyé : c&#39;est une maquette.</p>
+    <p data-anime>Trois étapes courtes. La feuille de service se remplit pendant que vous écrivez. Rien n&#39;est envoyé : c&#39;est une maquette.</p>
     <ol class="demande-etapes" data-anime="cascade" aria-hidden="true">
-      <li><span>1</span> Le projet</li><li><span>2</span> Les dates</li><li><span>3</span> Vous</li>
+      <li data-etape-repere="0"><span>1</span> Le projet</li><li data-etape-repere="1"><span>2</span> Les dates</li><li data-etape-repere="2"><span>3</span> Vous</li>
     </ol>
-    <div class="demande-disque" data-effet="disque" aria-hidden="true" data-visuel><img src="/assets/images/logo.svg" alt="" width="160" height="160" loading="lazy"></div>
   </header>
   <form class="formulaire" data-formulaire action="#" novalidate data-anime>
-    <fieldset>
+    <fieldset data-etape="0">
       <legend><span>1</span> Le projet</legend>
       <div class="champ">
         <label for="f-type">Type de projet</label>
@@ -147,14 +146,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p class="champ-aide" id="aide-univers">Une ambiance, une référence, un lieu à recréer.</p>
       </div>
     </fieldset>
-    <fieldset>
+    <fieldset data-etape="1">
       <legend><span>2</span> Les dates</legend>
       <div class="champs-deux">
         <div class="champ"><label for="f-dates">Dates envisagées</label><input id="f-dates" name="dates"></div>
         <div class="champ"><label for="f-lieu">Lieu du tournage</label><input id="f-lieu" name="lieu" aria-describedby="aide-lieu"><p class="champ-aide" id="aide-lieu">Studio, décor naturel, ville.</p></div>
       </div>
     </fieldset>
-    <fieldset>
+    <fieldset data-etape="2">
       <legend><span>3</span> Vous</legend>
       <div class="champs-deux">
         <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
@@ -163,10 +162,27 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
       </div>
     </fieldset>
-    <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. <span class="a-completer">Politique de confidentialité : à compléter.</span></p>
-    <button type="submit" class="bouton">Envoyer la demande</button>
+    <div class="demande-envoi" data-envoi>
+      <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. <span class="a-completer">Politique de confidentialité : à compléter.</span></p>
+      <button type="submit" class="bouton">Envoyer la demande</button>
+    </div>
     <p data-message-envoi role="status" tabindex="-1" hidden></p>
   </form>
+  <aside class="feuille" aria-labelledby="feuille-titre" data-feuille data-grille="retour" data-visuel data-libelle-suivant="Étape suivante" data-libelle-precedent="Retour" data-libelle-etape="Étape {n} sur 3">
+    <div class="feuille-tete">
+      <p id="feuille-titre" class="generique">Feuille de service</p>
+      <p class="generique feuille-num">Demande n° 001</p>
+    </div>
+    <p class="feuille-nom">Erwan Rio · <span>Décorateur, set designer</span></p>
+    <dl class="feuille-lignes">
+      <div><dt class="generique">Projet</dt><dd data-feuille-champ="type">Séance photo</dd></div>
+      <div><dt class="generique">Univers</dt><dd data-feuille-champ="univers" class="est-vide">à préciser</dd></div>
+      <div><dt class="generique">Dates</dt><dd data-feuille-champ="dates" class="est-vide">à préciser</dd></div>
+      <div><dt class="generique">Lieu</dt><dd data-feuille-champ="lieu" class="est-vide">à préciser</dd></div>
+      <div><dt class="generique">Demandé par</dt><dd data-feuille-champ="nom societe" class="est-vide">à préciser</dd></div>
+    </dl>
+    <p class="feuille-tampon" aria-hidden="true" data-superpose><span>Bien reçu</span></p>
+  </aside>
 </section>
 <section class="echange" id="echange">
   <div class="conteneur echange-grille">
@@ -197,7 +213,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p><strong>Sommaire</strong></p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/photo" data-libelle="Photo">Photo</a></li><li><a href="/films" data-libelle="Pub et contenus">Pub et contenus</a></li><li><a href="/references" data-libelle="Références">Références</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
     </nav>
   </div>
   <div class="conteneur pied-bas"><p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p><p>Maquette de présentation : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Erwan Rio</p></div>

@@ -1,0 +1,38 @@
+… fichiers
+  fait en 0 s
+… grille
+  fait en 7 s
+… mesures
+  fait en 10 s
+… mesures:balayage
+  fait en 0 s
+… films
+  fait en 36 s
+… bords
+  fait en 11 s
+… parcours:intro
+  fait en 18 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 99 s
+… parcours:hauteur
+  fait en 9 s
+… parcours:projet
+  fait en 58 s
+… ecran
+  fait en 8 s
+… fluidite
+  fait en 48 s
+… mouvement
+  fait en 37 s
+… vitesse
+  fait en 5 s
+… captures
+  fait en 28 s
+… safari
+  fait en 0 s
+
+Échecs : 3 · À regarder : 9 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --rapide --pages=/ --seulement=fichiers,mesures
+Rapport : /home/claude/erwanrio-maquette/_audit/rapport/rapport.md (passe 20261201-134456-rapide)

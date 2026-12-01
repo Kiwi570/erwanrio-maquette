@@ -2,7 +2,7 @@
   "nom": "Erwan Rio",
   "adresse": "https://erwanrio-maquette.vercel.app",
   "siteActuel": "www.erwanrio.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "photo", "films", "references", "contact"],
   "actionEntete": { "page": "contact" },

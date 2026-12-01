@@ -28,7 +28,6 @@ ${(c.site.polices || []).map((f) => html`<link rel="preload" href="${f}" as="fon
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-${c.page.cle === 'films' ? brut('<script src="/assets/vendor/Flip.min.js" defer></script>') : ''}
 <script type="module" src="${c.asset('js/site.js')}"></script>
 <meta name="theme-color" content="${c.site.couleurs.theme || c.site.couleurs.fond}">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">

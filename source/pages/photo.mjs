@@ -1,5 +1,5 @@
 /* Page Photo : ouverture scindée (titre, sommaire des séries, la neige d'Hermès), puis une « salle » par série,
-   mises en page alternées. Chaque photo s'ouvre dans la visionneuse et a son propre lien (?vue=serie-n). */
+   mises en page alternées, sous une barre collée qui dit la série en cours (01 à 10, data-sommaire du socle). Chaque photo s'ouvre dans la visionneuse et a son propre lien (?vue=serie-n). */
 import { html } from '../../outils/gabarit.mjs';
 import { img, credits, appelFinal, lignes } from '../gabarits/blocs.mjs';
 
@@ -34,6 +34,16 @@ export default (c) => {
   ${img(c, 'ph-ouverture', { classe: 'ouv-photo-media', priorite: true, sizes: '(max-width: 760px) 92vw, 40vw', attrs: 'data-iris-centre data-fx="parallaxe" data-fx-force="6"' })}
 </section>
 
+<div class="salles">
+<nav class="barre-series" data-sommaire aria-label="${c.s('photo.barre')}">
+  <div class="barre-series-dedans">
+    <p class="barre-titre generique" aria-hidden="true">${c.t('photo.barre')}</p>
+    <ol>${S.map((s, i) => html`<li><a href="#${s.id}"><span class="barre-num">${String(i + 1).padStart(2, '0')}</span><span class="barre-nom">${s.nom}</span></a></li>`)}</ol>
+    <p class="barre-courante" aria-hidden="true"><span class="barre-courante-num generique" data-barre-num>01 / ${String(S.length).padStart(2, '0')}</span> <b data-barre-nom>${S[0].nom}</b></p>
+    <a class="barre-fleche" href="#debut" data-barre-prec aria-label="${c.s('photo.precedente')}"><span aria-hidden="true">←</span></a>
+    <a class="barre-fleche" href="#${S[1].id}" data-barre-suiv aria-label="${c.s('photo.suivante')}"><span aria-hidden="true">→</span></a>
+  </div>
+</nav>
 ${S.map((s, i) => {
   const [grand, petit] = SIZES[s.mise] || SIZES.d;
   const role = s.role ? { ...s, role: c.s('photo.accessoiriste') } : s;
@@ -52,6 +62,7 @@ ${S.map((s, i) => {
   </div>
 </section>`;
 })}
+</div>
 
 ${appelFinal(c, { id: 'projet', sujet: 'photo' })}
 `;

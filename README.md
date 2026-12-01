@@ -1,4 +1,4 @@
-# Erwan Rio · maquette (v1)
+# Erwan Rio · maquette (v2)
 
 Maquette de présentation du futur site d'Erwan Rio, décorateur et set designer.
 Adresse prévue : https://erwanrio-maquette.vercel.app · direction « Plateau » (fond cyclo blanc cassé, béton clair, encre, bleu cobalt du logo « ER », police Archivo).
@@ -7,11 +7,11 @@ Adresse prévue : https://erwanrio-maquette.vercel.app · direction « Plateau �
 
 | Page | Adresse | Contenu |
 |---|---|---|
-| Accueil | `/` | Hublot rond qui fait tourner six décors, six univers, séries photo en rangée, plateau Tara Jarmon en plein écran, marques en mots géants, brand content, productions et chiffres, appel final |
-| Photo | `/photo` | 10 séries (Gemmyo, Tara Jarmon, Hermès, Vidéo Club, Coiff & Co, Atelier Intermède, Shine, Yves Rocher, Nora Hamzawi, Bonne Maman), visionneuse avec un lien par photo (`/photo?vue=gemmyo-3`) |
-| Films | `/films` | 52 projets en images (pub, brand content, web, événements), filtres gardés dans l'adresse (`/films?univers=pub`), visionneuse (`/films?vue=louboutin`) |
-| Références | `/references` | Les 155 lignes de la page « projets » du site actuel, par univers, recherche sans accents, filtre dans l'adresse (`/references?cat=films`) |
-| Contact | `/contact` | Téléphone, e-mail (copier), demande de tournage simulée, préremplie par `?type=photo` |
+| Accueil | `/` | Plateau tournant (le hublot se fait tourner à la main, un clic ouvre la série), ligne de preuve et bouton « Proposer un tournage », séries photo en rangée, plateau Tara Jarmon en plein écran et cadre de caméra à déplacer, six univers avec leurs projets phares, marques (mots géants cliquables) et productions (liens vers leurs crédits), chiffres, appel final |
+| Photo | `/photo` | 10 séries (Gemmyo, Tara Jarmon, Hermès, Vidéo Club, Coiff & Co, Atelier Intermède, Shine, Yves Rocher, Nora Hamzawi, Bonne Maman), barre des séries collée sous l'en-tête, visionneuse avec un lien par photo (`/photo?vue=gemmyo-3`) |
+| Pub et contenus | `/films` | 43 projets, 52 images : « À la une » (Louboutin, Dior, Hermès, Kenzo), puis une section par univers (`/films#publicite`, `#brand-content`, `#web`, `#evenements` ; l'ancien `?univers=pub` y mène aussi), visionneuse (`/films?vue=louboutin`) |
+| Références | `/references` | Les 155 projets de la page « projets » du site actuel, par univers, noms marquants en tête ; recherche commune au site (elle trouve aussi les productions, réalisateurs et photographes des films et des séries), gardée dans l'adresse (`/references?q=sixtine`), filtre (`/references?cat=films`) |
+| Contact | `/contact` | Téléphone, e-mail (copier), demande de tournage simulée en trois étapes, préremplie par `?type=photo`, feuille de service qui se remplit et tampon « Bien reçu » |
 | 404 | `/404` | Page introuvable aux couleurs du site |
 
 ## Fiche : ce que le client doit fournir
@@ -22,12 +22,15 @@ Adresse prévue : https://erwanrio-maquette.vercel.app · direction « Plateau �
 - **Assurance professionnelle** : si Erwan souhaite l'afficher.
 - **Crédits des illustrations générées** : 4 images créées avec Grok, marquées « Illustration générée » (studio vide du contact, en version ordinateur et téléphone ; table de travail du contact ; coin d'atelier de la 404). La mention est à garder sur le site final.
 - **Textes de présentation** : le site actuel n'a aucun texte sur Erwan. Les phrases de la maquette (accroche « Le décor, avant l'image », descriptions des univers et des séries, conseils « Pour un premier échange ») sont à faire valider par lui.
-- **Ville ou zone d'intervention** : absente du site actuel, donc absente de la maquette.
-- **Portrait d'Erwan, photos de making-of** : aucune n'est revenue du site actuel ; une page « Le métier » pourrait les accueillir en v2.
+- **Ville ou zone d'intervention, délai de réponse** : absents du site actuel, donc absents de la maquette (ils iraient sur la page Contact).
+- **Portrait d'Erwan, façon de travailler, photos de making-of** : aucune n'est revenue du site actuel. Avec eux, l'accueil gagnerait une section « Comment il travaille » et un curseur avant / après le décor (prévus au plan d'améliorations, en attente de ces contenus).
 - **Vidéos** : les pages pubs, brand content et web du site actuel montrent des vignettes ; si Erwan a les liens des films (Vimeo, YouTube), la visionneuse peut les lire.
+- **Années des projets** : absentes partout ; elles rendraient la liste des références plus parlante.
 
 ## À vérifier avec Erwan
 
+- **Projets réunis (v2)** : sur la page Pub et contenus, les images qui portent le même nom et les mêmes crédits sont présentées comme un seul projet (Louboutin : 5 images ; Dior, Hermès, Kenzo, Castorama, Info Tri : 2). À confirmer avec Erwan.
+- **Noms mis en avant** : les « noms marquants » des Références, les projets phares des univers et la ligne de preuve de l'accueil sont un choix de la maquette parmi ses projets réels ; Erwan peut préférer d'autres noms.
 - **Attribution des vignettes de films** : sur le site Wix, les noms de fichiers des vignettes sont décalés d'un cran (une image nommée « se-loger » montre 123 Pare-Brise, par exemple). Chaque vignette de la page Films a été rattachée à une marque d'après ce qu'on voit à l'image (logo, produit). Les crédits de production et de réalisation ne sont affichés que quand la marque n'a qu'un crédit possible. À relire ligne par ligne.
 - **Rôles** : sur *Le Redoutable* et *Vive la crise*, Erwan était stagiaire ; *Délocalisés* : renfort retakes ; *La Maison* : renfort accessoiriste ; *Guépardes* et *Qui sera le plus nul ?* : accessoiriste ; *Neknomination* : chef déco ; Hermès : accessoiriste. La maquette reprend ces rôles tels quels.
 - **Orthographes harmonisées** (accents) : Avène, Elsève, Hermès, Nestlé, Têtes Brûlées, Ève et sa quête, Léna Situations, Guépardes, Maître Coq, Réghalal. « Al Hyunh » (réalisateur Castorama) est gardé tel quel : vérifier s'il s'agit d'Al Huynh.
@@ -53,6 +56,6 @@ node outils/generer.mjs                 pages HTML générées depuis donnees/ e
 node _audit/audit.mjs                   audit standard (rapport dans _audit/rapport/rapport.md)
 ```
 
-- Textes : `donnees/textes/fr.json` ; séries photo : `donnees/series.json` ; films : `donnees/films.json` ; références : `donnees/references.json` ; accueil : `donnees/accueil.json`.
+- Textes : `donnees/textes/fr.json` ; séries photo : `donnees/series.json` ; films (dont « À la une » et l'ordre de chaque univers) : `donnees/films.json` ; références : `donnees/references.json` ; accueil (hublot, projets phares, marques) : `donnees/accueil.json`.
 - Images : `plan-images.json` (quelle image va où, texte alternatif, note de beauté), produites en WebP dans `assets/images/` par le pipeline de la bibliothèque. Les originaux (`recu/`) ne sont ni dans le zip ni en ligne : ils se récupèrent avec le bloc Terminal de la skill.
 - Ne jamais modifier les pages `.html` à la main : elles sont réécrites par `outils/generer.mjs`.

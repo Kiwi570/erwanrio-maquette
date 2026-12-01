@@ -1,0 +1,145 @@
+{
+ "mission": "agence-sixtine",
+ "taille": "1440x900",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.2,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9308,
+   "titres": [
+    "h1 LE DÉCOR, AVANT L'IMAGE."
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Voir les séries photo",
+    "Les films",
+    "06 99 84 75 46",
+    "Arrêter le défilement des décors"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 99 84 75 46"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "cliquer Références",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 5.4,
+   "adresse": "/references",
+   "y": 0,
+   "hauteurPage": 6999,
+   "titres": [
+    "h1 TOUTE LA LISTE"
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Parcourir la liste",
+    "BRAND CONTENT 50",
+    "PUBLICITÉ 34",
+    "YOUTUBE ET WEB 26",
+    "PHOTO 11",
+    "ÉVÉNEMENTS 5",
+    "TEXTURES 4"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 2,
+   "geste": "remplir Chercher=sixtine",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 5.4,
+   "adresse": "/references",
+   "y": 110,
+   "hauteurPage": 6999,
+   "titres": [
+    "h1 TOUTE LA LISTE"
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Parcourir la liste",
+    "BRAND CONTENT 50",
+    "PUBLICITÉ 34",
+    "YOUTUBE ET WEB 26",
+    "PHOTO 11",
+    "ÉVÉNEMENTS 5",
+    "TEXTURES 4"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "capture",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 5.4,
+   "adresse": "/references",
+   "y": 110,
+   "hauteurPage": 6999,
+   "titres": [
+    "h1 TOUTE LA LISTE"
+   ],
+   "actions": [
+    "ERWAN RIO Décorateur, set designer",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Parcourir la liste",
+    "BRAND CONTENT 50",
+    "PUBLICITÉ 34",
+    "YOUTUBE ET WEB 26",
+    "PHOTO 11",
+    "ÉVÉNEMENTS 5",
+    "TEXTURES 4"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-3.png"
+  }
+ ]
+}

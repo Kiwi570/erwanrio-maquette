@@ -1,0 +1,206 @@
+{
+ "mission": "photographe",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.2,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9616,
+   "titres": [
+    "h1 LE DÉCOR, AVANT L'IMAGE."
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Menu",
+    "Voir les séries photo",
+    "Les films",
+    "06 99 84 75 46",
+    "Arrêter le défilement des décors",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 99 84 75 46"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "cliquer Voir les séries photo",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 5.3,
+   "adresse": "/photo",
+   "y": 0,
+   "hauteurPage": 10817,
+   "titres": [
+    "h1 SÉRIES PHOTO"
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Menu",
+    "Commencer par Gemmyo",
+    "01 Gemmyo",
+    "02 Tara Jarmon",
+    "03 Hermès",
+    "04 Vidéo Club",
+    "05 Coiff & Co",
+    "06 Atelier Intermède",
+    "07 Shine",
+    "08 Yves Rocher",
+    "09 Nora Hamzawi",
+    "10 Bonne Maman",
+    "Appeler"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 2,
+   "geste": "cliquer Commencer par Gemmyo",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 7.5,
+   "adresse": "/photo#gemmyo",
+   "y": 1086,
+   "hauteurPage": 10817,
+   "titres": [
+    "h2 GEMMYO"
+   ],
+   "actions": [
+    "Voir en grand : Longue table sous un lustre, bougies et velours, pour Gemmyo",
+    "Voir en grand : Convives attablés à la lueur des bougies, pour Gemmyo",
+    "Voir en grand : Portrait souriant, mains baguées, pour Gemmyo",
+    "Voir en grand : Table dressée, chandeliers, verres ciselés et écrin, pour Gemmyo",
+    "Voir en grand : Main au bracelet doré sur une nappe verte, pour Gemmyo",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "defiler",
+   "resultat": "ok",
+   "gestes": 3,
+   "secondes": 8.7,
+   "adresse": "/photo#gemmyo",
+   "y": 1803,
+   "hauteurPage": 10817,
+   "titres": [
+    "h2 TARA JARMON"
+   ],
+   "actions": [
+    "Voir en grand : Portrait souriant, mains baguées, pour Gemmyo",
+    "Voir en grand : Main au bracelet doré sur une nappe verte, pour Gemmyo",
+    "Voir en grand : Invitée assise dans un fauteuil doré, pour Gemmyo",
+    "Voir en grand : Plateau de télévision vintage, deux invitées et caméras, pour Ta",
+    "Voir en grand : Caméra d'époque devant une invitée en vert, pour Tara Jarmon",
+    "Voir en grand : Image en noir et blanc sur un moniteur de régie, pour Tara Jarmo",
+    "Voir en grand : Invitée en léopard derrière une caméra, pour Tara Jarmon",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 4,
+   "geste": "cliquer Voir en grand",
+   "resultat": "ok",
+   "gestes": 4,
+   "secondes": 10.9,
+   "adresse": "/photo?vue=gemmyo-3#gemmyo",
+   "y": 1778,
+   "hauteurPage": 10817,
+   "titres": [
+    "h2 TARA JARMON"
+   ],
+   "actions": [
+    "Voir en grand : Portrait souriant, mains baguées, pour Gemmyo",
+    "Voir en grand : Main au bracelet doré sur une nappe verte, pour Gemmyo",
+    "Voir en grand : Invitée assise dans un fauteuil doré, pour Gemmyo",
+    "Voir en grand : Plateau de télévision vintage, deux invitées et caméras, pour Ta",
+    "Voir en grand : Caméra d'époque devant une invitée en vert, pour Tara Jarmon",
+    "Voir en grand : Image en noir et blanc sur un moniteur de régie, pour Tara Jarmo",
+    "Voir en grand : Invitée en léopard derrière une caméra, pour Tara Jarmon",
+    "Appeler",
+    "Contact",
+    "Fermer",
+    "←",
+    "→"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 5,
+   "geste": "capture",
+   "resultat": "ok",
+   "gestes": 4,
+   "secondes": 10.9,
+   "adresse": "/photo?vue=gemmyo-3#gemmyo",
+   "y": 1778,
+   "hauteurPage": 10817,
+   "titres": [
+    "h2 TARA JARMON"
+   ],
+   "actions": [
+    "Voir en grand : Portrait souriant, mains baguées, pour Gemmyo",
+    "Voir en grand : Main au bracelet doré sur une nappe verte, pour Gemmyo",
+    "Voir en grand : Invitée assise dans un fauteuil doré, pour Gemmyo",
+    "Voir en grand : Plateau de télévision vintage, deux invitées et caméras, pour Ta",
+    "Voir en grand : Caméra d'époque devant une invitée en vert, pour Tara Jarmon",
+    "Voir en grand : Image en noir et blanc sur un moniteur de régie, pour Tara Jarmo",
+    "Voir en grand : Invitée en léopard derrière une caméra, pour Tara Jarmon",
+    "Appeler",
+    "Contact",
+    "Fermer",
+    "←",
+    "→"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-5.png"
+  }
+ ]
+}

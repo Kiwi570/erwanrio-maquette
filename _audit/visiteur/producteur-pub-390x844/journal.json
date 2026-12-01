@@ -1,0 +1,176 @@
+{
+ "mission": "producteur-pub",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.2,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9616,
+   "titres": [
+    "h1 LE DÉCOR, AVANT L'IMAGE."
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Menu",
+    "Voir les séries photo",
+    "Les films",
+    "06 99 84 75 46",
+    "Arrêter le défilement des décors",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 99 84 75 46"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "menu",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 4,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 9616,
+   "titres": [
+    "h1 LE DÉCOR, AVANT L'IMAGE."
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Fermer",
+    "Accueil",
+    "Photo",
+    "Films",
+    "Références",
+    "Contact",
+    "Appeler 06 99 84 75 46",
+    "Voir les séries photo",
+    "Les films",
+    "06 99 84 75 46",
+    "Arrêter le défilement des décors",
+    "Appeler"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 99 84 75 46"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": true
+  },
+  {
+   "k": 2,
+   "geste": "cliquer Films",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 6.2,
+   "adresse": "/films",
+   "y": 0,
+   "hauteurPage": 22453,
+   "titres": [
+    "h1 52 PROJETS EN IMAGES"
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Menu",
+    "Voir la grille",
+    "Publicité 13",
+    "Brand content 21",
+    "Web 16",
+    "Événements 2",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "cliquer Publicité",
+   "resultat": "ok",
+   "gestes": 3,
+   "secondes": 8.3,
+   "adresse": "/films?univers=pub",
+   "y": 924,
+   "hauteurPage": 7817,
+   "titres": [
+    "h2 SELOGER.COM"
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Menu",
+    "Tout 52",
+    "Publicité 13",
+    "Brand content 21",
+    "Web 16",
+    "Événements 2",
+    "Voir en grand : SeLoger.com, billboard avant Koh-Lanta",
+    "Voir en grand : Réghalal",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 4,
+   "geste": "capture",
+   "resultat": "ok",
+   "gestes": 3,
+   "secondes": 8.3,
+   "adresse": "/films?univers=pub",
+   "y": 924,
+   "hauteurPage": 7817,
+   "titres": [
+    "h2 SELOGER.COM"
+   ],
+   "actions": [
+    "ERWAN RIO",
+    "Menu",
+    "Tout 52",
+    "Publicité 13",
+    "Brand content 21",
+    "Web 16",
+    "Événements 2",
+    "Voir en grand : SeLoger.com, billboard avant Koh-Lanta",
+    "Voir en grand : Réghalal",
+    "Appeler",
+    "Contact"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 99 84 75 46"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-4.png"
+  }
+ ]
+}

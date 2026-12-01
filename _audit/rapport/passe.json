@@ -1,19 +1,13 @@
 {
- "id": "20261130-195639-standard-cible-partiel",
- "date": "2026-11-30T20:03:45.533Z",
- "niveau": "standard",
- "pages": "/,/references",
- "etapes": [
-  "films",
-  "bords",
-  "mouvement",
-  "fluidite",
-  "parcours"
- ],
- "version": "1",
+ "id": "20261201-141719-complet",
+ "date": "2026-12-01T14:41:39.530Z",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 4,
- "nonLances": 0,
+ "aRegarder": 9,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

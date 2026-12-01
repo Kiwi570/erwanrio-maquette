@@ -56,10 +56,10 @@
       "accroche": "Séries photo : un monde par image."
     },
     "films": {
-      "titre": "Films · Erwan Rio",
-      "description": "Publicités, brand content, vidéos web et événements : les décors d'Erwan Rio, avec la production et la réalisation.",
-      "nav": "Films",
-      "partageAlt": "Films et brand content d'Erwan Rio",
+      "titre": "Pub et contenus · Erwan Rio",
+      "description": "Publicités, brand content, vidéos web et événements : les décors d'Erwan Rio pour Louboutin, Dior, Hermès, Kenzo, SeLoger, Prime Video ou Canal+, avec la production et la réalisation.",
+      "nav": "Pub et contenus",
+      "partageAlt": "Publicité, brand content et vidéos web d'Erwan Rio",
       "accroche": "Pub, brand content, web, événements."
     },
     "references": {
@@ -67,7 +67,7 @@
       "description": "La liste complète des projets d'Erwan Rio : brand content, publicité, web, photo, télévision, clips, cinéma, séries, événements et théâtre.",
       "nav": "Références",
       "partageAlt": "Références d'Erwan Rio",
-      "accroche": "155 lignes, de la pub au théâtre."
+      "accroche": "155 projets, de la pub au théâtre."
     },
     "contact": {
       "titre": "Contact · Erwan Rio",
@@ -92,11 +92,17 @@
       "titre3": "l'image.",
       "texte": "Photo, publicité, brand content, vidéos web et événements : Erwan Rio imagine, trouve et installe les décors que l'objectif va regarder.",
       "action": "Voir les séries photo",
-      "action2": "Les films",
+      "action2": "Proposer un tournage",
       "info": "Un tournage en vue ?",
-      "hublot": "Six décors d'Erwan Rio qui défilent dans un hublot rond",
+      "hublot": "Plateau tournant : six décors d'Erwan Rio, à faire tourner",
       "pause": "Arrêter le défilement des décors",
-      "lecture": "Relancer le défilement des décors"
+      "lecture": "Relancer le défilement des décors",
+      "preuve": "155 projets",
+      "preuveNoms": "Dior · Hermès · Louboutin · Prime Video · Canal+",
+      "precedent": "Décor précédent",
+      "suivant": "Décor suivant",
+      "voirSerie": "voir la série",
+      "indice": "Glissez pour faire tourner le plateau"
     },
     "univers": {
       "surtitre": "Six univers",
@@ -116,7 +122,8 @@
       "nomBrand": "Brand content",
       "nomWeb": "YouTube et web",
       "nomEvents": "Événements",
-      "nomTextures": "Textures"
+      "nomTextures": "Textures",
+      "phares": "Projets phares"
     },
     "series": {
       "surtitre": "Séries photo",
@@ -131,27 +138,20 @@
       "mot1": "Plateau",
       "mot2": "vintage",
       "legende": "Tara Jarmon · production ALFA & CO · photo Mathieu Fabiani",
-      "texte": "Rideaux de velours, fauteuils, caméras et moniteurs d'époque : un studio de télévision recomposé pour une collection."
+      "texte": "Rideaux de velours, fauteuils, caméras et moniteurs d'époque : un studio de télévision recomposé pour une collection.",
+      "viseur": "Cadre 16:9",
+      "viseurSouris": "déplacez-le",
+      "viseurDoigt": "faites-le glisser"
     },
     "maisons": {
-      "titre": "Des maisons, des marques, des plateformes",
-      "texte": "Quelques noms parmi les 155 lignes de sa liste de projets.",
-      "rangee1": "Dior · Hermès · Louboutin · Chanel · Kenzo · YSL · Lancôme · Armani ·",
-      "rangee2": "Prime Video · Canal+ · L'Oréal · Yves Rocher · Coca-Cola · Caudalie · Maybelline ·"
-    },
-    "brand": {
-      "surtitre": "Brand content",
-      "titre1": "Le décor fait",
-      "titre2": "partie du message",
-      "texte": "Pour les marques, des plateaux à leur image : le gris bleuté de Louboutin, le noir et blanc de Dior, la roue de Kenzo.",
-      "action": "Tous les films"
-    },
-    "productions": {
-      "surtitre": "Sur les plateaux",
-      "titre1": "Des productions",
-      "titre2": "qui reviennent",
-      "texte": "Sixtine en tête, puis QLP, PLKRM, Atelier B et une quinzaine d'autres : les noms qui reviennent dans ses crédits.",
-      "c1": "lignes dans sa liste de projets",
+      "surtitre": "Marques et productions",
+      "titre1": "Des maisons, des marques,",
+      "titre2": "des plateformes",
+      "texte": "Quelques noms parmi les 155 projets de sa liste. Chaque nom mène à ses projets.",
+      "marques": "Les marques",
+      "productions": "Les productions qui reviennent",
+      "productionsTexte": "Sixtine en tête, puis QLP, PLKRM, Atelier B et une quinzaine d'autres.",
+      "c1": "projets dans sa liste",
       "c2": "marques en brand content",
       "c3": "publicités",
       "c4": "clips et courts-métrages"
@@ -166,35 +166,54 @@
     "action": "Commencer par Gemmyo",
     "info": "{n} séries, {m} photos",
     "accessoiriste": "Erwan Rio, accessoiriste",
-    "voirSerie": "Voir la série"
+    "voirSerie": "Voir la série",
+    "barre": "Les séries",
+    "barreRetour": "Sommaire",
+    "precedente": "Série précédente",
+    "suivante": "Série suivante"
   },
   "films": {
-    "surtitre": "Films",
+    "surtitre": "Pub et contenus",
     "titre": "projets en images",
     "texte": "Publicités, brand content, vidéos web et événements : des images de ses tournages, avec la production et la réalisation quand elles sont connues.",
-    "filtres": "Filtrer par univers",
-    "tout": "Tout",
-    "compte": "projets affichés",
-    "aucun": "Aucun projet dans cet univers.",
-    "info": "Publicité, brand content, web, événements",
-    "action": "Voir la grille",
+    "info": "{m} images, 4 univers",
+    "action": "Voir la une",
+    "raccourcis": "Aller à un univers",
+    "une": "À la une",
+    "images": "images",
+    "image": "image",
+    "projets": "projets",
+    "projet": "projet",
+    "uneTitre1": "Les plateaux",
+    "uneTitre2": "des grandes maisons",
+    "uneTexte": "Louboutin, Dior, Hermès et Kenzo : des plateaux de brand content construits à l'image de chaque marque.",
+    "uneRappel": "Louboutin, Dior, Hermès et Kenzo sont à la une, plus haut.",
+    "textes": {
+      "pub": "Spots télé et web, de la jungle de SeLoger à la cuisine de Réghalal.",
+      "brand-content": "Plateaux de marque pour la beauté, le luxe et la maison : Louis XIII, Elsève, Caudalie, Castorama.",
+      "web": "Studios et décors pour Prime Video, Canal+, Léna Situations, Les Pachas.",
+      "events": "Lieux éphémères : la Yéyé Room, Nintendo chez TikTok France."
+    },
     "bande": "Quelques images de ses tournages"
   },
   "references": {
     "surtitre": "Références",
     "titre1": "Toute",
     "titre2": "la liste",
-    "texte": "Les projets que liste Erwan Rio, par univers, avec son rôle quand il est précisé : décors, accessoires, renfort, stage.",
-    "lignes": "lignes",
-    "recherche": "Chercher une marque, une production, un titre",
+    "texte": "Les projets que liste Erwan Rio, par univers, avec son rôle quand il est précisé. La recherche trouve aussi les productions et les réalisateurs de ses films et séries photo.",
+    "lignes": "projets",
+    "recherche": "Une marque, une production, un réalisateur",
     "rechercheCourt": "Chercher",
     "filtres": "Filtrer par univers",
     "tout": "Tout",
-    "compte": "lignes affichées",
+    "compte": "résultats",
     "aucun": "Aucune ligne ne correspond. Essayez un autre mot ou un autre univers.",
     "effacer": "Effacer",
     "action": "Parcourir la liste",
-    "info": "{n} univers, de la pub au théâtre"
+    "info": "{n} univers, de la pub au théâtre",
+    "credits": "Dans les films et les séries photo",
+    "parmi": "Parmi eux",
+    "chercherNom": "Chercher {nom}"
   },
   "contact": {
     "surtitre": "Contact",
@@ -207,7 +226,7 @@
     "email": "E-mail",
     "demande": {
       "titre": "Votre demande",
-      "texte": "Trois étapes courtes. Rien n'est envoyé : c'est une maquette.",
+      "texte": "Trois étapes courtes. La feuille de service se remplit pendant que vous écrivez. Rien n'est envoyé : c'est une maquette.",
       "etape1": "Le projet",
       "etape2": "Les dates",
       "etape3": "Vous",
@@ -231,7 +250,17 @@
       "precedent": "Retour",
       "envoyer": "Envoyer la demande",
       "donnees": "Vos coordonnées servent seulement à répondre à votre demande. <span class=\"a-completer\">Politique de confidentialité : à compléter.</span>",
-      "recap": "Votre demande"
+      "recap": "Votre demande",
+      "etapeSur": "Étape {n} sur 3",
+      "feuille": "Feuille de service",
+      "fProjet": "Projet",
+      "fUnivers": "Univers",
+      "fDates": "Dates",
+      "fLieu": "Lieu",
+      "fContact": "Demandé par",
+      "fVide": "à préciser",
+      "tampon": "Bien reçu",
+      "fNumero": "Demande n° 001"
     },
     "echange": {
       "titre1": "Pour un premier",
